@@ -1,0 +1,299 @@
+<table>
+<colgroup>
+<col span="4">
+<col span="3" style="visibility: collapse"> <!-- Hide the cost, unit and C1 columns -->
+<col span="1">
+<col span="1" style="visibility: collapse"> <!-- Hide the C2 column -->
+<col span="1">
+<col span="1" style="visibility: collapse"> <!-- Hide the formula column -->
+</colgroup>
+<thead>
+<tr>
+	<th>ID</th>
+	<th>Tool</th>
+	<th>Process</th>
+	<th>Category</th>
+	<th>Cost</th>
+	<th>Units</th>
+	<th>C1</th>
+	<th>Unit 1</th>
+	<th>C2</th>
+	<th>Unit 2</th>
+	<th>Formula</th>
+	<th>Comments</th>
+	<th>Action</th>
+</tr>
+</thead>
+<tbody id="toolingTable">
+<tr data-id='1' data-tool='' data-process='' data-category='General' data-cost='' data-units='' data-c1='0.0' data-unit1='unit' data-c2='' data-unit2='' data-formula=''>
+<td>1</td>
+<td></td>
+<td></td>
+<td>General</td>
+<td></td>
+<td></td>
+<td>0.0</td>
+<td>unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='2' data-tool='Braze - Brazing Fixture' data-process='Braze' data-category='Metal Joining' data-cost='[Needs Calc]' data-units='' data-c1='500.0' data-unit1='Number of Points' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>2</td>
+<td>Braze - Brazing Fixture</td>
+<td>Braze</td>
+<td>Metal Joining</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>500.0</td>
+<td>Number of Points</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Each point is a pickup or support point.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='3' data-tool='Welds - Welding Fixture' data-process='Weld' data-category='Metal Joining' data-cost='[Needs Calc]' data-units='' data-c1='500.0' data-unit1='Number of Points' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>3</td>
+<td>Welds - Welding Fixture</td>
+<td>Weld</td>
+<td>Metal Joining</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>500.0</td>
+<td>Number of Points</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Each point is a pickup or support point. For a spaceframe this would = the number of nodes + additional brackets or tabs.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='4' data-tool='Die Casting - Die' data-process='Die Casting' data-category='Metal Forming' data-cost='[Needs Calc]' data-units='' data-c1='10000.0' data-unit1='Number of Sliders' data-c2='2000.0' data-unit2='m^2' data-formula='((2*[C1])+(0.1*[C1][Size1]))+([C2][Size2])'>
+<td>4</td>
+<td>Die Casting - Die</td>
+<td>Die Casting</td>
+<td>Metal Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>10000.0</td>
+<td>Number of Sliders</td>
+<td>2000.0</td>
+<td>m^2</td>
+<td>((2*[C1])+(0.1*[C1][Size1]))+([C2][Size2])</td>
+<td>Per die not die set.  Minimum number of dies is 2 per die set.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='5' data-tool='Extrusion Die' data-process='Profile Extrusion' data-category='Metal Forming' data-cost='[Needs Calc]' data-units='' data-c1='10.0' data-unit1='profile perimeter in cm' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>5</td>
+<td>Extrusion Die</td>
+<td>Profile Extrusion</td>
+<td>Metal Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>10.0</td>
+<td>profile perimeter in cm</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Per full die assembly. Includes forward and backwards extrusion tools.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='6' data-tool='	Powder Metal Forming - Die' data-process='Powder Metal Forming' data-category='Metal Forming' data-cost='[Needs Calc]' data-units='' data-c1='10000.0' data-unit1='Number of dies' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>6</td>
+<td>	Powder Metal Forming - Die</td>
+<td>Powder Metal Forming</td>
+<td>Metal Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>10000.0</td>
+<td>Number of dies</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Per die not die set.  Minimum number of dies is 2 per die set.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='7' data-tool='Sand Casting - Die' data-process='Sand Casting' data-category='Metal Forming' data-cost='[Needs Calc]' data-units='' data-c1='5000.0' data-unit1='Number of Checks' data-c2='100.0' data-unit2='m^2' data-formula='([C1]*(2+[size1]))+([C2]*[Size2])'>
+<td>7</td>
+<td>Sand Casting - Die</td>
+<td>Sand Casting</td>
+<td>Metal Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>5000.0</td>
+<td>Number of Checks</td>
+<td>100.0</td>
+<td>m^2</td>
+<td>([C1]*(2+[size1]))+([C2]*[Size2])</td>
+<td>Includes furnace, 1x cope and drag tool, and casting sand. Cost is independent of number of individual parts per individual casting. Costing on pattern per m2 for all surfaces of each individual part, except surface area of core/s where used.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='8' data-tool='Sand Casting - Sand Core Package' data-process='Sand Casting' data-category='Metal Forming' data-cost='[Needs Calc]' data-units='' data-c1='500.0' data-unit1='Number of Checks' data-c2='100.0' data-unit2='m^2' data-formula='[C1]*(1+([size1]/10))+([C2]*[Size2])'>
+<td>8</td>
+<td>Sand Casting - Sand Core Package</td>
+<td>Sand Casting</td>
+<td>Metal Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>500.0</td>
+<td>Number of Checks</td>
+<td>100.0</td>
+<td>m^2</td>
+<td>[C1]*(1+([size1]/10))+([C2]*[Size2])</td>
+<td>Used in conjunction with" Sand Casting - Die" for any core inside a part. Cost per m^2 of each individual core per individual part.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='9' data-tool='Sheet Metal Stamping Die' data-process='Sheet Metal Stamping' data-category='Metal Forming' data-cost='[Needs Calc]' data-units='' data-c1='20000.0' data-unit1='m^3 of final part volume' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>9</td>
+<td>Sheet Metal Stamping Die</td>
+<td>Sheet Metal Stamping</td>
+<td>Metal Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>20000.0</td>
+<td>m^3 of final part volume</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Tool used to form sheet metal to a complex shape in a single pass. Requires trimming after operation to form edges of part to shape.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='10' data-tool='Sheet Metal Spinning Die' data-process='Spinning, Metal' data-category='Metal Forming' data-cost='[Needs Calc]' data-units='' data-c1='20000.0' data-unit1='m^3 of final part volume' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>10</td>
+<td>Sheet Metal Spinning Die</td>
+<td>Spinning, Metal</td>
+<td>Metal Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>20000.0</td>
+<td>m^3 of final part volume</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Tool used to spin sheetmetal to complex cylindrical shape. Requires cutting of blanking material prior to spinning operation.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='11' data-tool='	Plastic injection molding - Die' data-process='Plastic injection molding' data-category='Plastic/ Rubber Forming' data-cost='[Needs Calc]' data-units='' data-c1='5000.0' data-unit1='Number of Sliders' data-c2='10000.0' data-unit2='m^2' data-formula='((2*[C1])+(0.1*[C1][Size1]))+([C2][Size2])'>
+<td>11</td>
+<td>	Plastic injection molding - Die</td>
+<td>Plastic injection molding</td>
+<td>Plastic/ Rubber Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>5000.0</td>
+<td>Number of Sliders</td>
+<td>10000.0</td>
+<td>m^2</td>
+<td>((2*[C1])+(0.1*[C1][Size1]))+([C2][Size2])</td>
+<td>1x core and cavity tool, ejection system, plate assembly, runner plate. Variable cost from number of slider axis' required to mold part, and surface are of part been tooled.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='12' data-tool='Vacuum Forming Die' data-process='Vacuum Form' data-category='Plastic/ Rubber Forming' data-cost='[Needs Calc]' data-units='' data-c1='1000.0' data-unit1='m^2' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>12</td>
+<td>Vacuum Forming Die</td>
+<td>Vacuum Form</td>
+<td>Plastic/ Rubber Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>1000.0</td>
+<td>m^2</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Surface area of part been vacuum formed.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='13' data-tool='Pouring Fixture, Expanding Foam' data-process='Liquid Apply - Pour Expanding Foam' data-category='Plastic/ Rubber Forming' data-cost='[Needs Calc]' data-units='' data-c1='10000.0' data-unit1='m^2' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>13</td>
+<td>Pouring Fixture, Expanding Foam</td>
+<td>Liquid Apply - Pour Expanding Foam</td>
+<td>Plastic/ Rubber Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>10000.0</td>
+<td>m^2</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Use surface area of tool that is used to form part geometry, e.g. fully expanded final volume.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='14' data-tool='Pouring Fixture, Resin Casting' data-process='Liquid Casting' data-category='Plastic/ Rubber Forming' data-cost='[Needs Calc]' data-units='' data-c1='10000.0' data-unit1='m^2' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>14</td>
+<td>Pouring Fixture, Resin Casting</td>
+<td>Liquid Casting</td>
+<td>Plastic/ Rubber Forming</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>10000.0</td>
+<td>m^2</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Use surface area of tool that is used to form part geometry, e.g. fully expanded final volume.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='15' data-tool='Lamination - Flat Panel Tool' data-process='Cure' data-category='Composites' data-cost='[Needs Calc]' data-units='' data-c1='1500.0' data-unit1='m^2' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>15</td>
+<td>Lamination - Flat Panel Tool</td>
+<td>Cure</td>
+<td>Composites</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>1500.0</td>
+<td>m^2</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Use surface area of tool that is used to form part geometry.  To use this tooling type composite part must have geometry that is possible to obtain from sheet metal tool with no complex curvature or shape.  For example flat panel parts are allowed or parts with curvature in only one axis.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='16' data-tool='Lamination - Mold Tool' data-process='Cure' data-category='Composites' data-cost='[Needs Calc]' data-units='' data-c1='20000.0' data-unit1='m^2' data-c2='' data-unit2='' data-formula='[C1]*[Size1]'>
+<td>16</td>
+<td>Lamination - Mold Tool</td>
+<td>Cure</td>
+<td>Composites</td>
+<td>[Needs Calc]</td>
+<td></td>
+<td>20000.0</td>
+<td>m^2</td>
+<td></td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>Use surface area of tool that is used to form part geometry.</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='17' data-tool='PCB Stensil' data-process='Solder Paste Apply' data-category='PCB Assembly' data-cost='700' data-units='unit' data-c1='' data-unit1='' data-c2='' data-unit2='' data-formula='unit'>
+<td>17</td>
+<td>PCB Stensil</td>
+<td>Solder Paste Apply</td>
+<td>PCB Assembly</td>
+<td>700</td>
+<td>unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>unit</td>
+<td>One side of PCB only, stencil for solder paste application</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+<tr data-id='18' data-tool='PCB component positioning jig' data-process='PCB Assembly, Component Assembly' data-category='PCB Assembly' data-cost='50.0' data-units='component' data-c1='' data-unit1='' data-c2='' data-unit2='' data-formula=''>
+<td>18</td>
+<td>PCB component positioning jig</td>
+<td>PCB Assembly, Component Assembly</td>
+<td>PCB Assembly</td>
+<td>50.0</td>
+<td>component</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>One side of PCB only, used for surface mount component hand positioning OR machine placement</td>
+<td><button onclick="addToSelectedToolingTable(this)">Add to List</button></td>
+</tr>
+</tbody>
+</table>

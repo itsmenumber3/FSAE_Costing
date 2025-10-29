@@ -1,0 +1,1043 @@
+ID,Material,Supplier,Category,Size 1,Unit 1,Size 2,Unit 2,Size 3,Unit 3,C1,C2,Formula,Cost,Comments
+1,Bearing Ball - Steel,Any,Bearings,,mm,,,,,0.003,0.05,([C1]*[Size1])+[C2],[Needs Calculation],Any steel material. This material is for a single steel sphere ball - not a complete bearing.
+2,Bearing - Ball - Angular Contact - Ceramic Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.2,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+3,Bearing - Ball - Angular Contact - Steel Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.1,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+4,Bearing - Ball - Deep Groove - Ceramic Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.2,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+5,Bearing - Ball - Deep Groove - Steel Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.1,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+6,Bearing - Ball - Radial - Ceramic Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.2,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+7,Bearing - Ball - Radial - Steel Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.1,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+8,Bearing - Ball - Thrust - Ceramic Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.02,0.15,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Not to be used for wheel bearings.
+9,Bearing - Ball - Thrust - Steel Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.02,0.15,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Not to be used for wheel bearings.
+10,Bearing - Cylindrical Roller,Any,Bearings,Outer diameter,mm,Length of Bearing,mm,,,0.0045,3.6,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Not to be used for wheel bearings.
+11,Bearing - Double Row - Ball - Angular Contact - Ceramic Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.2,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+12,Bearing - Double Row - Ball - Angular Contact - Steel Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.1,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+13,Bearing - Double Row - Ball - Deep Groove - Ceramic Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.2,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+14,Bearing - Double Row - Ball - Deep Groove - Steel Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.1,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+15,Bearing - Double Row - Ball - Radial - Ceramic Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.2,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+16,Bearing - Double Row - Ball - Radial - Steel Balls,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.1,0.5,[C1]*(([Size2]*([Size1]^2))^[C2]),[Needs Calculation],Not to be used for wheel bearings.
+17,Bearing - Linear - Closed,Any,Bearings,Outer diameter,mm,Length,mm,,,0.0001,7.38,([C1]*([Size1]^2)*[Size2])+[C2],[Needs Calculation],Use with end-supported shafts.
+18,Bearing - Linear - Open,Any,Bearings,Outer diameter,mm,Length,mm,,,0.00012,13.1,([C1]*([Size1]^2)*[Size2])+[C2],[Needs Calculation],Use with continuously supported shafts or where access to shaft ends is not possible.
+19,Bearing - Needle,Any,Bearings,Outer diameter,mm,Length of Bearing,mm,,,0.0045,3.6,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Any style of needle bearing. Not for wheel bearing use.
+20,Bearing - Spherical - Industrial,Any,Bearings,bore size (diameter of hole in spherical bearing),mm,,,,,0.03,5,([C1]*([Size1]^2))+[C2],[Needs Calculation],for general purpose use - such as wing mounts
+21,Bearing - Spherical - Suspension,Any,Bearings,bore size (diameter of hole in spherical bearing),mm,,,,,0.05,5,([C1]*([Size1]^2))+[C2],[Needs Calculation],for higher load cases and higher reliability requirements
+22,Bearing - Tapered Needle,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.0045,10.45,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Cost includes outer ring - inner ring and roller assembly. Not to be used for wheel bearings.
+23,Bearing - Tapered Roller,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.0045,10.45,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Cost includes outer ring - inner ring and roller assembly. Not to be used for wheel bearings.
+24,Bearing - Thrust Needle Roller - Cage Assembly,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.02,0.15,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Cost includes cage assembly but no washers. Not to be used for wheel bearings.
+25,Bearing - Thrust Needle Roller - Washers,Any,Bearings,Outer diameter,mm,Thickness,mm,,,0.0003,0.13,([C1]*([Size1]^2)*[Size2])+[C2],[Needs Calculation],For thrust bearings. Not to be used for wheel bearings.
+26,Rod End - Aluminum,Any,Bearings,bore size (diameter of hole in spherical bearing),mm,,,,,0.05,3.8,([C1]*([Size1]^2))+[C2],[Needs Calculation],Includes male/female and left/right threads.
+27,Rod End - Industrial,Any,Bearings,bore size (diameter of hole in spherical bearing),mm,,,,,0.02,1.216,([C1]*([Size1]^2))+[C2],[Needs Calculation],Not for Suspension. Includes male/female and left/right threads.
+28,Rod End - Suspension,Any,Bearings,bore size (diameter of hole in spherical bearing),mm,,,,,0.05,5,([C1]*([Size1]^2))+[C2],[Needs Calculation],Includes male/female and left/right threads.
+29,Wheel Bearing - Ball - Angular Contact,Any,Bearings,Outer Diameter,mm,Thickness,mm,,,0.4,0.5,[C1]*((([Size1]^2)*[Size2])^[C2]),[Needs Calculation],Higher load capacity bearings intended for wheel/hub applications.
+30,Wheel Bearing - Ball - Deep Groove,Any,Bearings,Outer Diameter,mm,Thickness,mm,,,0.4,0.5,[C1]*((([Size1]^2)*[Size2])^[C2]),[Needs Calculation],Higher load capacity bearings intended for wheel/hub applications.
+31,Wheel Bearing - Ball - Radial,Any,Bearings,Outer Diameter,mm,Thickness,mm,,,0.4,0.5,[C1]*((([Size1]^2)*[Size2])^[C2]),[Needs Calculation],Higher load capacity bearings intended for wheel/hub applications.
+32,Wheel Bearing - Double Row - Ball - Angular Contact,Any,Bearings,Outer Diameter,mm,Thickness,mm,,,0.4,0.5,[C1]*((([Size1]^2)*[Size2])^[C2]),[Needs Calculation],Higher load capacity bearings intended for wheel/hub applications.
+33,Wheel Bearing - Double Row - Ball - Deep Groove,Any,Bearings,Outer Diameter,mm,Thickness,mm,,,0.4,0.5,[C1]*((([Size1]^2)*[Size2])^[C2]),[Needs Calculation],Higher load capacity bearings intended for wheel/hub applications.
+34,Wheel Bearing - Double Row - Ball - Radial,Any,Bearings,Outer Diameter,mm,Thickness,mm,,,0.4,0.5,[C1]*((([Size1]^2)*[Size2])^[C2]),[Needs Calculation],Higher load capacity bearings intended for wheel/hub applications.
+35,Wheel Bearing - Tapered Needle,Any,Bearings,Outer Diameter,mm,Thickness,mm,,,0.009,20.9,[C1]*[Size1]*[Size2]+[C2],[Needs Calculation],Higher load capacity bearings intended for wheel/hub applications.
+36,Wheel Bearing - Tapered Roller,Any,Bearings,Outer Diameter,mm,Thickness,mm,,,0.009,20.9,[C1]*[Size1]*[Size2]+[C2],[Needs Calculation],Higher load capacity bearings intended for wheel/hub applications.
+37,90-Degree Coupler - Tilton 72-560,Tilton,Brake System,,unit,,,,,,,,45,
+38,90-Degree Coupler - Tilton 72-561,Tilton,Brake System,,unit,,,,,,,,47.5,
+39,90-Degree Coupler - Tilton 72-562,Tilton,Brake System,,unit,,,,,,,,50,
+40,ABS Kit and ESP Module - Bosch - ESP-9,Bosch,Brake System,,unit,,,,,,,,500,ESP-9 module only. Does not include wiring or external sensors.
+41,Balance Bar Cable Adjuster - BrakeOMeter - A16,BrakeOMeter,Brake System,,unit,,,,,,,,112.5,Includes handle - cable and decals
+42,Balance Bar Cable Adjuster - Racetech - Any BBAxx series,Racetech,Brake System,,unit,,,,,,,,45,
+43,Balance Bar Cable Adjuster - Right Angle Drive - AP CP5500-10,AP,Brake System,,unit,,,,,,,,103,
+44,Balance Bar Cable Adjuster - Sandtler - 128154,Sandtler,Brake System,,unit,,,,,,,,73,
+45,Balance Bar - AP - CP5500-9,AP,Brake System,,unit,,,,,,,,270,
+46,Balance Bar - AP - CP5520-4,AP,Brake System,,unit,,,,,,,,300,
+47,Balance Bar - Brake - Student Built,Student Built,Brake System,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+48,Balance Bar - OBP -OBPCB010,OBP,Brake System,,unit,,,,,,,,20,
+49,Balance Bar - Sandtler - 128153,Sandtler,Brake System,,unit,,,,,,,,65,
+50,Balance Bar - Sandtler - 128154,Sandtler,Brake System,,unit,,,,,,,,73,
+51,Balance Bar - Tilton - 72-250,Tilton,Brake System,,unit,,,,,,,,30,
+52,Balance Bar - Tilton - 72-260,Tilton,Brake System,,unit,,,,,,,,30,
+53,Balance Bar - Tilton - 72-280,Tilton,Brake System,,unit,,,,,,,,312.5,
+54,Balance Bar - Tilton - 72-281,Tilton,Brake System,,unit,,,,,,,,325,
+55,Balance Bar - Tilton - 72-300,Tilton,Brake System,,unit,,,,,,,,32,
+56,Balance Bar - Timms Autoteile - 013 901,Timms Autoteile,Brake System,,unit,,,,,,,,28.4,
+57,Balance Bar - Wilwood - 340-4745,Wilwood,Brake System,,unit,,,,,,,,30,
+58,Balance Bar Cable Adjuster - AP CP2905-8,AP,Brake System,,unit,,,,,,,,80,
+59,Balance Bar Cable Adjuster - Optimum Balance Prod,Optimum Balance Products,Brake System,,unit,,,,,,,,22,
+60,Brake Caliper - AP - CP2577,AP,Brake System,,unit,,,,,,,,125,
+61,Brake Caliper - AP - CP3696-6E0,AP,Brake System,,unit,,,,,,,,77.5,
+62,Brake Caliper - AP - CP4226,AP,Brake System,,unit,,,,,,,,112.5,
+63,Brake Caliper - AP - CP4227,AP,Brake System,,unit,,,,,,,,200,
+64,Brake Caliper - AP - CP4488,AP,Brake System,,unit,,,,,,,,490,
+65,Brake Caliper - AP - CP7003,AP,Brake System,,unit,,,,,,,,100,
+66,Brake Caliper - AP - CP7853,AP,Brake System,,unit,,,,,,,,340.5,
+67,Brake Caliper - Beringer - 2D1,Beringer,Brake System,,unit,,,,,,,,83,
+68,Brake Caliper - Beringer - 4H02,Beringer,Brake System,,unit,,,,,,,,110,
+69,Brake Caliper - Beringer - 4H12,Beringer,Brake System,,unit,,,,,,,,110,
+70,Brake Caliper - Brembo - 120.A441.30,Brembo,Brake System,,unit,,,,,,,,395,
+71,Brake Caliper - Brembo - 20.5161.46/P32F,Brembo,Brake System,,unit,,,,,,,,50,
+72,Brake Caliper - Brembo - 20.5165.89/P4.30/34,Brembo,Brake System,,unit,,,,,,,,117.5,
+73,Brake Caliper - Brembo - 20.6001/P2-24,Brembo,Brake System,,unit,,,,,,,,350,
+74,Brake Caliper - Brembo - 20.6101/GP4-24,Brembo,Brake System,,unit,,,,,,,,450,
+75,Brake Caliper - Brembo - 20.6950.10,Brembo,Brake System,,unit,,,,,,,,70,
+76,Brake Caliper - Brembo - 20.6950.11/P32G,Brembo,Brake System,,unit,,,,,,,,70,
+77,Brake Caliper - Brembo - 20.6950.21/P32G,Brembo,Brake System,,unit,,,,,,,,70,
+78,Brake Caliper - Brembo - 20.6951.12/P34G,Brembo,Brake System,,unit,,,,,,,,70,
+79,Brake Caliper - Brembo - 20.6951.50/P34C,Brembo,Brake System,,unit,,,,,,,,70,
+80,Brake Caliper - Brembo - 20.6960.10/P30G,Brembo,Brake System,,unit,,,,,,,,62.82,
+81,Brake Caliper - Brembo - 20.B852.30/P2.34e,Brembo,Brake System,,unit,,,,,,,,101.5,
+82,Brake Caliper - Comet 650 - Front,Comet,Brake System,,unit,,,,,,,,43,
+83,Brake Caliper - Formula-Italy - MTC 350cc,Formula-Italy,Brake System,,unit,,,,,,,,52,
+84,Brake Caliper - GB Moto - mini race,GB Moto,Brake System,,unit,,,,,,,,78,
+85,Brake Caliper - Harrison - 121019P,Harrison,Brake System,,unit,,,,,,,,162,
+86,Brake Caliper - Harrison - 222004P,Harrison,Brake System,,unit,,,,,,,,94,
+87,Brake Caliper - Harrison - 222005P,Harrison,Brake System,,unit,,,,,,,,94,
+88,Brake Caliper - Honda - 45150-HN6-006,Honda/Nissin,Brake System,,unit,,,,,,,,30,
+89,Brake Caliper - Honda - 45150-HP1-006,Honda/Nissin,Brake System,,unit,,,,,,,,55,
+90,Brake Caliper - Hyper Racing - HBS 366-050,Hyper Racing,Brake System,,unit,,,,,,,,70,
+91,Brake Caliper - ISR - 22-028,ISR,Brake System,,unit,,,,,,,,65,
+92,Brake Caliper - ISR - 22-034,ISR,Brake System,,unit,,,,,,,,240,Same cost left and right calipers
+93,Brake Caliper - ISR - 22-036,ISR,Brake System,,unit,,,,,,,,77.5,
+94,Brake Caliper - ISR - 22-048,ISR,Brake System,,unit,,,,,,,,96,
+95,Brake Caliper - ISR - 22-049,ISR,Brake System,,unit,,,,,,,,97,
+96,Brake Caliper - ISR - 22-050-OA,ISR,Brake System,,unit,,,,,,,,218.88,
+97,Brake Caliper - Magura - 908.1,Magura,Brake System,,unit,,,,,,,,226,
+98,Brake Caliper - NISSIN - 08-1CP-32-15,Nissin,Brake System,,unit,,,,,,,,82,
+99,Brake Caliper - NISSIN - 08-2CP-25-08,Nissin,Brake System,,unit,,,,,,,,96,
+100,Brake Caliper - NISSIN - 08-2CT-25-06,Nissin,Brake System,,unit,,,,,,,,109,
+101,Brake Caliper - NISSIN - 08-2CT-38-07,Nissin,Brake System,,unit,,,,,,,,109,
+102,Brake Caliper - Polaris - 1910825/1910826,Polaris,Brake System,,unit,,,,,,,,66,Cost applies to either part number (similar part one left hand one right hand)
+103,Brake Caliper - Pretech - P400,Pretech,Brake System,,unit,,,,,,,,125,Same price for left and right calipers.
+104,Brake Caliper - PVM - 2-Piston Monoblock Radial Mount,PVM,Brake System,,unit,,,,,,,,225,
+105,Brake Caliper - PVM - 6-piston Monoblock Radial Mount,PVM,Brake System,,unit,,,,,,,,600,
+106,Brake Caliper - PVM - Front 4-Piston Monoblock Radial Mount,PVM,Brake System,,unit,,,,,,,,385,
+107,Brake Caliper - PVM - Rear 4-Piston Monoblock Radial Mount,PVM,Brake System,,unit,,,,,,,,225,
+108,Brake Caliper - Red Devil -240 Sprint,Red Devil,Brake System,,unit,,,,,,,,147.5,Same price for left and right calipers.
+109,Brake Caliper - Spiegler - S070,Spiegler,Brake System,,unit,,,,,,,,207,Same price for left and right calipers.
+110,Brake Caliper - Spiegler - S108,Spiegler,Brake System,,unit,,,,,,,,257,Same price for left and right calipers.
+111,Brake Caliper - STAGE6-RD - S6-1400375/OR,Stage6,Brake System,,unit,,,,,,,,95.75,Same price for left and right calipers
+112,Brake Caliper - Student Built,Student Built,Brake System,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+113,Brake Caliper - Tokico - 45150-MEL-023,Tokico,Brake System,,unit,,,,,,,,75,
+114,Brake Caliper - Wilwood - Billet Dynalite Side Inlet 120-5081,Wilwood,Brake System,,unit,,,,,,,,85,
+115,Brake Caliper - Wilwood - Billet Dynalite Single,Wilwood,Brake System,,unit,,,,,,,,50,
+116,Brake Caliper - Wilwood - Billet NDL,Wilwood,Brake System,,unit,,,,,,,,78,
+117,Brake Caliper - Wilwood - Dynalite Single Floater,Wilwood,Brake System,,unit,,,,,,,,50,
+118,Brake Caliper - Wilwood - DynaPro Radial,Wilwood,Brake System,,unit,,,,,,,,110,
+119,Brake Caliper - Wilwood - DynaPro Single,Wilwood,Brake System,,unit,,,,,,,,53,
+120,Brake Caliper - Wilwood - Forged Dynalite,Wilwood,Brake System,,unit,,,,,,,,68,
+121,Brake Caliper - Wilwood - GP200,Wilwood,Brake System,,unit,,,,,,,,49.5,
+122,Brake Caliper - Wilwood - GP310,Wilwood,Brake System,,unit,,,,,,,,105,
+123,Brake Caliper - Wilwood - GP320,Wilwood,Brake System,,unit,,,,,,,,98,
+124,Brake Caliper - Wilwood - Kart,Wilwood,Brake System,,unit,,,,,,,,58,
+125,Brake Caliper - Wilwood - NDL,Wilwood,Brake System,,unit,,,,,,,,70,
+126,Brake Caliper - Wilwood - PS-1,Wilwood,Brake System,,unit,,,,,,,,46,
+127,Brake Caliper - Yamaha (YZF 450) - 5TG-2580T-00-00,Yamaha,Brake System,,unit,,,,,,,,91,
+128,Brake Hard Line Any Material (All Cost as Made),Cost as made,Brake System,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+129,Brake Light Pressure Switch Banjo Bolt,Any,Brake System,,unit,,,,,,,,8,
+130,Brake Pad - Aluminum or MMC Rotor,Any,Brake System,,mm^3,,,,,,,0.0004*[Size1],[Needs Calculation],Volume of pad and backing plate to be included in calculation
+131,Brake Pad - Iron or Steel Rotor,Any,Brake System,,mm^3,,,,,,,0.0002*[Size1],[Needs Calculation],Volume of pad and backing plate to be included in calculation.
+132,Brake Rotors (All Cost as Made),Cost as made,Brake System,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+133,Carbon Fiber Reinf Carbon,Any,Brake System,,mm^3,,,,,,,0.0092*[Size1],[Needs Calculation],https://en.wikipedia.org/wiki/Reinforced_carbon%E2%80%93carbon   CFRC is specialty material used in brake rotors - pads - and other specific applications. Not for student-built composite panels or for purchased Carbon Fiber composite panels. Cost purchased CF panels as Made.
+134,Carbon Fiber Reinf Silicon Carbide - Brake Pads,Any,Brake System,,mm^3,,,,,,,0.0012*[Size1],[Needs Calculation],Note: actual cost is $0.0012 even though display shows $0.01 actual value is used in math.
+135,Carbon Fiber Reinf Silicon Carbide - Brake Rotors,Any,Brake System,,mm^3,,,,,,,0.0092*[Size1],[Needs Calculation],Note: actual cost is $0.0092 even though display shows $0.01 actual value is used in math.
+136,Hydraulic Fluid Reservoir - Remote (Plastic),Any,Brake System,,unit,,,,,,,,5,Includes lid
+137,Master Cyilnder - ISR - 21-010-OE,ISR,Brake System,,unit,,,,,,,,81,
+138,Master Cylinder - AP - CP2623,AP,Brake System,,unit,,,,,,,,81.5,
+139,Master Cylinder - AP - CP3756,AP,Brake System,,unit,,,,,,,,97,
+140,Master Cylinder - AP - CP4400,AP,Brake System,,unit,,,,,,,,117.5,
+141,Master Cylinder - AP - CP4623,AP,Brake System,,unit,,,,,,,,68.5,
+142,Master Cylinder - AP - CP5854,AP,Brake System,,unit,,,,,,,,203.5,
+143,Master Cylinder - AP - CP5855,AP,Brake System,,unit,,,,,,,,260,
+144,Master Cylinder - AP - CP6465,AP,Brake System,,unit,,,,,,,,203.5,
+145,Master Cylinder - AP - CP7855,AP,Brake System,,unit,,,,,,,,174.5,
+146,Master Cylinder - Beck Arnley - 072-9455,Beck Arnley,Brake System,,unit,,,,,,,,45,
+147,Master Cylinder - Beringer MC12.7 x 22,Beringer,Brake System,,unit,,,,,,,,160.59,
+148,Master Cylinder - Brembo - 10.4776.10,Brembo,Brake System,,unit,,,,,,,,26,
+149,Master Cylinder - Brembo - 10.4776.20,Brembo,Brake System,,unit,,,,,,,,26,
+150,Master Cylinder - Brembo - 10.4776.65,Brembo,Brake System,,unit,,,,,,,,46.5,
+151,Master Cylinder - Brembo - 10.6815.16/97,Brembo,Brake System,,unit,,,,,,,,193,Single Nut Fixing
+152,Master Cylinder - Brembo - 10.9243.54/96,Brembo,Brake System,,unit,,,,,,,,167.5,Two Bolt Fixing
+153,Master Cylinder - Brembo - XA3.G1.A2/L2,Brembo,Brake System,,unit,,,,,,,,317,Front Pivot Fixing with Vertical Bearing
+154,Master Cylinder - Brembo - XA6.C2.3,Brembo,Brake System,,unit,,,,,,,,205,
+155,Master Cylinder - Centric Parts - CE130.51017,Centric,Brake System,,unit,,,,,,,,51,
+156,Master Cylinder - Girling,Girling,Brake System,,unit,,,,,,,,44,
+157,Master Cylinder - Honda CBR600F4i - 43510MBW006,Honda,Brake System,,unit,,,,,,,,127.2,
+158,Master Cylinder - Hyundai Mobis - 41610-2D100,Hyundai Mobis,Brake System,,unit,,,,,,,,28,
+159,Master Cylinder - Magura - 10.5mm,Magura,Brake System,,unit,,,,,,,,55,
+160,Master Cylinder - Magura - 770.1,Magura,Brake System,,unit,,,,,,,,222.5,
+161,Master Cylinder - Magura - 770.50,Magura,Brake System,,unit,,,,,,,,222.5,
+162,Master Cylinder - New Concept Products - G3,New Concept Products,Brake System,,unit,,,,,,,,32.5,
+163,Master Cylinder - NISSIN - 08-2RM-14-02,Nissin,Brake System,,unit,,,,,,,,55,
+164,Master Cylinder - NISSIN - 08-4RM-15-05,Nissin,Brake System,,unit,,,,,,,,57,
+165,Master cylinder - Nissin - 153-M00-125B,Nissin,Brake System,,unit,,,,,,,,55,
+166,Master Cylinder - Student Made,Student Built,Brake System,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+167,Master Cylinder - Suzuki OEM 69600-16G00,Suzuki,Brake System,,unit,,,,,,,,65,
+168,Master Cylinder - Tilton - Model 73,Tilton,Brake System,,unit,,,,,,,,27.5,
+169,Master Cylinder - Tilton - Model 74,Tilton,Brake System,,unit,,,,,,,,39.5,
+170,Master Cylinder - Tilton - Model 75,Tilton,Brake System,,unit,,,,,,,,49.5,
+171,Master Cylinder - Tilton - Model 76,Tilton,Brake System,,unit,,,,,,,,62.5,
+172,Master Cylinder - Tilton - Model 77,Tilton,Brake System,,unit,,,,,,,,197.5,
+173,Master Cylinder - Tilton - Model 78,Tilton,Brake System,,unit,,,,,,,,117.5,
+174,Master Cylinder - Tonykart - BS5 0029.E0,Tonykart,Brake System,,unit,,,,,,,,130,
+175,Master Cylinder - Tripmatic & Speed 18771,Tripmatic,Brake System,,unit,,,,,,,,30.5,
+176,Master Cylinder - Wilwood - 260-10371,Wilwood,Brake System,,unit,,,,,,,,43,
+177,Master Cylinder - Wilwood - 260-10373,Wilwood,Brake System,,unit,,,,,,,,43,
+178,Master Cylinder - Wilwood - 260-1304,Wilwood,Brake System,,unit,,,,,,,,27,
+179,Master Cylinder - Wilwood - 260-2636,Wilwood,Brake System,,unit,,,,,,,,27,
+180,Master Cylinder - Wilwood - 260-4201,Wilwood,Brake System,,unit,,,,,,,,37.5,
+181,Master Cylinder - Wilwood - 260-5520,Wilwood,Brake System,,unit,,,,,,,,39.4,
+182,Master Cylinder - Wilwood - 260-6087,Wilwood,Brake System,,unit,,,,,,,,26,
+183,Proportioning Valve - Hydraulic,Any,Brake System,,unit,,,,,,,,35,
+184,Proportioning Valve - Tilton - 90-1000,Tilton,Brake System,,unit,,,,,,,,49.5,
+185,Proportioning Valve - Tilton - 90-1003,Tilton,Brake System,,unit,,,,,,,,49.5,
+186,Proportioning Valve - Tilton - 90-2000,Tilton,Brake System,,unit,,,,,,,,49.5,
+187,Proportioning Valve - Tilton - 90-2003,Tilton,Brake System,,unit,,,,,,,,49.5,
+188,Proportioning Valve - Wilwood - 260-10922,Wilwood,Brake System,,unit,,,,,,,,22.65,
+189,Proportioning Valve - Wilwood - 260-11179,Wilwood,Brake System,,unit,,,,,,,,49.5,
+190,Proportioning Valve - Wilwood - 260-12627,Wilwood,Brake System,,unit,,,,,,,,22.65,
+191,Remote Brake Bias Adjuster - AP Racing - CP2905-8,AP,Brake System,,unit,,,,,,,,45.5,
+192,Remote Brake Bias Adjuster - Tilton 72-408,Tilton,Brake System,,unit,,,,,,,,97.5,
+193,Remote Brake Bias Adjuster - Tilton 72-501,Tilton,Brake System,,unit,,,,,,,,33.25,
+194,Remote Brake Bias Adjuster - Wilwood - 340-4990,Wilwood,Brake System,,unit,,,,,,,,26,
+195,Slave Cylinder - CNC - SERIES 305,CNC,Brake System,,unit,,,,,,,,35,
+196,Slave Cylinder - Protodie - H106LR,Protodie,Brake System,,unit,,,,,,,,40,
+197,Bellcranks or Rockers (All Cost as Made),Cost as made,Chassis,,unit,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+198,Hubs (All Cost as Made),Cost as made,Chassis,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+199,Uprights (All cost as made),Cost as made,Chassis,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+200,Adhesive Film,Any,Composite,,m^2,,,,,,,,0,Adhesive film for composites manufacturing - often used in multi-stage pre-preg molding of panels. Requires Lamination
+201,Aramid (Kevlar) Fiber - 1 Ply - Pre-Impregnated,Any,Composite,Area of cloth,m^2,GSM of cloth,g/m^2,,,30,139,[C1]*[Size1]*[Size2]/[C2],[Needs Calculation],"For ""Pre-Preg"" cloth only. Includes resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. Final ply density = 1357.2kg/m^3. Assumed volumetic fibre to resin ratio = 0.696:0.304"
+202,Aramid (Kevlar) Fiber - 1 Ply - Dry Cloth,Any,Composite,Area of cloth,m^2,GSM of cloth,,,,150,,[C1]*[Size1],[Needs Calculation],"Dry Cloth - for Infusion or Wet Lay only. Both include resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. Final ply density = 1309.2kg/m^3. Assumed volumetic fibre to resin ratio = 1:1"
+203,Basalt Fiber - 1 Ply - Pre-Impregnated,Any,Composite,Area of cloth,m^2,GSM of cloth,g/m^2,,,55,348,[C1]*[Size1]*[Size2]/[C2],[Needs Calculation],"For ""Pre-Preg"" cloth only. Includes resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. Final ply density = 1917.4kg/m^3. Assumed volumetic fibre to resin ratio = 0.696:0.304"
+204,Basalt Fiber - 1 Ply - Dry Cloth,Any,Composite,Area of cloth,m^2,GSM of cloth,,,,110,,[C1]*[Size1],[Needs Calculation],"Dry Cloth - for Infusion or Wet Lay only. Both include resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. Final ply density = 1640.2kg/m^3. Assumed volumetic fibre to resin ratio = 1:1"
+205,Carbon Fiber - 1 Ply - Pre-Impregnated,Any,Composite,Area of cloth,m^2,GSM of cloth,g/m^2,,,25,87,[C1]*[Size1]*[Size2]/[C2],[Needs Calculation],"For ""Pre-Preg"" cloth only. Includes resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. Final ply density = 1578kg/m^3. Assumed volumetic fibre to resin ratio = 0.696:0.304"
+206,Carbon Fiber - 1 Ply - Dry Cloth,Any,Composite,Area of cloth,m^2,GSM of cloth,,,,200,,[C1]*[Size1],[Needs Calculation],"Dry Cloth - for Infusion or Wet Lay only. Both include resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. Final ply density = 1449.5kg/m^3. Assumed volumetic fibre to resin ratio = 1:1"
+207,Carbon Metallic Hybrid Composite - 1 Ply - Pre-Impregnated,Any,Composite,Area of cloth,m^2,GSM of cloth,g/m^2,,,4,7,[C1]*[Size1]*[Size2]/[C2],[Needs Calculation],"For ""Pre-Preg"" cloth only. Includes resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. No official density due to density variability. Assumed volumetic fibre to resin ratio = 0.7:0.3"
+208,Ceramic Matrix Composite - 1 Ply - Pre-Impregnated,Any,Composite,Area of cloth,m^2,GSM of cloth,g/m^2,,,5,7,[C1]*[Size1]*[Size2]/[C2],[Needs Calculation],"For ""Pre-Preg"" cloth only. Includes resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. No official density due to density variability. Assumed volumetic fibre to resin ratio = 0.7:0.3"
+209,Flax Fiber - 1 Ply - Pre-Impregnated,Any,Composite,Area of cloth,m^2,GSM of cloth,g/m^2,,,55,348,[C1]*[Size1]*[Size2]/[C2],[Needs Calculation],"For ""Pre-Preg"" cloth only. Includes resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. Final ply density = 1375.5kg/m^3. Assumed volumetic fibre to resin ratio = 0.696:0.304"
+210,Flax Fiber - 1 Ply - Dry Cloth,Any,Composite,Area of cloth,m^2,GSM of cloth,,,,110,,[C1]*[Size1],[Needs Calculation],"Dry Cloth - for Infusion or Wet Lay only. Both include resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. Final ply density = 1321.2kg/m^3. Assumed volumetic fibre to resin ratio = 1:1"
+211,Glass Fiber - 1 Ply - Pre-Impregnated,Any,Composite,Area of cloth,m^2,GSM of cloth,g/m^2,,,25,174,[C1]*[Size1]*[Size2]/[C2],[Needs Calculation],"For ""Pre-Preg"" cloth only. Includes resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. Final ply density = 1877.3kg/m^3. Assumed volumetic fibre to resin ratio = 0.696:0.304"
+212,Glass Fiber - 1 Ply - Dry Cloth,Any,Composite,Area of cloth,m^2,GSM of cloth,,,,100,,[C1]*[Size1],[Needs Calculation],"Dry Cloth - for Infusion or Wet Lay only. Both include resin. Use ""Cut (scissors - knife)"" to cut perimeter of panel from roll. Final ply density = 1619.3kg/m^3. Assumed volumetic fibre to resin ratio = 1:1"
+213,Honeycomb - Aluminum,Any,Composite,,kg,,,,,,,50*[Size1],[Needs Calculation],No official density due to density variability. Any cell size and density. Hand trimming allowed.
+214,Honeycomb - Cardboard,Any,Composite,,kg,,,,,,,10*[Size1],[Needs Calculation],No official density due to density variability. Any cell size and density. Hand trimming allowed.
+215,Honeycomb - Nomex,Any,Composite,,kg,,,,,,,125*[Size1],[Needs Calculation],No official density due to density variability. Any cell size and density. Hand trimming allowed.
+216,Honeycomb - Plastic,Any,Composite,,kg,,,,,,,20*[Size1],[Needs Calculation],No official density due to density variability - Any cell size and density. Hand trimming allowed.
+217,Polypropylene - High Modulus,Any,Composite,,kg,,,,,,,35*[Size1],[Needs Calculation],Density=900kg/m^3. Includes Tegris and Innegra fibers.
+218,Structural Core Material - Fibre Mat,Any,Composite,,kg,,,,,,,125*[Size1],[Needs Calculation],No official density due to density variability. Any fibre type and density. Hand trimming allowed.
+219,Structural Foam,Any,Composite,,kg,,,,,,,125*[Size1],[Needs Calculation],No official density due to density variability. Any cell size and density. Hand trimming allowed.
+220,Composite Panel Insert - Potted-in (NAS) Style - Torlon,Torlon,Composites,,unit,,,,,,,,2,Any Size
+221,Composite Panel Insert - Press Fit - Torlon,Torlon,Composites,,unit,,,,,,,,2,Any Size
+222,Composite tubes - (All cost as made),Cost as made,Composites,,unit,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+223,Controller - Active Differential,Any,Control Module,,unit,,,,,,,,200,
+224,Controller - Active Suspension,Any,Control Module,,unit,,,,,,,,200,
+225,Dashboard - Translogic Systems - Micro Dash,Tanslogic Systems,Control Module,,unit,,,,,,,,314,Dash display
+226,Dashboard/Datalogger - Holley AEM 30-5603F,AEM Performance Electronics by Holley,Control Module,,unit,,,,,,,,775,
+227,Datalogger - 2D - Formula Student Data Logger,2D,Control Module,,unit,,,,,,,,1020,2D Debus & Diebold MeBsysteme GmbH
+228,Datalogger - AEM - AQ-1,AEM,Control Module,,unit,,,,,,,,0,NO SCREEN DATALOGGER
+229,Datalogger - Aim EVO4,Aim,Control Module,,unit,,,,,,,,0,No screen data logger
+230,Datalogger - Aim EVO5,Aim,Control Module,,unit,,,,,,,,0,No screen datalogger
+231,Datalogger - Aim M3 XG LOG,Aim,Control Module,,unit,,,,,,,,590,
+232,Datalogger - Aim MXL 2,Aim,Control Module,,unit,,,,,,,,1000,Dash display data logger
+233,Datalogger - Aim MXL Pista,Aim,Control Module,,unit,,,,,,,,1000,Dash display data logger
+234,Datalogger - Bosch - DDU 7,Bosch,Control Module,,unit,,,,,,,,2350,Dash display with data logger
+235,Datalogger - Ipetronik - IPEhub2,Ipetronik,Control Module,,unit,,,,,,,,0,No screen datalogger
+236,Datalogger - Motec - ACL,MoTeC,Control Module,,unit,,,,,,,,0,no screen Datalogger
+237,Datalogger - Motec - ADL,MoTeC,Control Module,,unit,,,,,,,,1490,Dash display with data logger
+238,Datalogger - Motec - ADL2,MoTeC,Control Module,,unit,,,,,,,,1490,Dash display with data logger
+239,Datalogger - Motec - ADL3,MoTeC,Control Module,,unit,,,,,,,,1490,Dash display with data logger
+240,Datalogger - Motec - C125,MoTeC,Control Module,,unit,,,,,,,,1555,Dash display with data logger
+241,Datalogger - MoTeC - C185,MoTeC,Control Module,,unit,,,,,,,,2695,
+242,Datalogger - Motec - CDL3,MoTeC,Control Module,,unit,,,,,,,,1200,Dash display
+243,Datalogger - Motec - L120,MoTeC,Control Module,,unit,,,,,,,,0,no screen Datalogger
+244,Datalogger - Motec - M SVIM,MoTeC,Control Module,,unit,,,,,,,,0,no screen Datalogger Input module
+245,Datalogger - Murphy - Powerview 450,Murphy,Control Module,,unit,,,,,,,,450,Dash display with data logger
+246,Datalogger - Race Technologies - DL1,Race Technologies,Control Module,,unit,,,,,,,,0,No screen data logger
+247,Datalogger - Racepak - G2X Extreme,Racetek,Control Module,,unit,,,,,,,,0,No screen datalogger
+248,Datalogger - student built - no screen,Student Built,Control Module,,,,,,,,,,0,Student built no screen stand alone datalogger. Includes baseline enclosure - circuit board and circuitry for processing and storing necessary inputs and data. Does not include Sensors and wiring harness.
+249,ECU - AEM Plug & Play - AVM-30-1052U,AEM,Control Module,,unit,,,,,,,,725,
+250,ECU - AEM Plug & Play - Infinity-10 - 30-7100,AEM,Control Module,,unit,,,,,,,,1500,
+251,ECU - AEM Plug & Play - Infinity-12 - 30-7102,AEM,Control Module,,unit,,,,,,,,1777.75,
+252,ECU - AEM Plug & Play - Infinity-6 - 30-7106,AEM,Control Module,,unit,,,,,,,,778,
+253,ECU - AEM Plug & Play - Infinity-8 - 30-7101,AEM,Control Module,,unit,,,,,,,,1305.5,
+254,ECU - AEM Plug & Play - Infinity8h - 307108,AEM,Control Module,,unit,,,,,,,,717,
+255,ECU - AEM Wire & Play,AEM,Control Module,,unit,,,,,,,,751.92,
+256,ECU - AEM - Coil driver 30-2840,AEM,Control Module,,unit,,,,,,,,93.75,
+257,ECU - AEM - EMS-4 - 30-6905,AEM,Control Module,,unit,,,,,,,,472,
+258,ECU - Aeromotive - Fuel Pump Controller - 16306,Aeromotive,Control Module,,unit,,,,,,,,175,Only controls fuel pump pressure
+259,ECU - Autronic - SM4,Autronic,Control Module,,unit,,,,,,,,1150,
+260,ECU - Bosch Motorsport - HPI Box 1.1,Bosch,Control Module,,unit,,,,,,,,1200,
+261,ECU - Bosch Motorsport - MS3 Sport,Bosch,Control Module,,unit,,,,,,,,952,
+262,ECU - Bosch Motorsport - MS4.0 Sport,Bosch,Control Module,,unit,,,,,,,,1100,
+263,ECU - Bosch Motorsport - MS4.4 Sport - F01TA20068,Bosch,Control Module,,unit,,,,,,,,1400,
+264,ECU - Bosch Motorsport - MS6.1,Bosch,Control Module,,unit,,,,,,,,1890,
+265,ECU - Bosch Motorsport - MS6.2,Bosch,Control Module,,unit,,,,,,,,3425,
+266,ECU - Bosch Motorsport - MS6.3,Bosch,Control Module,,unit,,,,,,,,3859,
+267,ECU - Bosch Motorsport - MS6.4,Bosch,Control Module,,unit,,,,,,,,5441,
+268,ECU - DTA - S100 Pro,DTA,Control Module,,unit,,,,,,,,950,
+269,ECU - DTA - S40 Pro,DTA,Control Module,,unit,,,,,,,,495,
+270,ECU - DTA - S60 Pro,DTA,Control Module,,unit,,,,,,,,750,
+271,ECU - DTA - S80 Pro,DTA,Control Module,,unit,,,,,,,,850,
+272,ECU - Dynojet - Autotune (single channel) - AT-200,Dynojet,Control Module,,unit,,,,,,,,140,Requires Dynojet Powercommander
+273,ECU - Dynojet - LCD unit - LCD-100 &200,Dynojet,Control Module,,unit,,,,,,,,150,Dash display - Requires Dynojet Powercommander
+274,ECU - Dynojet - Power Commander V USB,Dynojet,Control Module,,unit,,,,,,,,200,Requires OEM ECU to also be included in cost
+275,ECU - Dynojet - Power Commander V-PTi USB,Dynojet,Control Module,,unit,,,,,,,,225,Requires OEM ECU to also be included in cost.� Pti version is for turbo applications
+276,ECU - Dynojet - Power Commender III USB,Dynojet,Control Module,,unit,,,,,,,,175,Requires OEM ECU to also be included in cost
+277,ECU - Ecotron - EV2106,Ecotron,Control Module,,unit,,,,,,,,350,SPC5606B based Vehicle Control Module - EV2106B01/Club Car 47620652001
+278,ECU - ECUMaster - EMU BLACK STANDALONE ECU,ECUMaster,Control Module,,unit,,,,,,,,467.08,
+279,ECU - Electromotive - TEC-GT,Electromotive,Control Module,,unit,,,,,,,,1000,
+280,ECU - Emtron SL6,Emtron,Control Module,,unit,,,,,,,,1500,6 channel ECU - 32MB datalogging storage - 3 axis accelerometer and barometric sensor built in
+281,ECU - EngineLab - EL1140L,EngineLab,Control Module,,unit,,,,,,,,1250,
+282,ECU - FuelTech - FT400 EFI,FuelTech,Control Module,,unit,,,,,,,,750,"Programmable ECU with 4 -3"" touchscreen display - electronic throttle control and closed loop."
+283,ECU - FuelTech - FT500 EFI,FuelTech,Control Module,,unit,,,,,,,,1050,"programmable sequential ECU with 4 -3"" touchscreen display and maps by 3D table"
+284,ECU - FuelTech - FT600 EFI,FuelTech,Control Module,,unit,,,,,,,,700.19,"Programmable ECU with 4.3"" touchscreen display."
+285,ECU - FuelTech - SparkPRO-1,FuelTech,Control Module,,unit,,,,,,,,64.5,Ignition module - 1 output
+286,ECU - FuelTech - SparkPRO-2,FuelTech,Control Module,,unit,,,,,,,,74.5,Ignition module - 2 outputs
+287,ECU - FuelTech - SparkPRO-4,FuelTech,Control Module,,unit,,,,,,,,119.5,Ignition module - 4 outputs
+288,ECU - Haltech - E11v2,Haltech,Control Module,,unit,,,,,,,,966,6 -8 c seq
+289,ECU - Haltech - E6x,Haltech,Control Module,,unit,,,,,,,,590,4 -6 -8 c
+290,ECU - Haltech - E8,Haltech,Control Module,,unit,,,,,,,,762,4 c seq
+291,ECU - Haltech - Elite 1500,Haltech,Control Module,,unit,,,,,,,,775,
+292,ECU - Haltech - Platinum Sport 2000 Long Flying Lead Kit,Haltech,Control Module,,unit,,,,,,,,850,
+293,ECU - Haltech - PS1000,Haltech,Control Module,,unit,,,,,,,,536,
+294,ECU - Life Racing - F88R,Life Racing,Control Module,,unit,,,,,,,,870,
+295,ECU - Link - G4 Storm,Link,Control Module,,unit,,,,,,,,647.5,
+296,ECU - Link - G4+ Thunder,Link,Control Module,,unit,,,,,,,,947.5,
+297,ECU - Link - G4X FuryX,Link,Control Module,,unit,,,,,,,,975,
+298,ECU - Magneti Marelli - SRA-E,Magneti Marelli,Control Module,,unit,,,,,,,,870,
+299,ECU - Magneti Marelli - SRA-EDL 4,Magneti Marelli,Control Module,,unit,,,,,,,,1275,
+300,ECU - Magneti Marelli - SRA-EDL 8,Magneti Marelli,Control Module,,unit,,,,,,,,1275,
+301,ECU - Magneti Marelli - SRT-E,Magneti Marelli,Control Module,,unit,,,,,,,,1945,
+302,ECU - Magneti Marelli - SRT-EDL 16,Magneti Marelli,Control Module,,unit,,,,,,,,2345,
+303,ECU - Magneti Marelli - SRT-EDL 32,Magneti Marelli,Control Module,,unit,,,,,,,,2745,
+304,ECU - McLaren MESL TAG-400,McLaren Electronic Systems,Control Module,,unit,,,,,,,,2500,
+305,ECU - Megasquirt,Megasquirt,Control Module,,unit,,,,,,,,400,Assembled with case
+306,ECU - Microsquirt,Megasquirt,Control Module,,unit,,,,,,,,400,Assembled with case
+307,ECU - MoTeC - E816-Expansion module,MoTeC,Control Module,,unit,,,,,,,,482,Expansion module
+308,ECU - MoTeC - IEX - Ignition Expander,MoTeC,Control Module,,unit,,,,,,,,150,
+309,ECU - MoTeC - LTC - Lambda sensor controller,MoTeC,Control Module,,unit,,,,,,,,281,
+310,ECU - MoTeC - LTCD - Lambda sensor controller,MoTeC,Control Module,,unit,,,,,,,,422,
+311,ECU - MoTeC - M130,MoTeC,Control Module,,unit,,,,,,,,1100,
+312,ECU - MoTeC - M150,MoTeC,Control Module,,unit,,,,,,,,1900,
+313,ECU - MoTeC - M170,MoTeC,Control Module,,unit,,,,,,,,2000,
+314,ECU - MoTeC - M190,MoTeC,Control Module,,unit,,,,,,,,2855,
+315,ECU - MoTeC - M4,MoTeC,Control Module,,unit,,,,,,,,1050,
+316,ECU - MoTeC - M400,MoTeC,Control Module,,unit,,,,,,,,1400,
+317,ECU - MoTeC - M48,MoTeC,Control Module,,unit,,,,,,,,1236,
+318,ECU - MoTeC - M600,MoTeC,Control Module,,unit,,,,,,,,1580,
+319,ECU - MoTeC - M800,MoTeC,Control Module,,unit,,,,,,,,1650,
+320,ECU - MoTeC - M84,MoTeC,Control Module,,unit,,,,,,,,950,
+321,ECU - MoTeC - SDL3 - Backlighting,MoTeC,Control Module,,unit,,,,,,,,1400,
+322,ECU - MoTeC - SDL3 - No Backlighting,MoTeC,Control Module,,unit,,,,,,,,1090,
+323,ECU - MoTeC - TCMUX - Traction Control Multiplexer,MoTeC,Control Module,,unit,,,,,,,,150,
+324,ECU - MSD - 42351,MSD,Control Module,,unit,,,,,,,,396.98,Adjustable ignition control module
+325,ECU - New Eagle - GCM196,New Eagle,Control Module,,unit,,,,,,,,450,Infineon Tricore TC1793 based control module. 3 CAN - 1 LIN - 45 IO - 196 pin general purpose controller
+326,ECU - Nira - i3+,Nira,Control Module,,unit,,,,,,,,786,
+327,ECU - OEM Spark & Fuel,Any OEM,Control Module,,unit,,,,,,,,500,
+328,ECU - OEM Spark Only,Any OEM,Control Module,,unit,,,,,,,,250,
+329,ECU - OEM Spark - Fuel & Traction Control,Any OEM,Control Module,,unit,,,,,,,,750,
+330,ECU - Ole Buhl Racing - EFI Euro4,Ole Buhl Racing,Control Module,,unit,,,,,,,,1669,
+331,ECU - Pectel - SQ-6 ECU,Pectel,Control Module,,unit,,,,,,,,1990,
+332,ECU - Performance Electronics - PE3-8400,Performance Electronics,Control Module,,unit,,,,,,,,565,
+333,ECU - Performance Electronics - PE-ECU-1,Performance Electronics,Control Module,,unit,,,,,,,,500,
+334,ECU - Performance Electronics - PE-ECU-3,Performance Electronics,Control Module,,unit,,,,,,,,535,
+335,ECU - Pro Tune - PR440,Pro Tune,Control Module,,unit,,,,,,,,479.78,
+336,ECU - Simple Digital Systems - EM-4 D,Simple Digital Systems,Control Module,,unit,,,,,,,,486.5,
+337,ECU - Simple Digital Systems - EM-4 E/MSD,Simple Digital Systems,Control Module,,unit,,,,,,,,582.5,e.g. 1010 - 1025 etc.
+338,ECU - Simple Digital Systems - EM-4 F,Simple Digital Systems,Control Module,,unit,,,,,,,,572.5,e.g. 4130 - Chrome Moly - etc.
+339,ECU - Sodemo Moteurs - EV11/4,Sodemo Moteurs,Control Module,,unit,,,,,,,,693,
+340,ECU - SPDi - programmable spark module 910001,SPDi,Control Module,,unit,,,,,,,,240,Controls ignition only
+341,ECU - Syvecs - S6 GP,Syvecs,Control Module,,unit,,,,,,,,1000,
+342,ECU - Trecs - Model II,Trecs,Control Module,,unit,,,,,,,,803,
+343,ECU - Trikejt Plus,Trijekt,Control Module,,unit,,,,,,,,760,
+344,ECU - VEMS - v3,Versatile Engine Management System,Control Module,,unit,,,,,,,,400,
+345,ECU - Vortex Ignitions - ECU-2D,Vortex Ignitions,Control Module,,unit,,,,,,,,276,
+346,ECU - Woodward - PCM112,Woodward,Control Module,,unit,,,,,,,,1270,Small Engine Powertrain Control Module. Dual CPU - 49 inputs 38 outputs - 3 CAN + 1 RS-485 connection
+347,Mychron 3 Basic,Aim,Control Module,,unit,,,,,,,,140,
+348,Mychron 4 Basic,Aim,Control Module,,unit,,,,,,,,140,
+349,VCU - Haltech - Nexus R5,Haltech,Control Module,,unit,,,,,,,,2150,All-in-one ECU - power distribution - and datalogging unit
+350,Cable - Pull,Any,Controls,,m,,,,,,,15*[Size1],[Needs Calculation],Includes cable and housing and integral mountings at both ends. Mounting hardware not included
+351,Cable - Push/Pull,Any,Controls,,m,,,,,,,30*[Size1],[Needs Calculation],Includes cable and housing and integral mountings at both ends. Mounting hardware not included
+352,Damper - AFCO - 1650 - Twin tube,AFCO,Damper,,unit,,,,,,,,95,
+353,Damper - AFCO - 513SP - Mono tube,AFCO,Damper,,unit,,,,,,,,85,
+354,"Damper - AVO - 1.9"" Alum Dbl Adj (DAAWA100/75)",AVO,Damper,,unit,,,,,,,,145,
+355,Damper - Bilstein MDS Formula Student,Bilstein,Damper,,unit,,,,,,,,800,
+356,Damper - Cane Creek Double Barrel,Cane Creek,Damper,,unit,,,,,,,,300,
+357,Damper - Cane Creek Double Barrel Air (DBAir),Cane Creek,Damper,,unit,,,,,,,,310,
+358,Damper - Cane Creek Double Barrel Inline (DBinline),Cane Creek,Damper,,unit,,,,,,,,175,
+359,Damper - DNM Burner RCP,DNM,Damper,,unit,,,,,,,,190,
+360,Damper - DT Swiss - M212,DT Swiss,Damper,,unit,,,,,,,,178,
+361,Damper - DT Swiss - X313,DT Swiss,Damper,,unit,,,,,,,,278,
+362,Damper - DVO - Topaz T3 Air,DVO Suspension,Damper,,unit,,,,,,,,250,
+363,Damper - Elka Stage-5 MTB,Elka,Damper,,unit,,,,,,,,225,
+364,Damper - Fox DHX 5.0,Fox,Damper,,unit,,,,,,,,210,
+365,Damper - Fox DHX2,Fox,Damper,,unit,,,,,,,,320,
+366,Damper - Fox Van R,Fox,Damper,,unit,,,,,,,,125,
+367,Damper - Fox Van RC,Fox,Damper,,unit,,,,,,,,160,
+368,Damper - Fox Vanilla R,Fox,Damper,,unit,,,,,,,,190,
+369,Damper - Hotbits 4WD DT1,Hotbits,Damper,,unit,,,,,,,,260,
+370,Damper - Kind Shock - KS-504,Kind Shock,Damper,,unit,,,,,,,,78,
+371,Damper - Koni 3012,Koni,Damper,,unit,,,,,,,,250,
+372,Damper - Koni - Trax Spax DA - Double Adjustable,Koni,Damper,,unit,,,,,,,,181,
+373,Damper - Koni - Trax Spax DA - Single Adjustable,Koni,Damper,,unit,,,,,,,,145,
+374,Damper - KW GFw 3-Way Adjustable,KW,Damper,,unit,,,,,,,,375,
+375,Damper - Manitou - Swinger 4 Way,Manitou,Damper,,unit,,,,,,,,100,Damper cost without spring
+376,Damper - Marzocchi - Roco TST R,Marzocchi,Damper,,unit,,,,,,,,135,Damper cost without spring
+377,Damper - Multimatic - DSSV Heave,Multimatic,Damper,,unit,,,,,,,,850,Dynamic Suspension Spool Valve (DSSV)
+378,Damper - Multimatic - DSSV Roll,Multimatic,Damper,,unit,,,,,,,,1150,Dynamic Suspension Spool Valve (DSSV)
+379,Damper - Ohlins SD115,Ohlins,Damper,,unit,,,,,,,,189,
+380,Damper - Ohlins ST44,Ohlins,Damper,,unit,,,,,,,,325,
+381,Damper - Ohlins TTX 25,Ohlins,Damper,,unit,,,,,,,,305,
+382,Damper - Ohlins TTX 36,Ohlins,Damper,,unit,,,,,,,,500,
+383,Damper - Penske 7800-Non-Adjustable Quarter Midget,Penske,Damper,,unit,,,,,,,,117.5,Non-adjustable Quarter Midget
+384,Damper - Penske 7800-Piggyback Dbl. Adj. (Kaz Tech.),Penske/Kaz Tech,Damper,,unit,,,,,,,,337.5,Piggyback - Double Adjustable
+385,Damper - Penske 7800-Piggyback Non-Adj.(Kaz Tech.),Penske/Kaz Tech,Damper,,unit,,,,,,,,255,Piggyback - Non-adjustable
+386,Damper - Penske 8100,Penske,Damper,,unit,,,,,,,,400,
+387,Damper - Penske 8300,Penske,Damper,,unit,,,,,,,,412.5,
+388,Damper - Penske 8760,Penske,Damper,,unit,,,,,,,,660,
+389,Damper - QA1 - 82 Series - Twin tube,QA1,Damper,,unit,,,,,,,,99,No external adjustment
+390,Damper - Quantum - One.Zero - single adjustable,Quantum racing,Damper,,unit,,,,,,,,195,
+391,Damper - Quantum - Two.Zero - Two-way adjustable,Quantum racing,Damper,,unit,,,,,,,,325,
+392,Damper - Quantum - Zero - non-adjustable,Quantum racing,Damper,,unit,,,,,,,,140,No external adjustment
+393,Damper - Risse Jupiter 5,Risse Racing,Damper,,unit,,,,,,,,175,
+394,Damper - Risse Jupiter 5R,Risse Racing,Damper,,unit,,,,,,,,200,
+395,Damper - Risse Jupiter 7R,Risse Racing,Damper,,unit,,,,,,,,300,
+396,Damper - Specialty - RC or Miniture,Any,Damper,,unit,,,,,,,,10,To be used for any RC or miniture shock absorbers - typically for pedals. Stroke length should be less than 38mm (1.5in)
+397,Damper - SRAM - Rock Shox - Vivid R2C,SRAM,Damper,,unit,,,,,,,,215,
+398,Damper - Student Made,Student Built,Damper,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+399,Damper - Student Made - Reservoir Bladder,Student Built,Damper,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+400,Damper - Tanner,Tanner,Damper,,unit,,,,,,,,85,
+401,Damper - X-Fusion Vektor DH 1.0,X-Fusion,Damper,,unit,,,,,,,,170,
+402,Damper - ZF Sachs - ETX36/15x,ZF Sachs,Damper,,unit,,,,,,,,360,
+403,Damper - ZF Sachs - Formula Student,ZF Sachs,Damper,,unit,,,,,,,,512.05,
+404,Damper - ZF Sachs - RD 36-2,ZF Sachs,Damper,,unit,,,,,,,,370,
+405,Axle Snubber,Any,Drivetrain,,unit,,,,,,,,2.5,For example Taylor Race Engineering plastic snubber
+406,Axles and halfshafts (All cost as made),Cost as made,Drivetrain,,unit,,,,,,,,10000,Should only be cost as tubing if the raw material was made as tubing - not solid and drilled by team or vendor. Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+407,Belt,Any,Drivetrain,,mm,,,,,,,0.05*[Size1],[Needs Calculation],
+408,Chain,Any,Drivetrain,Length of Chain,mm,Number of rows,,,,,,0.05*[Size1]*[Size2],[Needs Calculation],Master link included in price of chain.
+409,Chain Guard (All Cost as Made),Cost as made,Drivetrain,,unit,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+410,Constant Velocity Joint - Boot,Any,Drivetrain,,unit,,,,,,,,5,
+411,Constant Velocity Joint - Housing (All Cost as Made),Cost as made,Drivetrain,,unit,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+412,Constant Velocity Joint - Plug - Axial Locating,Any,Drivetrain,,unit,,,,,,,,2.5,For example Taylor Race Engineering plastic snubber
+413,Constant Velocity Joint - Rzepa Plunging,Any,Drivetrain,,unit,,,,,,,,20,6-Ball plunging - includes grease - does not inlucde housing which is cost as made
+414,Constant Velocity Joint - Rzeppa Fixed,Any,Drivetrain,,unit,,,,,,,,20,6-Ball Non-plunging - includeas grease - does not inlucde housing which is cost as made
+415,Constant Velocity Joint - Stub-shaft (All Cost as Made),Cost as made,Drivetrain,,unit,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+416,Constant Velocity Joint - Tripod,Any,Drivetrain,,unit,,,,,,,,45,3-Needle bearing plunging - includes grease - does not inlucde housing which is cost as made
+417,Differential Housing (All Cost as Made),Cost as made,Drivetrain,,unit,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+418,Differential Internals - Limited Slip - Cam & Pawl,Any,Drivetrain,,unit,,,,,,,,110,
+419,Differential Internals - Limited Slip - Quaife,Quaife,Drivetrain,,unit,,,,,,,,165,
+420,Differential Internals - Limited Slip - Salisbury or Powerflow or Clutch Style,Any,Drivetrain,,unit,,,,,,,,110,
+421,Differential Internals - Limited Slip - Torsen T1,Torsen,Drivetrain,,unit,,,,,,,,165,
+422,Differential Internals - Limited Slip - Torsen T2,Torsen,Drivetrain,,unit,,,,,,,,165,
+423,Differential Internals - Open Gearset (Any),Any,Drivetrain,,unit,,,,,,,,60,
+424,Pulley (All Cost as Made),Cost as made,Drivetrain,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+425,Sprocket (All Cost as Made),Cost as made,Drivetrain,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+426,Universal Joint,Any,Drivetrain,,unit,,,,,,,,20,
+427,Aim Evo 3 Pista Car,Aim,Electronics,,unit,,,,,,,,940,
+428,Aim Evo 3 Pro Car,Aim,Electronics,,unit,,,,,,,,1200,
+429,Aim Evo 4 DataLogger Car,Aim,Electronics,,unit,,,,,,,,575,
+430,Aim M3 XG LOG Datalogger�,Aim,Electronics,,unit,,,,,,,,590,
+431,Aim MXL Pista Race Graphic Car,Aim,Electronics,,unit,,,,,,,,940,
+432,Aim MXL Pista Road Graphic Car,Aim,Electronics,,unit,,,,,,,,940,
+433,Aim MXL Pro05 Car,Aim,Electronics,,unit,,,,,,,,1200,
+434,Aim MXL Strada Race Graphic Car,Aim,Electronics,,unit,,,,,,,,525,
+435,Aim MXL Strada Road Graphic Car,Aim,Electronics,,unit,,,,,,,,525,
+436,Aim SmartyCam GPS Standard,Aim,Electronics,,unit,,,,,,,,500,
+437,Aim SmartyCamGP Complete Car,Aim,Electronics,,unit,,,,,,,,500,
+438,Aim Solo DL GPS LapTimer For Car,Aim,Electronics,,unit,,,,,,,,300,
+439,Aim Solo GPS Lap Timer Kit 1 Car,Aim,Electronics,,unit,,,,,,,,180,
+440,Aim TG Lap Timer External Power,Aim,Electronics,,unit,,,,,,,,165,
+441,Aim TG Lap Timer Internal Power,Aim,Electronics,,unit,,,,,,,,165,
+442,Antenna,Any,Electronics,,unit,,,,,,,,5,
+443,Battery Charger LV,Any,Electronics,Number of packs,pack,,,,,,,100*[Size1],[Needs Calculation],Battery charger for your LV Battery - if mounted on the car. Cost is per pack.
+444,Battery Charger - HV,Any,Electronics,kW capacity of charger - rated,kW,,,,,,,600*[Size1],[Needs Calculation],Battery charger for your HV Battery - if mounted on the car. Cost is per kW (rated) charging power
+445,Battery Management System - Commercial,Any,Electronics,,channel,,,,,,,20*[Size1],[Needs Calculation],Off The Shelf BMS only. Cost of this function is per �channel�. A channel is one �tap� into your battery pack - usually one for each cell in series. If your BMS manages a 12S1P pack - you will probably have 12 channels - if you have a 10S4P - it will probably
+446,Battery Management System - Student Built,Student Built,Electronics,,,,,,,,,,10000,Cost as Made. See Cost Supplement
+447,Battery - Advanced Chemistry (NiMH - Li-Ion - etc.),Any,Electronics,,kg,,,,,,,65*[Size1],[Needs Calculation],Not for use as an EV main battery
+448,Battery - Lead Acid,Any,Electronics,,kg,,,,,,,3*[Size1],[Needs Calculation],
+449,Circuit Breaker - Thermal - Klixon 7277-2-20,Klixon,Electronics,,unit,,,,,,,,8.8,
+450,Connector - Aerospace Quality - High Power (>2A/25W),Any,Electronics,Number of pins,pin,,,,,,,2*[Size1],[Needs Calculation],Number of pin cavities in the connector - not pins in use in the connector. Use for any connector which is constructed and/or certified to a Military standard.
+451,Connector - Aerospace Quality - Low Power (?2A/25W),Any,Electronics,Number of pins,pin,,,,,,,1*[Size1],[Needs Calculation],Number of pin cavities in the connector - not pins in use in the connector. Use for any connector which is constructed and/or certified to a Military standard.
+452,Connector - Computer Type - High Power (>2A/25W),Any,Electronics,Number of pins,pin,,,,,,,2*[Size1],[Needs Calculation],Number of pin cavities in the connector - not pins in use in the connector. Seriel - Parallel - USB - Firewire - etc.
+453,Connector - Computer Type - Low Power (?2A/25W),Any,Electronics,Number of pins,pin,,,,,,,1*[Size1],[Needs Calculation],Number of pin cavities in the connector - not pins in use in the connector. Seriel - Parallel - USB - Firewire - etc.
+454,Connector - Wire Splice - Crimp,Any,Electronics,,Unit,,,,,,,,0.1,Includes the cost of heat shrink insulation applied over top. Any size. Not to be used for HV wiring connections
+455,Connector - General Purpose - Unsealed - High Power (>2A/25W),Any,Electronics,Number of pins,pin,,,,,,,2*[Size1],[Needs Calculation],
+456,Connector - General Purpose - Unsealed - Low Power (?2A/25W),Any,Electronics,Number of pins,pin,,,,,,,2*[Size1],[Needs Calculation],
+457,Connector - OEM Quality - High Power (>2A/25W),Any,Electronics,Number of pins,pin,,,,,,,1*[Size1],[Needs Calculation],
+458,Connector - OEM Quality - Low Power (?2A/25W),Any,Electronics,Number of pins,pin,,,,,,,0.5*[Size1],[Needs Calculation],Any conenctor built to an Automotive quality standard - sealed -
+459,Connector - Single Wire,Any,Electronics,Number of pins,Unit,,,,,,,0.05*[Size1],[Needs Calculation],Any style - any size - per wire end. Includes - ring - spade - bullet - etc.
+460,Dash Panel - ECUMaster - ADU5 Advanced Display,ECUMaster,Electronics,,unit,,,,,,,,594.58,
+461,Dash Panel - Plex SDM-330-D,Plex,Electronics,,unit,,,,,,,,600,Display Only
+462,Dash Panel - Plex SDM-330-DL,Plex,Electronics,,unit,,,,,,,,700,Display plus USB Logging upgrade
+463,Dash Panel - Plex SDM-330-DLG,Plex,Electronics,,unit,,,,,,,,850,All-in-One Display plus USB Logging & GNSS upgrades
+464,Dash Panel - Racepak - G2X Display Dash,Racetek,Electronics,,unit,,,,,,,,125,
+465,Dashpanel  - Honda - CBR600F4i,Honda,Electronics,,unit,,,,,,,,300,
+466,Dashpanel - Aim MXS Strada,Aim,Electronics,,unit,,,,,,,,650,"5"" color display - MXS 1.2/1.3 Strada"
+467,Dashpanel - Aim - GS-Dash,Aim,Electronics,,unit,,,,,,,,215,
+468,Dashpanel - Haltech - Racepak IQ3 Display,Haltech,Electronics,,unit,,,,,,,,383,
+469,Dashpanel - Honda - CBR600RR,Honda,Electronics,,unit,,,,,,,,300,
+470,Dashpanel - Memotec - G-Dash,Memotec,Electronics,,unit,,,,,,,,204.75,
+471,Dashpanel - Motec - D153,MoTeC,Electronics,,unit,,,,,,,,1095,
+472,Dashpanel - Motec - M D175-2,MoTeC,Electronics,,unit,,,,,,,,1330,"D175 5"" color display"
+473,Dashpanel - Performance Electronics - PE-Dash Kit,Performance Electronics,Electronics,,unit,,,,,,,,205,
+474,Dashpanel - Plex - SDM-500 - Basic,Plex Tuning,Electronics,,unit,,,,,,,,617.23,Basic non-GPS version
+475,Dashpanel - Race Technology - Dash4Pro,Race Technology,Electronics,,unit,,,,,,,,339.5,
+476,Dashpanel - Trail Tech - Vapor,Trail Tech,Electronics,,unit,,,,,,,,62,
+477,Display - 7 Segment,Any,Electronics,,digit,,,,,,,1*[Size1],[Needs Calculation],Each digit can represent a single character alpha or numeric
+478,Display - LCD (for Student Built Elect. Only) - Area,Any,Electronics,Display surface area,cm^2,,,,,,,1.25*[Size1],[Needs Calculation],LCD Display when incorporated into or driven off student built electroincs. Not to be used in place of purchased displays that are part of data acquisition systems - engine controllers - etc.
+479,Display - LCD (for Student Built Elect. Only) - Rect,Any,Electronics,Height of Display,cm,Width of Display,cm,,,,,1.25*[Size1]*[Size2],[Needs Calculation],LCD Display when incorporated into or driven off student built electroincs. Not to be used in place of purchased displays that are part of data acquisition systems - engine controllers - etc.
+480,Display - Matrix,Any,Electronics,,digit,,,,,,,2*[Size1],[Needs Calculation],Each digit can represent a single character alpha or numeric
+481,Fuse Box,Any,Electronics,,pin,,,,,,,0.25*[Size1],[Needs Calculation],Use 2 x Number of Fuses and relays to calculate number of pins
+482,Fuse - Power,Any,Electronics,,unit,,,,,,,,1,Greater than 5A capacity
+483,Fuse - Signal and Control,Any,Electronics,,unit,,,,,,,,0.5,5A capacity or less
+484,Gauge - Analog,Any,Electronics,,unit,,,,,,,,5,Any use such as RPM - pressure - temperature - etc. Includes driver (motor - etc) and needle.
+485,Gauge - Analog Housing,Any,Electronics,,unit,,,,,,,,8,Used with Gauge - Analog when mounted not integrated into the instrument panel.
+486,Gauge - Digital Pro Shifter System - 6187,Autometer,Electronics,,unit,,,,,,,,85,
+487,Gauge - Ecliptech - Shift-I shift light - SI-SGAR,Ecliptech,Electronics,,unit,,,,,,,,80,multiple light shift light
+488,Gauge - FuelTech - WB-O2 Meter Nano,FuelTech,Electronics,,unit,,,,,,,,94.5,Wide Band Air Fuel ratio meter and display
+489,Haltech Multi Channel OEM Igniter,Haltech,Electronics,,channel,,,,,,,30*[Size1],[Needs Calculation],HT-020002 - 4 - and 6. Does not include pins - connectors - or labor to assemble. Cost per channel
+490,Heat Shrink Tubing,Any,Electronics,,m,,,,,,,0.5*[Size1],[Needs Calculation],
+491,Isolation Monitoring Device,Any,Electronics,,unit,,,,,,,,300,e.g. Bender ISO F1.
+492,Keyboard - ECUMaster - 8 Position CAN Keyboard,ECUMaster,Electronics,,unit,,,,,,,,182.33,Works with ECUMaster ECUs
+493,Lamp - Brake with Housing,Any,Electronics,,unit,,,,,,,,4,
+494,Lamp - Incandescent,Any,Electronics,,unit,,,,,,,,2,
+495,Lamp - LED,Any,Electronics,,unit,,,,,,,,0.5,
+496,Motor Controller AC,Any,Electronics,,kW,,,,,,,45*[Size1],[Needs Calculation],Inverter for one AC drive motor. You will need one for every motor. Includes the cost for low capacity HV capacitors. The cost is per kW continuous power. If this figure is not available - use (peak power * 0.5)
+497,Motor Controller DC,Any,Electronics,,kW,,,,,,,22.5*[Size1],[Needs Calculation],Controller for DC drive motors. Use one for each independently controllable motor. Includes the cost for low capacity HV capacitors. The cost is per kW continuous power. If this figure is not available - use (peak power * 0.5)
+498,Motor - 12 Volt - DC Brush,Any,Electronics,,unit,,,,,,,,20,Used for general actuation. For more specefic motors please submit an Add Item RequeSteel
+499,Motor - 12 Volt - DC Brushless Servo,Any,Electronics,,unit,,,,,,,,40,Used for general actuation. For more specefic motors please submit an Add Item RequeSteel
+500,Perforated Circuit Board,Any,Electronics,,mm^2,,,,,,,0.001*[Size1],[Needs Calculation],Single layer circuit board and Simple PCB Components. Breadboard or Perforated board with copper plating.
+501,Power Distribution Module - Cosworth - IPS32,Cosworth,Electronics,,unit,,,,,,,,2000,
+502,Power Distribution Module - Motec - PDM15,MoTeC,Electronics,,unit,,,,,,,,990,
+503,Power Distribution Module - Rowe Electronics - PDM60,Rowe Electronics,Electronics,,unit,,,,,,,,100,
+504,Receiver - Motec - M ADL BRX-2,MoTeC,Electronics,,unit,,,,,,,,0,Beacon Receiver for data acquisition
+505,Relay - Power,Any,Electronics,,unit,,,,,,,4*[Size1],[Needs Calculation],Greater than 5A capacity
+506,Relay - Signal and Control,Any,Electronics,,unit,,,,,,,2*[Size1],[Needs Calculation],5A capacity or less
+507,Sensor to CAN Converter,Any,Electronics,,unit,,,,,,,,25,Converts analog or digital sensor input to CAN output
+508,Servo - 12V,Any,Electronics,,unit,,,,,,,,25,Radio Controlled Hobby style servo with built in gear reduction.
+509,Solenoid - 12 Volt,Any,Electronics,,unit,,,,,,,,7.5,
+510,Speaker,Any,Electronics,,unit,,,,,,,,2.5,"Can be used for ""ready to drive sound"" for electric"
+511,Switch - Kill,Any,Electronics,,unit,,,,,,,,3,Cockpit Main Switch and Shutdown Buttons. Push-Pull or Push-Rotate Switch
+512,Switch - Master Disconnect,Any,Electronics,,unit,,,,,,,,15,Rotary Master Battery Disconnect Switch
+513,Switch - Pushbutton,Any,Electronics,,unit,,,,,,,,1,
+514,Switch - Rotary Multi-position Selector,Any,Electronics,,unit,,,,,,,,3,
+515,Switch - Toggle,Any,Electronics,,unit,,,,,,,,1,
+516,Terminal Block - Wiring,Any,Electronics,,pin,,,,,,,0.25*[Size1],[Needs Calculation],
+517,Wire Sleeving - Expandable,Any,Electronics,,m,,,,,,,1*[Size1],[Needs Calculation],
+518,Wire Sleeving - Split,Any,Electronics,,m,,,,,,,0.5*[Size1],[Needs Calculation],
+519,Wire - fusible link,Any,Electronics,,m,,,,,,,1.5*[Size1],[Needs Calculation],
+520,Wire - HV Power,Any,Electronics,,m,,,,,,,15*[Size1],[Needs Calculation],All wire 12mm2 or larger - for high voltage applications
+521,Wire - HV Signal,Any,Electronics,,m,,,,,,,5*[Size1],[Needs Calculation],All wire smaller than 12mm2 - for high voltage applications
+522,Wire - Power,Any,Electronics,,m,,,,,,,3*[Size1],[Needs Calculation],All wire smaller than 12mm2 for low voltage applications
+523,Wire - Signal and Control,Any,Electronics,,m,,,,,,,1*[Size1],[Needs Calculation],All wire smaller than 12mm2 for low voltage applications
+524,Accusump,Canton Racing Products,Engine,,L,,,,,14.3,82,([C1]*[Size1])+[C2],[Needs Calculation],Gauge not included - include as separate material line item if used on vehicle.
+525,Air Filter,Any,Engine,,cm^2,,,,,,,0.15*[Size1],[Needs Calculation],Paper - foam and cotton (K&N type) elements
+526,Blow off valve,Any,Engine,,unit,,,,,,,,30,Blow off valve unit only. Includes any integral fasteners but not mounting fasteners or external hoses etc.
+527,Boost Control Solenoid Valve - MR561312,Mitsubishi Motors,Engine,,unit,,,,,,,,14,
+528,Carburetor,Any,Engine,,unit,,,,,,,,50,
+529,Coolant Pump - External Electric,Any,Engine,,unit,,,,,,,,20,
+530,Cooling System Air Bleed Valve,Any,Engine,,unit,,,,,,,,6.5,
+531,Dry Sump Pump - Aviad - 003-32000,Aviad,Engine,,unit,,,,,,,,250,2 stage - non regulating
+532,Dry Sump Pump - Dailey Engineering - 04-00-2162,Dailey Engineering,Engine,,unit,,,,,,,,726,
+533,Dry Sump Pump - Dailey Engineering - 04-99-2162,Dailey Engineering,Engine,,unit,,,,,,,,726,
+534,Dry Sump Pump - Dailey Engineering - 04-99-2162-2,Dailey Engineering,Engine,,unit,,,,,,,,726,
+535,Dry Sump Pump - Dailey Engineering - 04-99-2186,Dailey Engineering,Engine,,unit,,,,,,,,264,
+536,Dry Sump Pump - Dailey Engineering - 04-99-2204,Dailey Engineering,Engine,,unit,,,,,,,,429,
+537,Dry Sump Pump - Dailey Engineering - 04-99-2204-2,Dailey Engineering,Engine,,unit,,,,,,,,429,
+538,Dry Sump Pump - Dailey Engineering - 04-99-2264-2,Dailey Engineering,Engine,,unit,,,,,,,,726,
+539,Dry Sump Pump - Dailey Engineering - 04-99-2301-2,Dailey Engineering,Engine,,unit,,,,,,,,429,
+540,Dry Sump Pump - Dailey Engineering - 04-99-2440,Dailey Engineering,Engine,,unit,,,,,,,,590,
+541,Dry Sump Pump - Pace - 2 Stage,Pace,Engine,,unit,,,,,,,,315,Any 2 stage Pace pump
+542,Dry Sump Pump - Pace - 3 Stage,Pace,Engine,,unit,,,,,,,,380,Any 3 stage Pace pump
+543,Dry Sump Pump - Pace - Single Stage,Pace,Engine,,unit,,,,,,,,215,Any single stage Pace pump
+544,Engine and Transmission - High Performance (5-10 HP/100 cc),Any,Engine,,cc,,,,,,,2*[Size1],[Needs Calculation],Normal motorcycle engines w/ 2 valves per cylinder. Includes transmission (integral or not by design) & everything needed to run (spark plugs - etc.). Does not include air intake - fuel system parts - downstream driveline - or custom parts - PCV changes - etc.
+545,Engine and Transmission - Low Performance (<5 HP/100 cc),Any,Engine,,cc,,,,,,,1.2*[Size1],[Needs Calculation],Industrial engines - etc. Includes transmission (integral or not by design) & everything needed to run (spark plugs - etc.). Does not include air intake - fuel system parts - downstream driveline - or custom parts - PCV changes - etc.
+546,Engine and Transmission - Ultra High Performance (>10 HP/100 cc),Any,Engine,,cc,,,,,,,2.5*[Size1],[Needs Calculation],New high tech engines - 3-5 valves per cylinder - etc. Includes transmission (integral or not by design) & everything needed to run (spark plugs - etc.). Does not include air intake - fuel system parts - downstream driveline - or custom parts - PCV changes - etc.
+547,Exhaust Manifold (All Cost as Made),Cost as made,Engine,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+548,Exhaust Pipe - Flexible,Any,Engine,Pipe Inner Diameter,mm,Length of Pipe,mm,,,0.001,,([C1]*[Size1]*[Size2]),[Needs Calculation],Flexible tubing used for exhaust systems. Also called convoluted or flex piping.
+549,Fuel Check Valve,Any,Engine,,unit,,,,,,,,8,
+550,Fuel Filter,Any,Engine,,unit,,,,,,,,8,
+551,Fuel Injector - Direct Injection,Any,Engine,,unit,,,,,,,,30,Either fuel - gasoline or E85
+552,Fuel Injector - E85,Any,Engine,,unit,,,,,,,,13,
+553,Fuel Injector - Gasoline,Any,Engine,,unit,,,,,,,,10,
+554,Fuel Pressure Regulator - E85,Any,Engine,,unit,,,,,,,,19.5,
+555,Fuel Pressure Regulator - Gasoline,Any,Engine,,unit,,,,,,,,15,
+556,Fuel Pump - Carburetor - Gasoline or E85,Any,Engine,,unit,,,,,,,,20,
+557,Fuel Pump - Direct Injection,Any,Engine,,unit,,,,,,,,120,Either fuel - gasoline or E85
+558,Fuel Pump - Fuel Injected - E85,Any,Engine,,unit,,,,,,,,45.5,Port fuel injection - not for direct injection use
+559,Fuel Pump - Fuel Injected - Gasoline,Any,Engine,,unit,,,,,,,,35,Port fuel injection - not for direct injection use
+560,Fuel Rail (All Cost as Made),Cost as made,Engine,,unit,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+561,Fuel Tank (All Cost as Made),Cost as made,Engine,,unit,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+562,Heat Exchanger Fan,Any,Engine,,unit,,,,,,,,30,Includes motor and blades
+563,Heat Exchanger Fan Shroud (All Cost as Made),Cost as made,Engine,,unit,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+564,Heat Exchanger Fan - small <120mm diameter,Any,Engine,,unit,,,,,,,,10,Includes motor and blades
+565,Heat Exchanger - Air-to-Air,Any,Engine,,cm^3,,,,,,,0.0035*[Size1],[Needs Calculation],Includes radiator - oil cooler and others. Volume based on length * width * height of core. Cost as made the end caps - filler knecks - etc.
+566,Heat Exchanger - Air-to-Liquid,Any,Engine,,cm^3,,,,,,,0.0035*[Size1],[Needs Calculation],Includes radiator - oil cooler and others. Volume based on length * width * height of core. Cost as made the end caps - filler knecks - etc.
+567,Heat Exchanger - Liquid-to-Liquid,Any,Engine,,cm^3,,,,,,,0.0035*[Size1],[Needs Calculation],Includes radiator - oil cooler and others. Volume based on length * width * height of core. Cost as made the end caps - filler knecks - etc.
+568,Intake (All Cost as Made),Cost as made,Engine,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+569,Muffler (All Cost as Made),Cost as made,Engine,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+570,Muffler Batting,Any,Engine,,cm^3,,,,,,,0.003*[Size1],[Needs Calculation],Cost based on total volume of muffler
+571,Overflow Bottle - Aluminum Drinking Bottle,Any,Engine,,unit,,,,,,,,10,
+572,Overflow Bottle - JAX 1 Qt. Oil Breather Tank,Jax,Engine,,unit,,,,,,,,28.5,
+573,Overflow Bottle - JAX - 1 Qt. Recirc. Catch Can,Jax,Engine,,unit,,,,,,,,12,
+574,Overflow Bottle - Nalgene Bottle,Any,Engine,,unit,,,,,,,,5,
+575,Overflow Bottle - Plastic Bottle,Any,Engine,,unit,,,,,,,,5,
+576,Overflow Bottle - Plastic Drinking Bottle,Any,Engine,,unit,,,,,,,,5,
+577,Overflow Bottle - Steel Oil Can,Any,Engine,,unit,,,,,,,,1,
+578,Pump - Transmission Oil - Hope Technik - 006,Hope Technik,Engine,,unit,,,,,,,,105,
+579,Supercharger,Any,Engine,,unit,,,,,,,,300,Includes pulley and bypass valve (if fitted) but no plumbing.
+580,Throttle Body (All Cost as Made),Cost as made,Engine,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+581,Turbocharger,Any,Engine,,unit,,,,,,,,300,Includes waste gate but no plumbing
+582,Battery - Tractive Lithium,Any,EV - Electronics,,kWh,,,,,,,600*[Size1],[Needs Calculation],Tractive system battery. Cost is per kWh
+583,Conduit incl. Nuts - Elbows etc.,Any,EV - Electronics,,m,,,,,,,1*[Size1],[Needs Calculation],HV wiring conduit. Any type - color and diameter. Includes cost for small parts to connect the conduit - e.g. elbows - nuts - plastic glands etc.
+584,Connector - HC-HV incl. Interlock,Any,EV - Electronics,Number of pins,pin,,,,,,,30*[Size1],[Needs Calculation],Insulated HV connector - any style - cost per HV Pin. Includes cost for small pilot/interlock/grounding pins and casing. Use for any interlocking connector over 50VDC/100VAC
+585,Connector - HC-HV Lug Type,Any,EV - Electronics,,pin,,,,,,,,1,Single-wire lug type connector for HV wiring. Any size and style.
+586,Relay - High Power - Tractive Path,Any,EV - Electronics,,unit,,,,,,,,120,For AIRs. Power up to 80kW - Voltage up to 600V.
+587,Resistor - High Power - Precharge/Discharge,Any,EV - Electronics,,unit,,,,,,,,40,Part of Precharge/Discharge Circuit - Power >>1kW
+588,Motor - Tractive AC,Any,EV - Tractive Drive,,kW,,,,,,,100*[Size1],[Needs Calculation],Cost per kW continuous power. Use peak power * 0.5 if this figure is not available.
+589,Motor - Tractive DC,Any,EV - Tractive Drive,,kW,,,,,,,50*[Size1],[Needs Calculation],Cost per kW continuous power. Use peak power * 0.5 if this figure is not available.
+590,Barrier - High Voltage Insulation - NEMA GPO3 - GR PolyEster Sheet,Any,EV - Raw Material,,kg,,,,,,,200*[Size1],[Needs Calculation],
+591,Barrier - High Voltage Insulation - Paper Sheet,Any,EV - Raw Material,,kg,,,,,,,20*[Size1],[Needs Calculation],
+592,Foam - UL94 Compliant - Any Material (per kg),Any,EV - Raw Material,,kg,,,,,,,10*[Size1],[Needs Calculation],
+593,Plastic - UL94 Compliant - Any Composition (per kg),Any,EV - Raw Material,,kg,,,,,,,10*[Size1],[Needs Calculation],
+594,Fluid - Coolant - Demineralised or Distilled Water,Any,Fluid,,L,,,,,,,0.1*[Size1],[Needs Calculation],For distilled or demineralised water. Used for cooling loops where mineral ion content is critical for function.
+595,Fluid - Coolant - Tap Water,Any,Fluid,,L,,,,,,,,0,Water or water wetter mixture. Free.
+596,Fluid - Oil,Any,Fluid,,L,,,,,,,0.75*[Size1],[Needs Calculation],Engine oil - differential - hydraulic (brake/clutch) - etc.
+597,Foam - Fuel Anti-Surge,Any,Fuel System,,L,,,,,,,1*[Size1],[Needs Calculation],
+598,Fuel Check Valve - In-line - Aluminum Rollover,Any,Fuel System,,unit,,,,,,,,15,
+599,Fuel Check Valve - In-line - Plastic Rollover,Any,Fuel System,,unit,,,,,,,,7,
+600,Ball Catch - Any Type,Any,Hardware,,unit,,,,,,,,2.5,also known as detents - ball detents - or ball-nose spring plungers
+601,Cable Tie Mount - Adhesive Backed,Any,Hardware,,unit,,,,,,,,0.15,Adhesive mount for connecting cable ties - zip ties - etc. Normally is injection molded with a single loop for tie wrap connection.
+602,Coupling - Shaft - Helical Beam,Any,Hardware,Coupling Outer Diameter,mm,,,,,0.125,8,([C1]*[Size1])+[C2],[Needs Calculation],
+603,Drawbolt Catch & Hook,Any,Hardware,,unit,,,,,,,,1.25,
+604,Grommet - Elastomer,Any,Hardware,,unit,,,,,,,,0.05,Any size - any material
+605,Locating Pin - Bullet-Nose Dowel - Steel,Any,Hardware,,mm,,,,,0.032,1.12,([C1]*[Size1])+[C2],[Needs Calculation],Dowel diameter
+606,Locating Pin - Liner - Steel,Any,Hardware,,mm,,,,,0.05,2.34,([C1]*[Size1])+[C2],[Needs Calculation],Hole diameter for dowel
+607,Mount - Vibration-Damping Sandwich,Any,Hardware,Mount Outer Diameter,mm,,,,,0.27,0,([C1]*[Size1])+[C2],[Needs Calculation],
+608,Piano Hinge - Aluminum,Any,Hardware,Hinge Pin Diameter,mm,Open Width,mm,,,0.04,1.16,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Hinge cost does not include any holes.
+609,Woodruff Key,Any,Hardware,,unit,,,,,,,,0.1,Any size up to 6.35mm width
+610,Printed Label - Adhesive Backed,Any,Misc.,,unit,,,,,,,,0.05,Any self adhesive label up to 50cm^2 in size. Any print allowed on surface.
+611,Cable Adjuster,Any,Misc.,,unit,,,,,,,,1,
+612,Cable end clevis,Any,Misc.,,mm,,,,,0.5,1,([C1]*[Size1])+[C2],[Needs Calculation],Attaches to end of a cable or wire rope to allow fastening to a bracket. Can be attached with crimp or nut and ferrule. Does not include fastener to bracket.
+613,Clevis,Any,Misc.,bore size (diameter of hole in clevis),mm,,,,,0.01,0.61,([C1]*([Size1]^2))+[C2],[Needs Calculation],Includes male/female and left/right threads.
+614,Drawer Slide - Metal - Ball Bearing - Any Length,Any,Misc.,Length of slide,m,,,,,,,4*[Size1],[Needs Calculation],
+615,Drawer Slide - Metal - Polymer Bushing - Any Length,Any,Misc.,Length of slide,m,Number of bushing slides used on rail,,,,2,0.5,([C1]*[Size1])+([C2]*[Size2]),[Needs Calculation],
+616,Edge protection,Any,Misc.,,m,,,,,,,3*[Size1],[Needs Calculation],Typical U-shape trim for edge protection. Any size - rubber or plastic outer surface - metal inner structure allowed.
+617,Filler Cap,Any,Misc.,,unit,,,,,,,,3,Fuel - cooling system - etc.
+618,Gearbox Oil Temp. Control Valve - GearZmo,GearZmo,Misc.,,unit,,,,,,,,232,
+619,Head Rest Padding,Any,Misc.,,cm^3,,,,,,,0.005*[Size1],[Needs Calculation],
+620,Heat Barrier,Any,Misc.,,m^2,,,,,,,50*[Size1],[Needs Calculation],Adhesive film (foil) or matting for reflecting heat.
+621,Mirror Lens,Any,Misc.,,cm^2,,,,,,,0.15*[Size1],[Needs Calculation],
+622,Mirror - Rear View - Housing (All Cost as Made),Cost as made,Misc.,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+623,Paint - Cosmetic Finishing - per Coat,Any,Misc.,,m^2,,,,,,,0*[Size1],[Needs Calculation],
+624,Paint - Priming/Protective Finishing - per Coat,Any,Misc.,,m^2,,,,,,,2*[Size1],[Needs Calculation],Includes hammertone type cosmetic paints - as well as all primers for any material type.
+625,Parafin Wax,Any,Misc.,,kg,,,,,,,2*[Size1],[Needs Calculation],Includes all parafin wax types - densities - and melting points. Can incorporate microspheres for mass reduction if required.
+626,Roll Hoop Padding,Any,Misc.,,cm,,,,,,,0.05*[Size1],[Needs Calculation],
+627,Seat (All Cost as Made),Cost as made,Misc.,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+628,Tape - Flame Resistant,Any,Misc.,,m^2,,,,,,,30*[Size1],[Needs Calculation],"Additional pricing associated with flame resistant tapes. Used in conjunction with process ""Tape"""
+629,Tape - General Purpose,Any,Misc.,,m,,,,,,,0*[Size1],[Needs Calculation],Use to indicate the length of tape required for the assembly.
+630,Throttle Linkage - Tilton - 72-790,Tilton,Misc.,,unit,,,,,,,,85,
+631,Vinyl Wrap - Automotive Quality,Any,Misc.,,m^2,,,,,,,7.5*[Size1],[Needs Calculation],Raw material stock for vinyl wrap applied to parts to protect/smoothen surfaces; functional coating
+632,Webbing,Any,Misc.,,m^2,,,,,,,2.5*[Size1],[Needs Calculation],Straps. Not to be used for seat belts.
+633,Zipper - Generic,Any,Misc.,,m,,,,,,,0.4*[size1],[Needs Calculation],Includes any general purpose zipper where the zipper is not metallic
+634,Zipper - Heavy Duty,Any,Misc.,,m,,,,,,,0.8*[size1],[Needs Calculation],For heavy duty zippers where the zipper material is metallic.
+635,Adapter - Hex Nipple - Brass,Any,Plumbing,Pipe Size,mm,,,,,1.1,0.22,([C1]*[Size1])+[C2],[Needs Calculation],
+636,Adapter - Hex Nipple - Reducing - Brass,Any,Plumbing,Inlet Pipe Size,mm,Outlet Pipe Size,,,,0.02,2.23,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],
+637,Adapter/L.P.///Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,0.176,0.056,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+638,Adapter/L.P./Barb to Male Pipe/90 Deg./Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Pipe Size,mm,,,0.048,1.995,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Low Pressure.
+639,Adapter/L.P./Barb to Male Pipe/Elbow/Plastic,Any,Plumbing,Inlet Hose Size,mm,Outlet Pipe Size,mm,,,0.02,0.5,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Low Pressure.
+640,Adapter/L.P./Barb to Male Pipe/Straight/Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Pipe Size,mm,,,0.032,1.33,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Low Pressure.
+641,Adapter/L.P./Barb to Male Pipe/Straight/Plastic,Any,Plumbing,Inlet Hose Size,,Outlet Pipe Size,,,,0.02,0.5,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],Low Pressure.
+642,Adapter/L.P./Bulkhead Male Connector//Steel/,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0155,5.82,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+643,Adapter/L.P./Bulkhead Run Tee//Aluminum/Anodized,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.019,10.67,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+644,Adapter/L.P./Bulkhead Run Tee//Steel/,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.0155,15.24,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+645,Adapter/L.P./Bulkhead Tee//Aluminum/Anodized,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.014,10.54,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+646,Adapter/L.P./Bulkhead Tee//Steel/,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.015,12.91,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+647,Adapter/L.P./Bulkhead Union//Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.008,3.3,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+648,Adapter/L.P./Bulkhead Union//Steel/,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0072,5.47,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+649,Adapter/L.P./Bulkhead Union/45 deg./Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.024,2.36,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+650,Adapter/L.P./Bulkhead Union/45 deg./Steel/,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.024,2.36,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+651,Adapter/L.P./Bulkhead Union/90 deg./Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.013,6.47,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+652,Adapter/L.P./Bulkhead Union/90 deg./Steel/,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.01,12.15,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+653,Adapter/L.P./Elbow/FeMale to Male Pipe/90 deg./Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.144,8.63,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+654,Adapter/L.P./Female Flare Tee//Aluminum/Anodized,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.024,7.55,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+655,Adapter/L.P./Female Flare Tee//Brass,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.01,3.02,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+656,Adapter/L.P./Female Pipe Tee//Aluminum/Anodized,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.07,13.1,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+657,Adapter/L.P./FemAle Pipe to Male Flare//Steel/,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.018,6.45,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+658,Adapter/L.P./Male Branch Tee//Aluminum/Anodized,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.08,8.92,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+659,Adapter/L.P./Male Flare to Pipe//Aluminum/Nickel-Plated,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.004,4.34,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+660,Adapter/L.P./Male Flare to Pipe//Brass/,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0016,1.74,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+661,Adapter/L.P./Male Flare to Pipe//Steel/,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0006,1.47,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+662,Adapter/L.P./Male Flare to Pipe/45 deg./Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0002,11.55,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+663,Adapter/L.P./Male Flare to Pipe/45 deg./Aluminum/Nickel-Plated,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0004,18.59,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+664,Adapter/L.P./Male Flare to Pipe/45 deg./Steel/,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0006,6.78,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+665,Adapter/L.P./Male Flare to Pipe/90 deg./Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0004,5.28,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+666,Adapter/L.P./Male Flare to Pipe/90 deg./Aluminum/Nickel-Plated,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0006,9,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+667,Adapter/L.P./Male Flare to Pipe/90 deg./Brass/,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0002,2.11,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+668,Adapter/L.P./Male Flare to Pipe/90 deg./Steel/,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0003,1.88,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+669,Adapter/L.P./Male Pip Nipple//Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.035,3.5,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+670,Adapter/L.P./Male Run Tee//Aluminum/Anodized,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.066,9.79,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+671,Adapter/L.P./Male Run Tee//Steel/,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.069,10.98,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+672,Adapter/L.P./Pipe Coupling//Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.067,3.93,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+673,Adapter/L.P./Pipe to Pipe//Aluminum/Anodized,Any,Plumbing,Inlet Pipe Size,mm,Outlet Pipe Size,mm,,,0.016,7.2,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure
+674,Adapter/L.P./Push-to-Connect to Male Pipe/Straight/Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Pipe Size,mm,,,0.32,2,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],[Size1]=Inlet Hose Size (mm) - [Size2]=Outlet Pipe Size (mm). Low Pressure.
+675,Adapter/L.P./Union Reducer//Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0063,1.75,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+676,Adapter/L.P./Union Reducer//Brass,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0025,0.7,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+677,Adapter/L.P./Union Tee//Aluminum/Anodized,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.012,7.13,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+678,Adapter/L.P./Union Tee//Brass/,Any,Plumbing,Largest Hose Size,mm,2nd Largest Hose Size,mm,,,0.005,2.85,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm (use two largest sizes and ignore 3rd outlet). Low Pressure.
+679,Adapter/L.P./Union//Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0063,1.75,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+680,Adapter/L.P./Union/90 deg./Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0124,9.33,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+681,Adapter/L.P./Union/90 deg./Brass,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.005,3.73,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+682,Adapter/L.P./Union/FeMale Flare//Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.0089,4.2,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+683,Banjo Bolt - Aluminum,Any,Plumbing,Thread Size,mm,,,,,0.68,,([C1]*[Size1]),[Needs Calculation],
+684,Banjo Bolt - Steel,Any,Plumbing,Thread Size,mm,,,,,0.68,,([C1]*[Size1]),[Needs Calculation],
+685,Banjo Fitting - 45 Deg. - Aluminum,Any,Plumbing,Inlet Fitting Size,mm,,,,,1.25,1.875,([C1]*[Size1])+[C2],[Needs Calculation],
+686,Banjo Fitting - 45 Deg. - Steel,Any,Plumbing,Inlet Fitting Size,mm,,,,,2.625,,([C1]*[Size1]),[Needs Calculation],
+687,Banjo Fitting - 90 Deg. - Aluminum,Any,Plumbing,Inlet Fitting Size,mm,,,,,1.5,2.25,([C1]*[Size1])+[C2],[Needs Calculation],
+688,Banjo Fitting - 90 Deg. - Steel,Any,Plumbing,Inlet Fitting Size,mm,,,,,3.15,,([C1]*[Size1]),[Needs Calculation],
+689,Banjo Fitting - Aluminum,Any,Plumbing,Inlet Fitting Size,mm,,,,,1,1.5,([C1]*[Size1])+[C2],[Needs Calculation],
+690,Banjo Fitting - Double - Aluminum,Any,Plumbing,Largest Inlet Fitting Size,mm,,,,,1.5,2.25,([C1]*[Size1])+[C2],[Needs Calculation],
+691,Banjo Fitting - Double - Steel,Any,Plumbing,Largest Inlet Fitting Size,mm,,,,,1.5,2.25,([C1]*[Size1])+[C2],[Needs Calculation],
+692,Banjo Fitting - Steel,Any,Plumbing,Largest Inlet Fitting Size,mm,,,,,3.15,,([C1]*[Size1]),[Needs Calculation],
+693,Bleedscrew - Hydraulic (Brake - clutch - etc.),Any,Plumbing,,unit,,,,,,,,1,Any size - materiAluminum
+694,Break Coupling - Dry - Female - Goodridge,Goodridge,Plumbing,,unit,,,,,,,,64,Sizes up to 8mm
+695,Break Coupling - Dry - Female - KC Engineering,KC Engineering,Plumbing,,unit,,,,,,,,85,Sizes up to 8mm
+696,Break Coupling - Dry - Female - Staubli,Staubli,Plumbing,,unit,,,,,,,,85,Sizes up to 8mm
+697,Break Coupling - Dry - Male - Goodridge,Goodridge,Plumbing,,unit,,,,,,,,72.5,Sizes up to 8mm
+698,Break Coupling - Dry - Male - KC Engineering,KC Engineering,Plumbing,,unit,,,,,,,,73.5,Sizes up to 8mm
+699,Break Coupling - Dry - Male - Staubli,Staubli,Plumbing,,unit,,,,,,,,73.5,Sizes up to 8mm
+700,Break Coupling - Dry - Vibrant Performance,Vibrant Performance,Plumbing,,unit,,,,,,,,47,AN4 to AN12
+701,Check Valve - High Press - Adj - In-Line - Generant,Generant,Plumbing,,unit,,,,,,,,10,
+702,Check Valve - Residuel Pressure,Any,Plumbing,,unit,,,,,,,,10,
+703,Crush Washer,Any,Plumbing,Inner Diameter,mm,,,,,0.027,0.12,([C1]*[Size1])+[C2],[Needs Calculation],Any material (steel - aluminum - copper - etc.)
+704,Drain Plug - Hex Head - Magnetic,Any,Plumbing,Threaded Diameter,mm,,,,,0.093,0.05,([C1]*[Size1])+[C2],[Needs Calculation],Threaded Diameter
+705,Drain Plug - Square Head - Magnetic,Any,Plumbing,Threaded Diameter,mm,,,,,0.093,0.05,([C1]*[Size1])+[C2],[Needs Calculation],Threaded Diameter
+706,Fitting - Fuel Pressure Gauge,Any,Plumbing,,unit,,,,,,,,3,12.7mm Barb End (x2) - 3.175mm NPT Female
+707,Fitting - JT2000 - Quick Con. Plug to Flare - 45 Deg.,Jiffy-Tite,Plumbing,,unit,,,,,,,,14.5,"1/4"" ID (.25 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+708,Fitting - JT2000 - Quick Con. Plug to Flare - 90 Deg.,Jiffy-Tite,Plumbing,,unit,,,,,,,,14.5,"1/4"" ID (.25 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+709,Fitting - JT2000 - Quick Con. Plug to Flare - Str.,Jiffy-Tite,Plumbing,,unit,,,,,,,,11.5,"1/4"" ID (.25 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+710,Fitting - JT2000 - Quick Con. Socket to Flare - 45 Deg.,Jiffy-Tite,Plumbing,,unit,,,,,,,,16,"1/4"" ID (.25 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+711,Fitting - JT2000 - Quick Con. Socket to Flare - 90 Deg.,Jiffy-Tite,Plumbing,,unit,,,,,,,,18.5,"1/4"" ID (.25 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+712,Fitting - JT2000 - Quick Con. Socket to Flare - Straight,Jiffy-Tite,Plumbing,,unit,,,,,,,,17.5,"1/4"" ID (.25 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+713,Fitting - JT5000 - Quick Con. Plug to Flare - 45 Deg.,Jiffy-Tite,Plumbing,,unit,,,,,,,,36,"1/2"" ID (.5 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+714,Fitting - JT5000 - Quick Con. Plug to Flare - 90 Deg.,Jiffy-Tite,Plumbing,,unit,,,,,,,,35,"1/2"" ID (.5 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+715,Fitting - JT5000 - Quick Con. Plug to Flare - Str.,Jiffy-Tite,Plumbing,,unit,,,,,,,,29,"1/2"" ID (.5 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+716,Fitting - JT5000 - Quick Con. Socket to Flare - 45 Deg.,Jiffy-Tite,Plumbing,,unit,,,,,,,,45,"1/2"" ID (.5 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+717,Fitting - JT5000 - Quick Con. Socket to Flare - 90 Deg.,Jiffy-Tite,Plumbing,,unit,,,,,,,,42,"1/2"" ID (.5 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+718,Fitting - JT5000 - Quick Con. Socket to Flare - Straight,Jiffy-Tite,Plumbing,,unit,,,,,,,,38,"1/2"" ID (.5 inch) tube diameter performance fitting. Integrated valve to stop the flow of liquid when disconnected."
+719,Fitting - Push-to-Connect - Plastic - Elbow 90�,Any,Plumbing,Tube Outer Diameter,mm,,,,,0.25,0.4,([C1]*[Size1])+[C2],[Needs Calculation],Largest end.
+720,Fitting - Push-to-Connect - Plastic - Straight,Any,Plumbing,Tube Outer Diameter,mm,,,,,0.25,0.4,([C1]*[Size1])+[C2],[Needs Calculation],Largest end.
+721,Fitting - Push-to-Connect - Plastic - Tee,Any,Plumbing,Tube Outer Diameter,mm,,,,,0.2,0.95,([C1]*[Size1])+[C2],[Needs Calculation],Largest end.
+722,Fitting - Push-to-Connect - Plastic - Wye,Any,Plumbing,Tube Outer Diameter,mm,,,,,0.2,0.95,([C1]*[Size1])+[C2],[Needs Calculation],Largest end.
+723,Fitting - Weld-in - Barb - Aluminum,Any,Plumbing,Barb Size,mm,,,,,0.3333,,[C1]*[Size1],[Needs Calculation],For use with hoses in low pressure applications 1/4in to 3/4in diameter
+724,Fitting - Weld-in - Female - Aluminum,Any,Plumbing,Flare Size,,,,,,1.5,0.044,[C1]*EXP([C2]*[Size1]),[Needs Calculation],For cost as made oil reservoir tanks - etc. Units in mm
+725,Fitting - Weld-in - Male - Aluminum,Any,Plumbing,Flare Size,mm,,,,,1.3,0.044,[C1]*EXP([C2]*[Size1]),[Needs Calculation],For cost as made oil reservoir tanks - etc.
+726,Fitting - Wiggins - Clamshell Assembly,Any,Plumbing,,mm,,,,,0.5,16,([C1]*[Size1])+[C2],[Needs Calculation],Tube Outer Diameter
+727,Fitting - Wiggins - Coupling Assembly,Any,Plumbing,,mm,,,,,1.6,8,([C1]*[Size1])+[C2],[Needs Calculation],Tube Outer Diameter
+728,Fitting - Wiggins - Weld Ferrule,Any,Plumbing,,mm,,,,,0.32,4.5,([C1]*[Size1])+[C2],[Needs Calculation],Tube Outer Diameter
+729,Fitting/H.P./Elbow/45 deg./Steel/,Any,Plumbing,Hose Size,mm,,,,,0.9,7.3,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+730,Fitting/H.P./Elbow/90 deg./Steel/,Any,Plumbing,Hose Size,mm,,,,,0.6,9.5,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+731,Fitting/H.P./MAluminume Flare//Brass/,Any,Plumbing,,mm,,,,,0,11,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+732,Fitting/H.P./MAluminume Inverted Flare//Brass/,Any,Plumbing,Hose Size,mm,,,,,1.04,-0.41,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+733,Fitting/H.P./MAluminume Inverted Flare//Steel/,Any,Plumbing,Hose Size,mm,,,,,0.43,6.8,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+734,Fitting/H.P./MAluminume Inverted Flare/45 deg./Steel/,Any,Plumbing,Hose Size,mm,,,,,0,12,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+735,Fitting/H.P./MAluminume Inverted Flare/90 deg./Steel/,Any,Plumbing,Hose Size,mm,,,,,0,12,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+736,Fitting/H.P./MAluminume Pipe//Brass/,Any,Plumbing,Hose Size,mm,,,,,0.67,-2.1,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+737,Fitting/H.P./MAluminume Pipe//Steel/,Any,Plumbing,Hose Size,mm,,,,,0,8,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+738,Fitting/H.P./Straight//Brass/,Any,Plumbing,Hose Size,mm,,,,,0.87,-3.64,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+739,Fitting/H.P./Straight//Steel/,Any,Plumbing,Hose Size,mm,,,,,0.53,3.43,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. High Pressure.
+740,Fitting/L.P./Cap//Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,0.66,-2.14,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+741,Fitting/L.P./Cap//Steel/,Any,Plumbing,Hose Size,mm,,,,,0.32,0,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+742,Fitting/L.P./Elbow/120 deg./Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,0.35,34.4,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+743,Fitting/L.P./Elbow/120 deg./Aluminum/Crimp,Any,Plumbing,Hose Size,mm,,,,,2.23,13.11,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+744,Fitting/L.P./Elbow/150 deg./Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,1.34,25.34,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+745,Fitting/L.P./Elbow/150 deg./Aluminum/Crimp,Any,Plumbing,Hose Size,mm,,,,,2.52,10.2,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+746,Fitting/L.P./Elbow/180 deg./Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,1.77,19.75,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+747,Fitting/L.P./Elbow/180 deg./Aluminum/Crimp,Any,Plumbing,Hose Size,mm,,,,,4.42,-19.21,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+748,Fitting/L.P./Elbow/30 deg./Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,2.1,4.59,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+749,Fitting/L.P./Elbow/30 deg./Aluminum/Crimp,Any,Plumbing,Hose Size,mm,,,,,1.59,19,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+750,Fitting/L.P./Elbow/45 deg./Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,2.11,-2.68,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+751,Fitting/L.P./Elbow/45 deg./Aluminum/Crimp,Any,Plumbing,Hose Size,mm,,,,,2.24,3.86,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+752,Fitting/L.P./Elbow/45 deg./Aluminum/Nickel-Plated,Any,Plumbing,Hose Size,mm,,,,,1.6,13.4,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+753,Fitting/L.P./Elbow/45 deg./Steel/,Any,Plumbing,Hose Size,mm,,,,,4.72,-8.04,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+754,Fitting/L.P./Elbow/60 deg./Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,2.1,4.59,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+755,Fitting/L.P./Elbow/60 deg./Aluminum/Crimp,Any,Plumbing,Hose Size,mm,,,,,1.06,29.53,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+756,Fitting/L.P./Elbow/90 deg./Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,1.46,5.85,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+757,Fitting/L.P./Elbow/90 deg./Aluminum/Crimp,Any,Plumbing,Hose Size,mm,,,,,2.37,1.22,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+758,Fitting/L.P./Elbow/90 deg./Aluminum/Nickel-Plated,Any,Plumbing,Hose Size,mm,,,,,1.6,13.6,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+759,Fitting/L.P./Elbow/90 deg./Steel/,Any,Plumbing,Hose Size,mm,,,,,4.78,-12.53,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+760,Fitting/L.P./Male Flare to Pipe//Aluminum/Anodized,Any,Plumbing,Inlet Hose Size,mm,Outlet Hose Size,mm,,,0.032,1.33,([C1]*[Size1]*[Size2])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+761,Fitting/L.P./Male Pipe//Aluminum/,Any,Plumbing,Hose Size,mm,,,,,2.73,6.7,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+762,Fitting/L.P./Orb/45 deg./Aluminum/,Any,Plumbing,Hose Size,mm,,,,,2.2,24,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+763,Fitting/L.P./Orb/90 deg./Aluminum/,Any,Plumbing,Hose Size,mm,,,,,0,65,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+764,Fitting/L.P./Straight/Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,1.32,-6.08,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+765,Fitting/L.P./Straight/Aluminum/Crimp,Any,Plumbing,Hose Size,mm,,,,,1.64,-3.15,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+766,Fitting/L.P./Straight/Aluminum/Nickel-Plated,Any,Plumbing,Hose Size,mm,,,,,1.8,-6.45,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+767,Fitting/L.P./Straight/Steel/,Any,Plumbing,Hose Size,mm,,,,,6.52,-27.18,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+768,Fitting/L.P./Tee/Flare-Flare-Pipe/Steel/,Any,Plumbing,Hose Size,mm,,,,,0.2,8.9,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+769,Fitting/L.P./Tube Nut//Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,0.368,-1.34,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+770,Fitting/L.P./Tube Nut//Steel/,Any,Plumbing,Hose Size,mm,,,,,0.11,1.71,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+771,Fitting/L.P./Tube Sleeve//Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,0.18,0,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+772,Fitting/L.P./Tube Sleeve/Brass,Any,Plumbing,Hose Size,mm,,,,,0.07,0,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+773,Fitting/L.P./Tube Sleeve/Steel/,Any,Plumbing,Hose Size,mm,,,,,0.23,0,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+774,Grease Nipple - 45 Deg.,Any,Plumbing,,unit,,,,,,,,0.5,Any size up to 6.35mm
+775,Grease Nipple - 90 Deg.,Any,Plumbing,,unit,,,,,,,,0.5,Any size up to 6.35mm
+776,Grease Nipple - Straight,Any,Plumbing,,unit,,,,,,,,0.5,Any size up to 6.35mm
+777,Hose - High Pressure - Stainless Steel Braided Outer (per m),Any,Plumbing,Outer Diameter,mm,,,,,2.47,-2.71,([C1]*[Size1])+[C2],[Needs Calculation],Cost is per meter of hose. Hydraulic - CO2 - etc. up to 20.7 Mpa.
+778,Hose - Low Pressure - Fabric Outer (per m),Any,Plumbing,Outer Diameter,mm,,,,,3.24,9.72,([C1]*[Size1])+[C2],[Needs Calculation],Cost is per meter of hose. Fuel - oil - coolant - air - etc. up to 7 Mpa.
+779,Hose - Low Pressure - Stainless Steel Braided Outer (per m),Any,Plumbing,Outer Diameter,mm,,,,,2.23,3.52,([C1]*[Size1])+[C2],[Needs Calculation],Cost is per meter of hose. Fuel - oil - coolant - air - etc. up to 7 Mpa.
+780,Hose - Low Presure - Fabric Outer - Socketless (per m),Any,Plumbing,Outer Diameter,mm,,,,,0.99,4.5,([C1]*[Size1])+[C2],[Needs Calculation],Cost is per meter of hose. Fuel - oil - coolant - air - etc. up to 1.7 Mpa.
+781,Hose - Polyurethane (per m),Any,Plumbing,Outer Diameter,mm,,,,,0.07,0,([C1]*[Size1])+[C2],[Needs Calculation],Price per meter of hose (m). Same cost with and without fiber reinforcement. For very low pressure applications such as pneumatic shfiters after regulator.
+782,Hose - Rubber (per m),Any,Plumbing,Outer Diameter,mm,,,,,0.18,0,([C1]*[Size1])+[C2],[Needs Calculation],Price per meter of hose (m). Same cost with and without fiber reinforcement. For very low pressure applications (cooling system - vacuum - carbereutered fuel systems - etc.)
+783,Hose - Silicone (per m),Any,Plumbing,Outer Diameter,mm,,,,,0.47,0,([C1]*[Size1])+[C2],[Needs Calculation],Price per meter of hose (m). Same cost with and without fiber reinforcement. For very low pressure applications (cooling system - vacuum - carbereutered fuel systems - etc.)
+784,Locknut/L.P.///Steel/,Any,Plumbing,Hose Size,mm,,,,,0.126,1.57,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+785,Locknut/L.P./Flare//Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,0.385,0.8,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+786,Plug/L.P./Flare//Steel/,Any,Plumbing,Hose Size,mm,,,,,0.312,0.905,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+787,Plug/L.P./O-Ring Boss//Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,0.38,5.418,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+788,Plug/L.P./Pipe/Allen Head/Aluminum/Anodized,Any,Plumbing,Hose Size,mm,,,,,0.36,1.78,([C1]*[Size1])+[C2],[Needs Calculation],e.g. AN4 = 4/16 inch = 6.35mm. Low Pressure.
+789,Rotating Union - GAT - Rotodisk,GAT,Plumbing,,unit,,,,,,,,473,
+790,Tubing - Steel,Any,Plumbing,,kg,,,,,,,2.25*[Size1],[Needs Calculation],Cost using area - length and density and include process cost for flaring of tube ends - etc. Can also cost off steel or stainless steel raw material (same cost).
+791,Printed Circuit Board,Any,Printed Circuit Boards,Surface Area,mm^2,Number of layers,,,,,,0.002*[Size1]*[Size2],[Needs Calculation],Any student designed PCB - used in conjunction with Simple PCB Components and/or Integrated Circuits
+792,Complex Integrated Circuit,Any,Printed Circuit Boards,,unit,,,,,,,,10,For any instance of FPGAs/MCUs/ASICs/standalone ADCs/DACs/DSPs/etc on student-designed circuit card assemblies.
+793,Conformal Coating,Any,Printed Circuit Boards,,mm^2,,unit,,,,,0.00000127*[Size1]*[Size2],[Needs Calculation],area and thickness - one side of PCB. formula = ($50*area*mils*0.0254)/(1000000).
+794,Connector - Wire to Board - Aerospace Quality,Any,Printed Circuit Boards,,pin,,,,,,,1*[Size1],[Needs Calculation],
+795,Connector - Wire to Board - Computer Type,Any,Printed Circuit Boards,,pin,,,,,,,1*[Size1],[Needs Calculation],
+796,Connector - Wire to Board - High Power - > 2 Amps,Any,Printed Circuit Boards,,pin,,,,,,,2*[Size1],[Needs Calculation],
+797,Connector - Wire to Board - OEM Quality,Any,Printed Circuit Boards,,pin,,,,,,,0.5*[Size1],[Needs Calculation],
+798,Connector - Wire to Board - Single Wire,Any,Printed Circuit Boards,,pin,,,,,,,0.05*[Size1],[Needs Calculation],
+799,Development Board - Hobby,Any,Printed Circuit Boards,,unit,,,,,,,,20,Arduino - evaluation boards - and variants
+800,Flexible Printed Circuit Board,Any,Printed Circuit Boards,Surface Area,mm^2,Number of layers,,,,,,0.004*[Size1]*[Size2],[Needs Calculation],Any student designed PCB - used in conjunction with Simple PCB Components and/or Integrated Circuits
+801,Memery Chip - RAM or ROM,Any,Printed Circuit Boards,MB of storage,Unit,,,,,,,0.0024*[Size1],[Needs Calculation],Any RAM or ROM type data storage chip
+802,Simple Integrated Circuit,Any,Printed Circuit Boards,,Unit,,,,,,,,2,For any instance of a simple functional IC chip - including timer circuits - clocks - etc.
+803,Simple PCB component,Any,Printed Circuit Boards,,unit,,,,,,,0.02*[Size1],[Needs Calculation],Use for passive - plain PCB components (Resisters - Capacitors - Inductors)
+804,Semi-complex PCB component,Any,Printed Circuit Boards,,unit,,,,,,,0.05*[Size1],[Needs Calculation],Use for simple semiconductor based components (Diodes - Transistors - Logic gates)
+805,Aluminum Metal Matrix Composite (by Dimensions),Any,Raw Material,,kg,,,2500,kg/m^3,,,33*[Area]*[Length]*[Density],[Needs Calculation],Density=2500kg/m^3
+806,Aluminum - Normal (by Dimensions),Any,Raw Material,,kg,,,2712,kg/m^3,,,4.2*[Area]*[Length]*[Density],[Needs Calculation],Density=2712kg/m^3 e.g. 2024 - 6061 - A356 - A380
+807,Aluminum - Premium (by Dimensions),Any,Raw Material,,kg,,,2712,kg/m^3,,,4.2*[Area]*[Length]*[Density],[Needs Calculation],Density=2712kg/m^3 e.g. 7075
+808,Brass (by Dimensions),Any,Raw Material,,kg,,,8500,kg/m^3,,,2.2*[Area]*[Length]*[Density],[Needs Calculation],Density=8500kg/m^3
+809,Bronze (by Dimensions),Any,Raw Material,,kg,,,8500,kg/m^3,,,2.2*[Area]*[Length]*[Density],[Needs Calculation],Density=8500kg/m^3
+810,Copper (by Dimensions),Any,Raw Material,,kg,,,8940,kg/m^3,,,2.2*[Area]*[Length]*[Density],[Needs Calculation],Density=8940kg/m^3
+811,Cork,Any,Raw Material,,cm^3,,,,,,,0.005*[Size1],[Needs Calculation],
+812,Foam - Expanding - Non-Structural (by Dimensions),Any,Raw Material,,kg,,,25,kg/m^3,,,15*[Area]*[Length]*[Density],[Needs Calculation],Density=25kg/m^3 Expanding foam such as is used for seats. Not to be used as core in a composite sandwhich panel.
+813,Inconel,Any,Raw Material,,kg,,,,,,,22*[Size1],[Needs Calculation],Density= 8497kg/m^3
+814,Iron (by Dimensions),Any,Raw Material,,kg,,,7850,kg/m^3,,,1*[Area]*[Length]*[Density],[Needs Calculation],Density= 7850kg/m^3
+815,Magnesium (by Dimensions),Any,Raw Material,,kg,,,1738,kg/m^3,,,6*[Area]*[Length]*[Density],[Needs Calculation],Density= 1738kg/m^3
+816,Magnet - ferrite,Any,Raw Material,,kg,,,,,,,10*[Size1],[Needs Calculation],Density= 7850kg/m^3
+817,Magnet - neodymium high strength,Any,Raw Material,,kg,,,,,,,80*[Size1],[Needs Calculation],Density= 7850kg/m^3
+818,Nickel (by Dimensions),Any,Raw Material,,kg,,,8908,kg/m^3,,,2.2*[Area]*[Length]*[Density],[Needs Calculation],Density= 8908kg/m^3
+819,Plastic - ABS (by Dimensions),Any,Raw Material,,kg,,,1060,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 1060kg/m^3 PVC - Thermoplastic
+820,Plastic - Acetal (by Dimensions),Any,Raw Material,,kg,,,1420,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 1420kg/m^3 Delrin - Turcite - Acetal Copolymer
+821,Plastic - Acrylic (by Dimensions),Any,Raw Material,,kg,,,1190,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 1190kg/m^3 Extruded - Cast
+822,Plastic - Flouropolymers (by Dimensions),Any,Raw Material,,kg,,,2170,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 2170kg/m^3 Teflon PTFE - PTFE (polytetrafluoroethylene) - ETFE (ethylene tetrafluoroethylene) - PFA (perfluoroalkoxy fluorocarbon) - CTFE (chlorotrifluoroethylene) - PVDF (Kynar) - ECTFE (Halar) - FEP (fluorinated ethylene-propylene) - Rulon
+823,Plastic - Garolite (by Dimensions),Any,Raw Material,,kg,,,1250,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 1250kg/m^3 Extruded - CastIndustrial Laminates - Phenolics - Thermosets
+824,Plastic - Nylon (by Dimensions),Any,Raw Material,,kg,,,1140,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 1140kg/m^3 Nylon 6/6 - Nylon 6/12
+825,Plastic - PEEK (by Dimensions),Any,Raw Material,,kg,,,1320,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 1320kg/m^3
+826,Plastic - Polycarbonate (by Dimensions),Any,Raw Material,,kg,,,1200,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 1200kg/m^3
+827,Plastic - Polyethelene (by Dimensions),Any,Raw Material,,kg,,,950,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 950kg/m^3 LDPE (low density polyethylene) - UHMW (ultra high molecular weight) - HDPE (high density polyethylene) - VHMW (very high molecular weight)
+828,Plastic - Polyoxymethylene (POM) (by Dimensions),Any,Raw Material,,kg,,,1420,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 1420kg/m^3 Delrin
+829,Plastic - Polypropolene (by Dimensions),Any,Raw Material,,kg,,,900,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 900kg/m^3
+830,Plastic - PVC (by Dimensions),Any,Raw Material,,kg,,,1390,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 1390kg/m^3 Type I - Type II - CPVC - Expanded Rigid PVC
+831,Rubber (by Dimensions),Any,Raw Material,,kg,,,1100,kg/m^3,,,3.3*[Area]*[Length]*[Density],[Needs Calculation],Density= 1100kg/m^3
+832,Steel - Alloy (by Dimensions),Any,Raw Material,,kg,,,7850,kg/m^3,,,2.25*[Area]*[Length]*[Density],[Needs Calculation],Density= 7850kg/m^3 e.g. 4130 - Chrome Moly - etc.
+833,Steel - Mild (by Dimensions),Any,Raw Material,,kg,,,7850,kg/m^3,,,2.25*[Area]*[Length]*[Density],[Needs Calculation],Density= 7850kg/m^3 e.g. 1010 - 1025 etc.
+834,Steel - Stainless (by Dimensions),Any,Raw Material,,kg,,,7850,kg/m^3,,,2.25*[Area]*[Length]*[Density],[Needs Calculation],Density= 7850kg/m^3
+835,Titanium (by Dimensions),Any,Raw Material,,kg,,,4500,kg/m^3,,,22*[Area]*[Length]*[Density],[Needs Calculation],Density= 4500kg/m^3 e.g. Ti6Al4V
+836,Wood - Hard,Any,Raw Material,,cm^3,,,,,,,0.004*[Size1],[Needs Calculation],Oak - Maple - Birch
+837,Wood - Medium Density Fiberboard,Any,Raw Material,,cm^3,,,,,,,0.002*[Size1],[Needs Calculation],MDF
+838,Wood - Soft,Any,Raw Material,,cm^3,,,,,,,0.003*[Size1],[Needs Calculation],Balsa - Bass
+839,Aluminum Metal Matrix Composite (per kg),Any,Raw Material (per kg),,kg,,,,,,,33*[Size1],[Needs Calculation],Density= 2500kg/m^3
+840,Aluminum - Normal (per kg),Any,Raw Material (per kg),,kg,,,,,,,4.2*[Size1],[Needs Calculation],Density= 2712kg/m^3 e.g. 2024 - 6061 - A356 - A380
+841,Aluminum - Premium (per kg),Any,Raw Material (per kg),,kg,,,,,,,4.2*[Size1],[Needs Calculation],Density= 2712kg/m^3 e.g. 7075
+842,Brass (per kg),Any,Raw Material (per kg),,kg,,,,,,,2.2*[Size1],[Needs Calculation],Density= 8500kg/m^3
+843,Bronze (per kg),Any,Raw Material (per kg),,kg,,,,,,,2.2*[Size1],[Needs Calculation],Density= 8500kg/m^3
+844,Copper (per kg),Any,Raw Material (per kg),,kg,,,,,,,2.2*[Size1],[Needs Calculation],Density= 8940kg/m^3
+845,Foam - Expanding - Non-Structural (per kg),Any,Raw Material (per kg),,kg,,,,,,,15*[Size1],[Needs Calculation],Expanding foam such as is used for seats. Not to be used as core in a composite sandwhich panel.
+846,Iron (per kg),Any,Raw Material (per kg),,kg,,,,,,,1*[Size1],[Needs Calculation],Density= 7850kg/m^3
+847,Magnesium (per kg),Any,Raw Material (per kg),,kg,,,,,,,6*[Size1],[Needs Calculation],Density= 1738kg/m^3
+848,Nickel (per kg),Any,Raw Material (per kg),,kg,,,,,,,2.2*[Size1],[Needs Calculation],Density= 8908kg/m^3
+849,Plastic - ABS (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],PVC - Thermoplastic
+850,Plastic - Acetal (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],Delrin - Turcite - Acetal Copolymer
+851,Plastic - Acrylic (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],Extruded - Cast
+852,Plastic - Flouropolymers (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],Teflon PTFE - PTFE (polytetrafluoroethylene) - ETFE (ethylene tetrafluoroethylene) - PFA (perfluoroalkoxy fluorocarbon) - CTFE (chlorotrifluoroethylene) - PVDF (Kynar) - ECTFE (Halar) - FEP (fluorinated ethylene-propylene) - Rulon
+853,Plastic - Garolite (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],Industrial Laminates - Phenolics - Thermosets
+854,Plastic - Nylon (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],Nylon 6/6 - Nylon 6/12
+855,Plastic - PEEK (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],
+856,Plastic - Polycarbonate (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],
+857,Plastic - Polyethelene (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],LDPE (low density polyethylene) - UHMW (ultra high molecular weight) - HDPE (high density polyethylene) - VHMW (very high molecular weight)
+858,Plastic - Polyoxymethylene (POM) (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],Delrin
+859,Plastic - Polypropolene (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],
+860,Plastic - PVC (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],Type I - Type II - CPVC - Expanded Rigid PVC
+861,Rubber (per kg),Any,Raw Material (per kg),,kg,,,,,,,3.3*[Size1],[Needs Calculation],
+862,Steel - Alloy (per kg),Any,Raw Material (per kg),,kg,,,,,,,2.25*[Size1],[Needs Calculation],Density= 7850kg/m^3e.g. 4130 - Chrome Moly - etc.
+863,Steel - Mild (per kg),Any,Raw Material (per kg),,kg,,,,,,,2.25*[Size1],[Needs Calculation],Density= 7850kg/m^3 e.g. 1010 - 1025 etc.
+864,Steel - Stainless (per kg),Any,Raw Material (per kg),,kg,,,,,,,2.25*[Size1],[Needs Calculation],Density= 7850kg/m^3
+865,Titanium (per kg),Any,Raw Material (per kg),,kg,,,,,,,22*[Size1],[Needs Calculation],Density= 4500kg/m^3 e.g. Ti6Al4V
+866,Harness - Driver,Any,Safety,,unit,,,,,,,,45,Any harness - any latch style - any number of belts. Includes harness with built in attachment points but no hardware.
+867,Seal - O-Ring - Elastomer,Any,Seals,,mm,diameter,,,,,,0.05*[Size1],[Needs Calculation],Any size - any material
+868,Seal - Radial Lip Seal,Any,Seals,,unit,,,,,,,,1,Any Size - any style
+869,Sensor - Accelerometer - 1 Axis,Any,Sensors,,unit,,,,,,,,4,
+870,Sensor - Accelerometer - 3 Axis,Any,Sensors,,unit,,,,,,,,8,
+871,Sensor - Air Temperature,Any,Sensors,,unit,,,,,,,,4,OEM quality sensor
+872,Sensor - Angular Position,Any,Sensors,,unit,,,,,,,,4,e.g. Throttle Position Sensor (TPS)
+873,Sensor - Fluid Pressure,Any,Sensors,,unit,,,,,,,,4,
+874,Sensor - Fluid Pressure & Temperature,Any,Sensors,,unit,,,,,,,,10,
+875,Sensor - GPS,Any,Sensors,,unit,,,,,,,,20,
+876,Sensor - Gyroscope,Any,Sensors,,unit,,,,,,,,15,
+877,Sensor - Hall Effect,Any,Sensors,,unit,,,,,,,,4,e.g. Wheel Speed Sensor
+878,Sensor - Load Cell,Any,Sensors,,unit,,,,,,,,200,Tension or compression - S-style - load washer - shear pin - load bolt - rotary torque
+879,Sensor - LVDT,Any,Sensors,,unit,,,,,,,,12,
+880,Sensor - Manifold Absolute Pressure (MAP),Any,Sensors,,unit,,,,,,,,4,OEM quality sensor
+881,Sensor - Mass Air Flow (MAF),Any,Sensors,,unit,,,,,,,,25,OEM quality sensor
+882,Sensor - Pitot Tube,Any,Sensors,,unit,,,,,,,,3,
+883,Sensor - Strain Gauge,Any,Sensors,,unit,,,,,,,,2.5,
+884,Sensor - Switching Air Fuel Ratio,Any,Sensors,,unit,,,,,,,,15,Switches output (high/low) when transition from rich to lean detected
+885,Sensor - Temperature,Any,Sensors,,unit,,,,,,,,8,
+886,Sensor - Thermocouple,Any,Sensors,,unit,,,,,,,,8,
+887,Sensor - Two State Position,Any,Sensors,,unit,,,,,,,,4,
+888,Sensor - Wide Band Air Fuel Raito,Any,Sensors,,unit,,,,,,,,35,Output proportional to air fuel ratio
+889,Fabric,Any,Sheet Material,,m^2,,,,,,,2.5*[Size1],[Needs Calculation],Any fabric including dacron for body covering - seats - etc.
+890,Glass,Any,Sheet Material,,m^2,,,,,,,10*[Size1],[Needs Calculation],
+891,Leather,Any,Sheet Material,,m^2,,,,,,,100*[Size1],[Needs Calculation],
+892,Leather - Artificial PU or Vinyl,Any,Sheet Material,,m^2,,,,,,,25*[Size1],[Needs Calculation],
+893,Suede,Any,Sheet Material,,m^2,,,,,,,100*[Size1],[Needs Calculation],
+894,Air Pressure Regulator,Any,Shifter,,unit,,,,,,,,10,
+895,CO2 Regulator,Any,Shifter,,unit,,,,,,,,50,
+896,CO2 Tank - Composite,Any,Shifter,,cc,,,,,0.05,0.85,([C1]*[Size1])+[C2],[Needs Calculation],
+897,CO2 Tank - Metallic,Any,Shifter,,cc,,,,,0.044,-5.44,([C1]*[Size1])+[C2],[Needs Calculation],
+898,N2 Regulator,Any,Shifter,,unit,,,,,,,,50,
+899,N2 Tank - Composite,Any,Shifter,,cc,,,,,0.05,0.85,([C1]*[Size1])+[C2],[Needs Calculation],
+900,N2 Tank - Metallic,Any,Shifter,,cc,,,,,0.044,-5.44,([C1]*[Size1])+[C2],[Needs Calculation],
+901,Pneumatic Cylinder - Double Acting,Any,Shifter,,unit,,,,,,,,25,
+902,Pneumatic Cylinder - Single Acting,Any,Shifter,,unit,,,,,,,,20,
+903,Pneumatic fluidic muscle,Festo,Shifter,,unit,,,,,,,,60,Any size
+904,Pneumatic Valve - Three Position,Any,Shifter,,unit,,,,,,,,50,Three position valve
+905,Pneumatic Valve - Two Position,Any,Shifter,,unit,,,,,,,,25,Two position valve (open/closed).
+906,Shift Lever - Bicycle OEM,Any,Shifter,,unit,,,,,,,,20,Any make/model of bicycle (push bike) handle bar lever. Includes lever only.
+907,Shift Lever - Manual Operation,Any,Shifter,,,,,,,,,,10000,Cost as Made. See Cost Supplement
+908,Shifter - Automatic - Flat Shifter Expert,Flat Shifter,Shifter,,unit,,,,,,,,446,
+909,Shifter - Automatic - Flat Shifter Max,Flat Shifter,Shifter,,unit,,,,,,,,370,
+910,Shifter - Automatic - Kartech - Me-Shifter F1,Kartech,Shifter,,unit,,,,,,,,590,
+911,Shifter - Automatic - Kliktronics,Kliktronics,Shifter,,unit,,,,,,,,360,
+912,Shifter - Automatic - Pingel Easy Shift Kit,Pingel,Shifter,,unit,,,,,,,,375,
+913,Shifter - Automatic - ProShift PSU Bike Kit,ProShift,Shifter,,unit,,,,,,,,700,
+914,Shifter - Automatic - TransLogic TLS-PS1,TransLogic,Shifter,,unit,,,,,,,,400,Includes actuator - wiring and 2 buttons.
+915,Spring - Compression (General),Any,Springs,,unit,,,,,,,,1,For all uses requiring forces < 100 N. Not for suspensions.
+916,Spring - Small gas spring (general),Any,Springs,,unit,,,,,,,,25,For all uses requiring forces < 150 N. Not for suspensions.
+917,Spring - Tension (General),Any,Springs,,unit,,,,,,,,1,For all uses requiring forces < 100 N. Not for suspensions.
+918,Spring - Torsion (General),Any,Springs,,unit,,,,,,,,1,For all uses requiring forces < 100 N. Not for suspensions.
+919,Suspension Springs - Coil Spring - Steel,Any,Springs,,unit,,,,,,,,25,Any Steel coil compression spring
+920,Suspension Springs - Coil Spring - Titanium,Any,Springs,,unit,,,,,,,,110,Titanium Spring
+921,Steering Column Universal Joint,Any,Steering,,unit,,,,,,,,20,
+922,Steering Column Universal Joint - Double,Any,Steering,,unit,,,,,,,,38.5,
+923,Steering Pinion (All Cost as Made),Cost as made,Steering,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+924,Steering Rack (All Cost as Made),Cost as made,Steering,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+925,Steering Rack Housing (All Cost as Made),Cost as made,Steering,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+926,Steering Wheel (All Cost as Made),Cost as made,Steering,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+927,Steering Wheel - Quick Release (All Cost as Made),Cost as made,Steering,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+928,Control Arm (A-arm) (All cost as made),Cost as made,Suspension,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+929,"Tire - American Racer -M28 - 13""-21.8 x10",American Racer,Tire,,unit,,,,,,,,68,
+930,"Tire - American Racer -M32 - 8""-15.0 x7.0",American Racer,Tire,,unit,,,,,,,,68,
+931,"Tire - American Racer -SD44 - 8""-15.0 x6.0",American Racer,Tire,,unit,,,,,,,,68,
+932,"Tire - American Racer -SD44 - 8""-15.0 x8.0",American Racer,Tire,,unit,,,,,,,,68,
+933,"Tire - Avon - A45 - 10""-16.0 x 7.2",Avon,Tire,,unit,,,,,,,,100,
+934,"Tire - Avon - A45 - 13""-20.0 x 6.2",Avon,Tire,,unit,,,,,,,,100,
+935,"Tire - Avon - A45 - 13""-20.0 x 7.2",Avon,Tire,,unit,,,,,,,,100,
+936,"Tire - Avon - A45 - 13""-20.0 x 8.2",Avon,Tire,,unit,,,,,,,,100,
+937,"Tire - Avon - A92 - 10""-16.0 x 6.0",Avon,Tire,,unit,,,,,,,,106.75,
+938,"Tire - Bridgestone - 13""-180mm/510mm",Bridgestone,Tire,,unit,,,,,,,,100,
+939,"Tire - Continental - 13""",Continental,Tire,,unit,,,,,,,,80,
+940,"Tire - Dunlop Motorsport - 10"" - 160mm/490mm",Dunlop,Tire,,unit,,,,,,,,150,
+941,"Tire - Dunlop Motorsport - 13"" - 175mm/505mm",Dunlop,Tire,,unit,,,,,,,,87,
+942,"Tire - Goodyear - D2692 - 13""-20.0 x 7.0",Goodyear,Tire,,unit,,,,,,,,100,
+943,"Tire - Goodyear - D2704 - 13""-20.0 x 7.0",Goodyear,Tire,,unit,,,,,,,,112,
+944,"Tire - Goodyear - R065 - 13""-20.0 x 7.0",Goodyear,Tire,,unit,,,,,,,,100,
+945,"Tire - Goodyear - R075 - 13""-20.0 x 7.0",Goodyear,Tire,,unit,,,,,,,,100,
+946,"Tire - Hoosier - LC0 - 10"" - 16.0 x 6.0",Hoosier,Tire,,unit,,,,,,,,85,
+947,"Tire - Hoosier - LC0 - 10""-16.0 x 7.5",Hoosier,Tire,,unit,,,,,,,,85,
+948,"Tire - Hoosier - LC0 - 10""-18.0 x 6.0",Hoosier,Tire,,unit,,,,,,,,85,
+949,"Tire - Hoosier - LC0 - 10""-18.0 x 7.0",Hoosier,Tire,,unit,,,,,,,,85,
+950,"Tire - Hoosier - R20 - 10"" - 16.0 x 6.0",Hoosier,Tire,,unit,,,,,,,,85,
+951,"Tire - Hoosier - R20 - 10"" - 16.0 x 7.5",Hoosier,Tire,,unit,,,,,,,,85,
+952,"Tire - Hoosier - R20 - 10"" - 18.0 x 6.0",Hoosier,Tire,,unit,,,,,,,,85,
+953,"Tire - Hoosier - R20 - 10"" - 18.0 x 7.5",Hoosier,Tire,,unit,,,,,,,,85,
+954,"Tire - Hoosier - R20 - 13""- 20.5 x 7.0",Hoosier,Tire,,unit,,,,,,,,85,
+955,"Tire - Hoosier - R20 - 13""- 20.5 x 7.5",Hoosier,Tire,,unit,,,,,,,,85,
+956,"Tire - Hoosier - R25B - 10""-18.0 x 6.0",Hoosier,Tire,,unit,,,,,,,,85,
+957,"Tire - Hoosier - R25B - 10""-18.0 x 7.5",Hoosier,Tire,,unit,,,,,,,,85,
+958,"Tire - Hoosier - R25B - 10""-19.5 x 6.5",Hoosier,Tire,,unit,,,,,,,,85,
+959,"Tire - Hoosier - R25B - 10""-19.5 x 7.5",Hoosier,Tire,,unit,,,,,,,,85,
+960,"Tire - Hoosier - R25B - 13""-20.0 x 7.5",Hoosier,Tire,,unit,,,,,,,,85,
+961,"Tire - Hoosier - R25B - 13""-20.0 x 8.0",Hoosier,Tire,,unit,,,,,,,,85,
+962,"Tire - Hoosier - R25B - 13""-20.0 x 9.0",Hoosier,Tire,,unit,,,,,,,,85,
+963,"Tire - Hoosier - R25B - 13""-20.5 x 6.0",Hoosier,Tire,,unit,,,,,,,,85,
+964,"Tire - Hoosier - R25B - 13""-20.5 x 7.0",Hoosier,Tire,,unit,,,,,,,,85,
+965,"Tire - Hoosier - Wet - 10""-19.5 x 6.5",Hoosier,Tire,,unit,,,,,,,,80,
+966,"Tire - Hoosier - Wet - 13""-20.0 x 7.5",Hoosier,Tire,,unit,,,,,,,,100,
+967,"Tire - Hoosier - Wet - 13""-21.0 x 6.5",Hoosier,Tire,,unit,,,,,,,,100,
+968,"Tire - Kumho - ECSTA - 13""-170mm/515mm",Kumoh,Tire,,unit,,,,,,,,80,
+969,"Tire - Michelin S412 13"" 20/54",Michelin,Tire,,unit,,,,,,,,130,
+970,"Tire - Michelin - P220 - 13""-20.9 x 6.3",Michelin,Tire,,unit,,,,,,,,100,
+971,"Tire - Michelin - S6B - 13""-20.9 x 6.3",Michelin,Tire,,unit,,,,,,,,100,
+972,"Tire - Pirelli - 13""-180mm/530mm",Pirelli,Tire,,unit,,,,,,,,123,
+973,"Tire - Pirelli - 13""-200mm/540mm",Pirelli,Tire,,unit,,,,,,,,130,
+974,"Tire - Pirelli - 13""-250mm/575mm SUPERSOFT",Pirelli,Tire,,unit,,,,,,,,135,
+975,Tire - Treaded Production Car Not Listed Above,Any,Tire,,unit,,,,,,,,40,
+976,"Tire - Yokohoma - ADVAN Dry - 13"" 160-55",Yokohoma,Tire,,unit,,,,,,,,135,
+977,"Tire - Yokohoma - ADVAN Wet - 13"" 160-55",Yokohoma,Tire,,unit,,,,,,,,160,
+978,Valve Stem (and Tire Inflation),Any,Tire,,unit,,,,,,,,1,Includes tire inflation
+979,"Wheel Shells - 10"" - 2 piece - Blackwave - FS Carbon Rim - Carbon Fiber",Blackwave,Wheel,,unit,,,,,,,,246,Wheel shells include outer rim but no center
+980,"Wheel Shells - 10"" - 2 Piece - Keizer - Aluminum",Keizer,Wheel,,unit,,,,,,,,85,
+981,"Wheel Shells - 10"" - 3 Piece - Keizer - Aluminum",Keizer,Wheel,,unit,,,,,,,,57.5,
+982,"Wheel Shells - 10"" - 3 Piece - Weld - Aluminum",Weld,Wheel,,unit,,,,,,,,101,does not include center
+983,"Wheel Sheels - 10"" - Aluminium - Student Made",Student Built,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+984,"Wheel Shells - 13"" Inner - 4"" Wide - Kodiak - Aluminum",Kodiak,Wheel,,unit,,,,,,,,93,
+985,"Wheel Shells - 13"" Inner - 4.5"" Wide - Kodiak - Alum.",Kodiak,Wheel,,unit,,,,,,,,93,
+986,"Wheel Shells - 13"" Inner - 5"" Wide - Kodiak - Alum.",Kodiak,Wheel,,unit,,,,,,,,100,
+987,"Wheel Shells - 13"" Inner - 6"" Wide - Kodiak - Alum.",Kodiak,Wheel,,unit,,,,,,,,104,
+988,"Wheel Shells - 13"" Outer - 1"" Wide - Kodiak - Alum.",Kodiak,Wheel,,unit,,,,,,,,85,
+989,"Wheel Shells - 13"" Outer - 1.5"" Wide - Kodiak - Alum.",Kodiak,Wheel,,unit,,,,,,,,91.5,
+990,"Wheel Shells - 13"" Outer - 2"" Wide - Kodiak - Alum.",Kodiak,Wheel,,unit,,,,,,,,91.5,
+991,"Wheel Shells - 13"" - 3 Piece - Jongbloed - Alum.",Jongbloed,Wheel,,unit,,,,,,,,287.5,
+992,"Wheel Shells - 13"" - 3 Piece - Jongbloed - Magnesium",Jongbloed,Wheel,,unit,,,,,,,,287.5,
+993,"Wheel Shells - 13"" - 3 Piece - Keizer - Aluminum",Keizer,Wheel,,unit,,,,,,,,82.5,
+994,"Wheel Shells - 13"" - 3 Piece - Weld - Aluminum",Weld,Wheel,,unit,,,,,,,,114,
+995,"Wheel Sheels - 13"" - Aluminium - Student Made",Student Built,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+996,Wheel Weights (and Balancing),Any,Wheel,,unit,,,,,,,,4,Includes weights - balancing and installation labor for wheel weight
+997,"Wheel - 10"" 1 piece - Braid - Sturace - Aluminum - 7.5"" wide",Braid,Wheel,,unit,,,,,,,,208,
+998,"Wheel - 10"" - 1 Piece - Aluminum - Student Made",Any,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+999,"Wheel - 10"" - 1 Piece - Magnesium - Student Made",Any,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+1000,"Wheel - 10"" - 1 Piece - Steel - Student Made",Any,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+1001,"Wheel - 10"" - 1 Piece OEM - Aluminum",Any,Wheel,,unit,,,,,,,,77.5,
+1002,"Wheel - 10"" - 1 Piece OEM - Magnesium",Any,Wheel,,unit,,,,,,,,108,
+1003,"Wheel - 10"" - 1 Piece OEM - Steel",Any,Wheel,,unit,,,,,,,,40,
+1004,"Wheel - 10"" - 1 Piece OZ - Magnesium",OZ Racing,Wheel,,unit,,,,,,,,150,
+1005,"Wheel - 10"" - 1 piece - Braid - Sturace - Aluminum - 7"" wide",Braid,Wheel,,unit,,,,,,,,208,
+1006,"Wheel - 10"" - 1 Piece - Carbon Fiber - Student Made",Student Built,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+1007,"Wheel - 10"" - 1 Piece - DWT - Alumalite - Aluminum - Model 011-05",DWT,Wheel,,unit,,,,,,,,63,
+1008,"Wheel - 10"" - 1Piece - DWT - Alumalite - Aluminum - Red Label",DWT,Wheel,,unit,,,,,,,,63,"sport red label 0.190"" thickness"
+1009,"Wheel - 10"" - 2 Piece - HiPer Racing - Carbon-plastic - CF1 - Inner Half",HiPer Racing,Wheel,,unit,,,,,,,,37.5,
+1010,"Wheel - 10"" - 2 Piece - HiPer Racing - Carbon-plastic - Tec 3 - Inner Half",HiPer Racing,Wheel,,unit,,,,,,,,22.5,
+1011,"Wheel - 10"" - 3 Piece - Force-Racing V3 - Aluminum",Force Racing,Wheel,,unit,,,,,,,,98,
+1012,"Wheel - 10"" - 3 Piece - Force-Racing V5 - Aluminum",Force Racing,Wheel,,unit,,,,,,,,123,
+1013,"Wheel - 10"" - 3 Piece - Keizer - Aluminum",Keizer,Wheel,,unit,,,,,,,,77.5,
+1014,"Wheel - 13"" - 1 Piece - Aluminum - Student Made",Any,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+1015,"Wheel - 13"" - 1 Piece - Magnesium - Student Made",Any,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+1016,"Wheel - 13"" - 1 Piece - Steel - Student Made",Any,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+1017,"Wheel - 13"" - 1 Piece OEM - Aluminum",Any,Wheel,,unit,,,,,,,,115,
+1018,"Wheel - 13"" - 1 Piece OEM - Magnesium",Any,Wheel,,unit,,,,,,,,161,
+1019,"Wheel - 13"" - 1 Piece OEM - Steel",Any,Wheel,,unit,,,,,,,,50,
+1020,"Wheel - 13"" - 1 Piece OZ - Aluminum",OZ Racing,Wheel,,unit,,,,,,,,80,
+1021,"Wheel - 13"" - 1 Piece OZ - Magnesium",OZ Racing,Wheel,,unit,,,,,,,,150,
+1022,"Wheel - 13"" - 1 Piece - Braid - Formrace - Aluminum - Model 16 - 7"" Wide",Braid,Wheel,,unit,,,,,,,,80,
+1023,"Wheel - 13"" - 1 Piece - Braid - Sturace - Aluminum - 7"" Wide",Braid,Wheel,,unit,,,,,,,,180,
+1024,"Wheel - 13"" - 1 Piece - Carbon Fiber - Student Made",Student Built,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+1025,"Wheel - 13"" - 1 Piece - Compomotive XR1380",Compomotive,Wheel,,unit,,,,,,,,94,
+1026,"Wheel - 13"" - 1 Piece - Orbital 861 - Aluminum",Orbital,Wheel,,unit,,,,,,,,80,
+1027,"Wheel - 13"" - 1 Piece - Volk TE37 - Aluminum",Volk,Wheel,,unit,,,,,,,,200,
+1028,"Wheel - 13"" - 1 Piece - Watanabe - Magnesium - 6-Spoke - Widths 10-12",Watanabe,Wheel,,unit,,,,,,,,250,
+1029,"Wheel - 13"" - 1 Piece - Watanabe - Magnesium - 6-Spoke - Widths 8-9.5",Watanabe,Wheel,,unit,,,,,,,,235,
+1030,"Wheel - 13"" - 2 Piece - Braid - Formrace - Aluminum - Model 16 - 6"" Wide",Braid,Wheel,,unit,,,,,,,,96.5,
+1031,"Wheel - 13"" - 3 Piece - Bogar RT-4 - Aluminum",Bogar,Wheel,,unit,,,,,,,,150,
+1032,"Wheel - 13"" - 3 Piece - Jongbloed - Aluminum",Jongbloed,Wheel,,unit,,,,,,,,287.5,
+1033,"Wheel - 13"" - 3 Piece - Jongbloed - Magnesium",Jongbloed,Wheel,,unit,,,,,,,,287.5,
+1034,"Wheel - 13"" - 3 Piece - Keizer - Aluminum",Keizer,Wheel,,unit,,,,,,,,115,
+1035,"Wheel - 13"" - 3 Piece - Keizer - Magnesium",Keizer,Wheel,,unit,,,,,,,,140,
+1036,"Wheel - 13"" - 3 Piece - Weld - Aluminum",Weld,Wheel,,unit,,,,,,,,201.5,
+1037,"Wheel - 13"" - BBS - Magnesium - Cast - R-RE-325",BBS,Wheel,,unit,,,,,,,,340,
+1038,"Wheel - 15"" - 1 Piece OEM - Aluminum",Any,Wheel,,unit,,,,,,,,140,
+1039,"Wheel - 15"" - 1 Piece OEM - Magnesium",Any,Wheel,,unit,,,,,,,,196,
+1040,"Wheel - 15"" - 1 Piece OEM - Steel",Any,Wheel,,unit,,,,,,,,60,
+1041,"Wheel - 15"" - 1 Piece - Carbon Fiber - Student Made",Student Built,Wheel,,,,,,,,,,10000,Do not use this exact material item in the report - for reference only. Create new item and cost as made.
+1042,"Wheel - 8"" - 1 Piece - DWT - Alumalite - Aluminum - 7-8""",DWT,Wheel,,unit,,,,,,,,39,

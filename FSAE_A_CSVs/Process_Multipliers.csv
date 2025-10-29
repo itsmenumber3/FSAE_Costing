@@ -1,0 +1,52 @@
+﻿ID,Multiplier,Category,Multiplier Value,Comments
+1,None,General,1,
+2,Assemble - Length > 0.5m,Assembly,1.25,
+3,Disassemble,Assembly,0.8,To be used when removing parts or fasteners
+4,Fastener Engagement Length > 2D,Fastener Installation,1.25,
+5,Fastener Engagement Length > 4D,Fastener Installation,1.5,
+6,Machine - Hole Length >= 4D,Drilling/ Tapping,1.5,
+7,Machine - Hole Length >= 8D,Drilling/ Tapping,3,
+8,Material  - Composite,Material Machining / Forming,2,
+9,Material - Aluminum,Material Machining / Forming,1,
+10,Material - Brass,Material Machining / Forming,0.8,
+11,Material - Bronze,Material Machining / Forming,1.33,
+12,Material - Cast Iron,Material Machining / Forming,2.5,
+13,Material - Foam,Material Machining / Forming,0.33,
+14,Material - Inconel,Material Machining / Forming,4,
+15,Material - Magnesium,Material Machining / Forming,0.8,
+16,Material - MMC,Material Machining / Forming,4.25,
+17,Material - Nickel,Material Machining / Forming,1.33,
+18,Material - Plastic,Material Machining / Forming,0.5,
+19,Material - Stainless Steel,Material Machining / Forming,3.75,
+20,Material - Steel,Material Machining / Forming,3,
+21,Material - Titanium,Material Machining / Forming,3.65,
+22,Material - Wood (Hard or soft),Material Machining / Forming,0.5,
+23,Repeat 2,Process Repetition,2,Optional - to show repetition of processes.
+24,Repeat 3,Process Repetition,3,Optional - to show repetition of processes.
+25,Repeat 4,Process Repetition,4,Optional - to show repetition of processes.
+26,Repeat 5,Process Repetition,5,Optional - to show repetition of processes.
+27,Repeat 6,Process Repetition,6,Optional - to show repetition of processes.
+28,Repeat 7,Process Repetition,7,Optional - to show repetition of processes.
+29,Repeat 8,Process Repetition,8,Optional - to show repetition of processes.
+30,Repeat 9,Process Repetition,9,Optional - to show repetition of processes.
+31,Repeat 10,Process Repetition,10,Optional - to show repetition of processes.
+32,Repeat 11,Process Repetition,11,Optional - to show repetition of processes.
+33,Repeat 12,Process Repetition,12,Optional - to show repetition of processes.
+34,Repeat 13,Process Repetition,13,Optional - to show repetition of processes.
+35,Repeat 14,Process Repetition,14,Optional - to show repetition of processes.
+36,Repeat 15,Process Repetition,15,Optional - to show repetition of processes.
+37,Repeat 16,Process Repetition,16,Optional - to show repetition of processes.
+38,Repeat 17,Process Repetition,17,Optional - to show repetition of processes.
+39,Repeat 18,Process Repetition,18,Optional - to show repetition of processes.
+40,Repeat 19,Process Repetition,19,Optional - to show repetition of processes.
+41,Repeat 20,Process Repetition,20,Optional - to show repetition of processes.
+42,Repeat 21,Process Repetition,21,Optional - to show repetition of processes.
+43,Repeat 22,Process Repetition,22,Optional - to show repetition of processes.
+44,Repeat 23,Process Repetition,23,Optional - to show repetition of processes.
+45,Repeat 24,Process Repetition,24,Optional - to show repetition of processes.
+46,Repeat 25,Process Repetition,25,Optional - to show repetition of processes.
+47,Repeat 26,Process Repetition,26,Optional - to show repetition of processes.
+48,Repeat 27,Process Repetition,27,Optional - to show repetition of processes.
+49,Repeat 28,Process Repetition,28,Optional - to show repetition of processes.
+50,Repeat 29,Process Repetition,29,Optional - to show repetition of processes.
+51,Repeat 30,Process Repetition,30,Optional - to show repetition of processes.

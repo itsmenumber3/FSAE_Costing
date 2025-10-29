@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Category Searchable List</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .search-container {
+            margin-bottom: 15px;
+        }
+        .search-container input {
+            padding: 8px;
+            margin-right: 10px;
+            width: 200px;
+            font-size: 16px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            padding: 8px;
+            background-color: #f2f2f2;
+            margin-bottom: 5px;
+            border-radius: 4px;
+        }
+        li.hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Searchable Parts List</h2>
+
+    <div class="search-container">
+        <input type="text" id="searchName" placeholder="Search by part name...">
+        <input type="text" id="searchNumber" placeholder="Search by part number...">
+        <input type="text" id="searchMaterial" placeholder="Search by material...">
+    </div>
+
+    <ul id="partsList">
+        <li data-name="Screw" data-number="001" data-material="Steel">Part 1: Screw - 001 - Steel</li>
+        <li data-name="Nut" data-number="002" data-material="Brass">Part 2: Nut - 002 - Brass</li>
+        <li data-name="Bolt" data-number="003" data-material="Steel">Part 3: Bolt - 003 - Steel</li>
+        <li data-name="Washer" data-number="004" data-material="Aluminum">Part 4: Washer - 004 - Aluminum</li>
+        <li data-name="Gear" data-number="005" data-material="Plastic">Part 5: Gear - 005 - Plastic</li>
+        <li data-name="Bearing" data-number="006" data-material="Steel">Part 6: Bearing - 006 - Steel</li>
+    </ul>
+
+    <script>
+        // Function to filter the list based on the three search criteria
+        function filterList() {
+            let nameFilter = document.getElementById('searchName').value.toLowerCase();
+            let numberFilter = document.getElementById('searchNumber').value.toLowerCase();
+            let materialFilter = document.getElementById('searchMaterial').value.toLowerCase();
+            let listItems = document.querySelectorAll('#partsList li');
+
+            listItems.forEach(function(item) {
+                let name = item.getAttribute('data-name').toLowerCase();
+                let number = item.getAttribute('data-number').toLowerCase();
+                let material = item.getAttribute('data-material').toLowerCase();
+
+                if (name.includes(nameFilter) && number.includes(numberFilter) && material.includes(materialFilter)) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        // Attach event listeners to the search input fields
+        document.getElementById('searchName').addEventListener('input', filterList);
+        document.getElementById('searchNumber').addEventListener('input', filterList);
+        document.getElementById('searchMaterial').addEventListener('input', filterList);
+    </script>
+
+</body>
+</html>

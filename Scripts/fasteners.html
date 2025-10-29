@@ -1,0 +1,1548 @@
+<table>
+<colgroup>
+<col span="2">
+<col span="1" style="visibility: collapse"> <!-- Hide the cost and formula columns -->
+<col span="5">
+<col span="4" style="visibility: collapse"> <!-- Hide the cost and formula columns -->
+</colgroup>
+<thead>
+<tr>
+	<th>ID</th>
+	<th>Fastener</th>
+	<th>Supplier</th>
+	<th>Category</th>
+	<th>Size 1</th>
+	<th>Unit 1</th>
+	<th>Size 2</th>
+	<th>Unit 2</th>
+	<th>C1</th>
+	<th>C2</th>
+	<th>Formula</th>
+	<th>Cost </th>
+	<th>Comments</th>
+	<th>Action</th>
+</tr>
+</thead>
+<tbody id="fastenersTable">
+<tr data-fastener='None' data-supplier='Any' data-category='General' data-size1='' data-unit1='' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost =''>
+<td>1</td>
+<td>None</td>
+<td>Any</td>
+<td>General</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Bolt - Aluminum' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='0.6' data-c2='0.005' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>2</td>
+<td>Bolt - Aluminum</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>0.6</td>
+<td>0.005</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 255 Mpa.  Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Bolt - Plastic - PolyAmide' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='0.4' data-c2='0.002' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>3</td>
+<td>Bolt - Plastic - PolyAmide</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>0.4</td>
+<td>0.002</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>For any polyamide grade bolt.</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Bolt - Brass' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='1' data-c2='0.01' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>4</td>
+<td>Bolt - Brass</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>1</td>
+<td>0.01</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 540 Mpa.   Special varities included (drilled head - locking - etc.)</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Bolt - Grade 6.8 (SAE 3) and All Grades less than Metric 8.8' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='0.6' data-c2='0.0024' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>5</td>
+<td>	Bolt - Grade 6.8 (SAE 3) and All Grades less than Metric 8.8</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>0.6</td>
+<td>0.0024</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 670 Mpa.   Special varities included (drilled head - locking - etc.)</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Bolt - Grade 8.8 (SAE 5)' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='0.8' data-c2='0.003' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>6</td>
+<td>	Bolt - Grade 8.8 (SAE 5)</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>0.8</td>
+<td>0.003</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 830 Mpa.   Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Bolt - Grade 10.9 (SAE 8)' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='1' data-c2='0.004' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>7</td>
+<td>Bolt - Grade 10.9 (SAE 8)</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>1</td>
+<td>0.004</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 1030 Mpa.   Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Bolt - Grade 12.9' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='1.25' data-c2='0.005' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>8</td>
+<td>	Bolt - Grade 12.9</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>1.25</td>
+<td>0.005</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 1170 Mpa.   Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Bolt - Stainless Steel - A2 Grade' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='1.25' data-c2='0.005' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>9</td>
+<td>Bolt - Stainless Steel - A2 Grade</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>1.25</td>
+<td>0.005</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Material AISI304 - A2-XX - any Strength class. Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Bolt - Stainless Steel - A4 Grade' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='1.3' data-c2='0.006' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>10</td>
+<td>Bolt - Stainless Steel - A4 Grade</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>1.3</td>
+<td>0.006</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Material AISI316 - A4-XX - any Strength class. Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Bolt - Shoulder Bolt' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='2' data-c2='0.02' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>11</td>
+<td>Bolt - Shoulder Bolt</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>2</td>
+<td>0.02</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Size 2 is diameter of shoulder. Special varieties included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Bolt - Grade AN' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='2' data-c2='0.02' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>12</td>
+<td>	Bolt - Grade AN</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>2</td>
+<td>0.02</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 830 Mpa.   Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Bolt - Grade NAS 6-Point' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='2.5' data-c2='0.04' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>14</td>
+<td>	Bolt - Grade NAS 6-Point</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>2.5</td>
+<td>0.04</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 1100 Mpa.   Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Bolt - Grade NAS 12-Point' data-supplier='Any' data-category='Bolts/Screws' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Screw/Bolt Length (bearing face to end of thread + any overhang)' data-unit2='mm' data-c1='6.25' data-c2='0.1' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>13</td>
+<td>	Bolt - Grade NAS 12-Point</td>
+<td>Any</td>
+<td>Bolts/Screws</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Screw/Bolt Length (bearing face to end of thread + any overhang)</td>
+<td>mm</td>
+<td>6.25</td>
+<td>0.1</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 1240 Mpa.   Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Stud - Aluminum' data-supplier='Any' data-category='Studs' data-size1='Largest Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Full length of stud' data-unit2='mm' data-c1='0.6' data-c2='0.005' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>15</td>
+<td>Stud - Aluminum</td>
+<td>Any</td>
+<td>Studs</td>
+<td>Largest Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Full length of stud</td>
+<td>mm</td>
+<td>0.6</td>
+<td>0.005</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 255 Mpa.  Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Stud - Brass' data-supplier='Any' data-category='Studs' data-size1='Largest Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Full length of stud' data-unit2='mm' data-c1='1' data-c2='0.01' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>16</td>
+<td>Stud - Brass</td>
+<td>Any</td>
+<td>Studs</td>
+<td>Largest Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Full length of stud</td>
+<td>mm</td>
+<td>1</td>
+<td>0.01</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 540 Mpa.   Special varities included (drilled head - locking - etc.)</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Stud - Grade 8.8 (SAE 5)' data-supplier='Any' data-category='Studs' data-size1='Largest Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Full length of stud' data-unit2='mm' data-c1='0.8' data-c2='0.003' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>17</td>
+<td>Stud - Grade 8.8 (SAE 5)</td>
+<td>Any</td>
+<td>Studs</td>
+<td>Largest Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Full length of stud</td>
+<td>mm</td>
+<td>0.8</td>
+<td>0.003</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 830 Mpa.   Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Stud - Grade 10.9 (SAE 8)' data-supplier='Any' data-category='Studs' data-size1='Largest Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Full length of stud' data-unit2='mm' data-c1='1' data-c2='0.004' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>18</td>
+<td>	Stud - Grade 10.9 (SAE 8)</td>
+<td>Any</td>
+<td>Studs</td>
+<td>Largest Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Full length of stud</td>
+<td>mm</td>
+<td>1</td>
+<td>0.004</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 1030 Mpa.   Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Stud - Grade 12.9' data-supplier='Any' data-category='Studs' data-size1='Largest Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Full length of stud' data-unit2='mm' data-c1='1.25' data-c2='0.005' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>19</td>
+<td>	Stud - Grade 12.9</td>
+<td>Any</td>
+<td>Studs</td>
+<td>Largest Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Full length of stud</td>
+<td>mm</td>
+<td>1.25</td>
+<td>0.005</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Strength 1170 Mpa.   Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Stud - Stainless Steel - A2 Grade' data-supplier='Any' data-category='Studs' data-size1='Largest Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Full length of stud' data-unit2='mm' data-c1='1.25' data-c2='0.005' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>20</td>
+<td>Stud - Stainless Steel - A2 Grade</td>
+<td>Any</td>
+<td>Studs</td>
+<td>Largest Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Full length of stud</td>
+<td>mm</td>
+<td>1.25</td>
+<td>0.005</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Material AISI304 - A2-XX - any Strength class. Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Stud - Stainless Steel - A4 Grade' data-supplier='Any' data-category='Studs' data-size1='Largest Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='Full length of stud' data-unit2='mm' data-c1='1.3' data-c2='0.006' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>21</td>
+<td>Stud - Stainless Steel - A4 Grade</td>
+<td>Any</td>
+<td>Studs</td>
+<td>Largest Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td>Full length of stud</td>
+<td>mm</td>
+<td>1.3</td>
+<td>0.006</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td>Material AISI316 - A4-XX - any Strength class. Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Washer - Aluminum' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.003' data-c2='0.1' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>22</td>
+<td>Washer - Aluminum</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.003</td>
+<td>0.1</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Washer - Plastic - PolyAmide' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.002' data-c2='0.1' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>23</td>
+<td>Washer - Plastic - PolyAmide</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.002</td>
+<td>0.1</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Washer - Brass' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.005' data-c2='0.1' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>24</td>
+<td>Washer - Brass</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.005</td>
+<td>0.1</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Washer - Grade 6.8 (SAE 3) and All Grades less than Metric 8.8' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.1' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>25</td>
+<td>Washer - Grade 6.8 (SAE 3) and All Grades less than Metric 8.8</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.1</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Washer - Grade 8.8 (SAE 5)' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.12' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>26</td>
+<td>	Washer - Grade 8.8 (SAE 5)</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.12</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Washer - Grade 10.9 (SAE 8)' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.15' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>27</td>
+<td>	Washer - Grade 10.9 (SAE 8)</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.15</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Washer - Grade 12.9' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.18' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>28</td>
+<td>	Washer - Grade 12.9</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.18</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Washer - Stainless Steel - A2 Grade' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.008' data-c2='0.12' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>29</td>
+<td>Washer - Stainless Steel - A2 Grade</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.008</td>
+<td>0.12</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Washer - Stainless Steel - A4 Grade' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.008' data-c2='0.15' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>30</td>
+<td>Washer - Stainless Steel - A4 Grade</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.008</td>
+<td>0.15</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Washer - Grade AN' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.005' data-c2='0.18' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>31</td>
+<td>	Washer - Grade AN</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.005</td>
+<td>0.18</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Washer - Grade NAS 6-Point' data-supplier='Any' data-category='Washers' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.005' data-c2='0.36' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>32</td>
+<td>Washer - Grade NAS 6-Point</td>
+<td>Any</td>
+<td>Washers</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.005</td>
+<td>0.36</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any thickness.  Special varities included (Plain - thin - large OD - Serrated - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Nut - Aluminum' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>33</td>
+<td>Nut - Aluminum</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Nut - Brass' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.007' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>34</td>
+<td>Nut - Brass</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.007</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Nut - Grade 6.8 (SAE 3) and All Grades less than Metric 8.8' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.007' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>35</td>
+<td>	Nut - Grade 6.8 (SAE 3) and All Grades less than Metric 8.8</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.007</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Nut - Grade 8.8 (SAE 5)' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.009' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>36</td>
+<td>	Nut - Grade 8.8 (SAE 5)</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.009</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Nut - Grade 10.9 (SAE 8)' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.012' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>37</td>
+<td>	Nut - Grade 10.9 (SAE 8)</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.012</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Nut - Grade 12.9' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.015' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>38</td>
+<td>Nut - Grade 12.9</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.015</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Nut - Stainless Steel - A2 Grade' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.08' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>39</td>
+<td>Nut - Stainless Steel - A2 Grade</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.08</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Nut - Stainless Steel - A4 Grade' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.1' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>40</td>
+<td>Nut - Stainless Steel - A4 Grade</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.1</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Nut - Grade AN' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.06' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>41</td>
+<td>	Nut - Grade AN</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.06</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Nut - Grade NAS 6-Point' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.12' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>43</td>
+<td>Nut - Grade NAS 6-Point</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.12</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Nut - Grade NAS 12-Point' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.3' data-c2='0.2' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>42</td>
+<td>	Nut - Grade NAS 12-Point</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.3</td>
+<td>0.2</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Special varities included (drilled head - locking - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Nut - Lug' data-supplier='Any' data-category='Nuts' data-size1='' data-unit1='unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='0.4'>
+<td>44</td>
+<td>	Nut - Lug</td>
+<td>Any</td>
+<td>Nuts</td>
+<td></td>
+<td>unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.4</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Nut - Panel Retained' data-supplier='Any' data-category='Nuts' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.05' data-c2='0.25' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>45</td>
+<td>	Nut - Panel Retained</td>
+<td>Any</td>
+<td>Nuts</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.05</td>
+<td>0.25</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Any type of nut with a retaining or anti-rotation feature for a panel (weldnut - etc.)</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Thread Insert' data-supplier='Any' data-category='Helicoils and postmachining inserts' data-size1='Internal Thread of Insert Reference - Outside Diameter of Male Compatible Thread' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.1' data-c2='' data-formula='[C1]*[Size1]' data-cost ='[Needs Calculation]'>
+<td>46</td>
+<td>	Thread Insert</td>
+<td>Any</td>
+<td>Helicoils and postmachining inserts</td>
+<td>Internal Thread of Insert Reference - Outside Diameter of Male Compatible Thread</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.1</td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Thread Insert - Female Threads - Hexagonal Type' data-supplier='Any' data-category='Plastic Molding Inserts' data-size1='Outside Diameter of Male Compatible Thread' data-unit1='mm' data-size2='Insert Length' data-unit2='mm' data-c1='0.00012' data-c2='0.036' data-formula='([C1]*([Size1]^2)*[Size2])+[C2]' data-cost ='[Needs Calculation]'>
+<td>47</td>
+<td>	Thread Insert - Female Threads - Hexagonal Type</td>
+<td>Any</td>
+<td>Plastic Molding Inserts</td>
+<td>Outside Diameter of Male Compatible Thread</td>
+<td>mm</td>
+<td>Insert Length</td>
+<td>mm</td>
+<td>0.00012</td>
+<td>0.036</td>
+<td>([C1]*([Size1]^2)*[Size2])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Thread Insert - Female Threads - Knurled Type' data-supplier='Any' data-category='Plastic Molding Inserts' data-size1='Outside Diameter of Male Compatible Thread' data-unit1='mm' data-size2='Insert Length' data-unit2='mm' data-c1='0.00012' data-c2='0.036' data-formula='([C1]*([Size1]^2)*[Size2])+[C2]' data-cost ='[Needs Calculation]'>
+<td>48</td>
+<td>	Thread Insert - Female Threads - Knurled Type</td>
+<td>Any</td>
+<td>Plastic Molding Inserts</td>
+<td>Outside Diameter of Male Compatible Thread</td>
+<td>mm</td>
+<td>Insert Length</td>
+<td>mm</td>
+<td>0.00012</td>
+<td>0.036</td>
+<td>([C1]*([Size1]^2)*[Size2])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Thread Insert - Male Thread - Flat plate Type' data-supplier='Any' data-category='Plastic Molding Inserts' data-size1='Outside Diameter of Thread' data-unit1='mm' data-size2='Exposed Male Length' data-unit2='mm' data-c1='1.5' data-c2='0.005' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>49</td>
+<td>Thread Insert - Male Thread - Flat plate Type</td>
+<td>Any</td>
+<td>Plastic Molding Inserts</td>
+<td>Outside Diameter of Thread</td>
+<td>mm</td>
+<td>Exposed Male Length</td>
+<td>mm</td>
+<td>1.5</td>
+<td>0.005</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Thread Insert - Male Thread - Knurled Type' data-supplier='Any' data-category='Plastic Molding Inserts' data-size1='Outside Diameter of Thread' data-unit1='mm' data-size2='Exposed Male Length' data-unit2='mm' data-c1='1.5' data-c2='0.005' data-formula='([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))' data-cost ='[Needs Calculation]'>
+<td>50</td>
+<td>Thread Insert - Male Thread - Knurled Type</td>
+<td>Any</td>
+<td>Plastic Molding Inserts</td>
+<td>Outside Diameter of Thread</td>
+<td>mm</td>
+<td>Exposed Male Length</td>
+<td>mm</td>
+<td>1.5</td>
+<td>0.005</td>
+<td>([C1]/105154)*(([Size1]^2)*[Size2]*Math.sqrt([size2]))+([C2]*Math.exp(0.319*[Size1]))</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Alcoa Camloc Fastener 1/4 turn' data-supplier='Any' data-category='Panel Clips - 1/4 Turn' data-size1='' data-unit1='Unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='4'>
+<td>51</td>
+<td>Alcoa Camloc Fastener 1/4 turn</td>
+<td>Any</td>
+<td>Panel Clips - 1/4 Turn</td>
+<td></td>
+<td>Unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>4</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Dzus Fastener - 1/4 Turn - Slotted Head' data-supplier='Any' data-category='Panel Clips - 1/4 Turn' data-size1='' data-unit1='Unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='1.2'>
+<td>52</td>
+<td>Dzus Fastener - 1/4 Turn - Slotted Head</td>
+<td>Any</td>
+<td>Panel Clips - 1/4 Turn</td>
+<td></td>
+<td>Unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1.2</td>
+<td>Includes 1/4 Turn stud - plate - spring and spring receptacle</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Dzus Fastener - 1/4 Turn - Wing Head' data-supplier='Any' data-category='Panel Clips - 1/4 Turn' data-size1='' data-unit1='Unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='1.3'>
+<td>53</td>
+<td>	Dzus Fastener - 1/4 Turn - Wing Head</td>
+<td>Any</td>
+<td>Panel Clips - 1/4 Turn</td>
+<td></td>
+<td>Unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1.3</td>
+<td>Includes 1/4 Turn stud - plate - spring and spring receptacle</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Nutsert (J-Nut)' data-supplier='Any' data-category='Panel Mounted Nutsert' data-size1='Outside Diameter of Male Compatible Thread' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.05' data-c2='0.25' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>54</td>
+<td>	Nutsert (J-Nut)</td>
+<td>Any</td>
+<td>Panel Mounted Nutsert</td>
+<td>Outside Diameter of Male Compatible Thread</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.05</td>
+<td>0.25</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Nutsert - Riveted Nut' data-supplier='Any' data-category='Panel Mounted Nutsert' data-size1='Outside Diameter of Male Compatible Thread' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.1' data-c2='0.5' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>55</td>
+<td>Nutsert - Riveted Nut</td>
+<td>Any</td>
+<td>Panel Mounted Nutsert</td>
+<td>Outside Diameter of Male Compatible Thread</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.1</td>
+<td>0.5</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Includes installation cost (riveting)</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Hook and Loop - General Purpose - Hook Side (Velcro)' data-supplier='Any' data-category='Hook and Loop' data-size1='' data-unit1='cm^2' data-size2='' data-unit2='' data-c1='0.003' data-c2='' data-formula='[C1]*[Size1]' data-cost ='[Needs Calculation]'>
+<td>56</td>
+<td>Hook and Loop - General Purpose - Hook Side (Velcro)</td>
+<td>Any</td>
+<td>Hook and Loop</td>
+<td></td>
+<td>cm^2</td>
+<td></td>
+<td></td>
+<td>0.003</td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>[Needs Calculation]</td>
+<td>Same cost for adhesive backed or non-adhesive backed.  Only includes one side of joint (hook side)</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Hook and Loop - General Purpose - Loop Side (Velcro)' data-supplier='Any' data-category='Hook and Loop' data-size1='' data-unit1='cm^2' data-size2='' data-unit2='' data-c1='0.002' data-c2='' data-formula='[C1]*[Size1]' data-cost ='[Needs Calculation]'>
+<td>57</td>
+<td>	Hook and Loop - General Purpose - Loop Side (Velcro)</td>
+<td>Any</td>
+<td>Hook and Loop</td>
+<td></td>
+<td>cm^2</td>
+<td></td>
+<td></td>
+<td>0.002</td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>[Needs Calculation]</td>
+<td>Same cost for adhesive backed or non-adhesive backed.  Only includes one side of joint (loop side)</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Hook and Loop - Heavy Duty - Dual Lock - Per Side' data-supplier='Any' data-category='Hook and Loop' data-size1='' data-unit1='cm^2' data-size2='' data-unit2='' data-c1='0.01' data-c2='' data-formula='[C1]*[Size1]' data-cost ='[Needs Calculation]'>
+<td>58</td>
+<td>Hook and Loop - Heavy Duty - Dual Lock - Per Side</td>
+<td>Any</td>
+<td>Hook and Loop</td>
+<td></td>
+<td>cm^2</td>
+<td></td>
+<td></td>
+<td>0.01</td>
+<td></td>
+<td>[C1]*[Size1]</td>
+<td>[Needs Calculation]</td>
+<td>Same cost for adhesive backed or non-adhesive backed.  Only includes one side of joint (loop side)</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Hose Clamp - Ear Clamp - Low Pressure' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.2' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>59</td>
+<td>Hose Clamp - Ear Clamp - Low Pressure</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.2</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Hose Clamp - Constant Tension' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.123' data-c2='2.6' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>60</td>
+<td>Hose Clamp - Constant Tension</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.123</td>
+<td>2.6</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Hose Clamp - Miniature Bolt' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.5' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>61</td>
+<td>Hose Clamp - Miniature Bolt</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.5</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Hose Clamp - Single Wire' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.02' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>62</td>
+<td>	Hose Clamp - Single Wire</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.02</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Hose Clamp - Spring Steel' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.014' data-c2='' data-formula='([C1]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>63</td>
+<td>	Hose Clamp - Spring Steel</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.014</td>
+<td></td>
+<td>([C1]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Hose Clamp - V-Band Quick Release' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.118' data-c2='10.46' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>64</td>
+<td>	Hose Clamp - V-Band Quick Release</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.118</td>
+<td>10.46</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Hose Clamp - Worm Drive' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.5' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>65</td>
+<td>	Hose Clamp - Worm Drive</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.5</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Galvanized Steel Loop Straps' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.002' data-c2='0.08' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>66</td>
+<td>	Galvanized Steel Loop Straps</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.002</td>
+<td>0.08</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Galvanized Steel Loop Straps - Rubber-Cushioned' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.08' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>67</td>
+<td>Galvanized Steel Loop Straps - Rubber-Cushioned</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.08</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Stainless Steel Loop Straps' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.004' data-c2='0.2' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>68</td>
+<td>Stainless Steel Loop Straps</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.004</td>
+<td>0.2</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Stainless Steel Loop Straps - Rubber-Cushioned' data-supplier='Any' data-category='Hose Retention' data-size1='Final Clamped Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.006' data-c2='0.2' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>69</td>
+<td>Stainless Steel Loop Straps - Rubber-Cushioned</td>
+<td>Any</td>
+<td>Hose Retention</td>
+<td>Final Clamped Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.006</td>
+<td>0.2</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Pin - Cotter - Hairpin' data-supplier='Any' data-category='Pins - Retaining' data-size1='' data-unit1='unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='0.05'>
+<td>70</td>
+<td>Pin - Cotter - Hairpin</td>
+<td>Any</td>
+<td>Pins - Retaining</td>
+<td></td>
+<td>unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.05</td>
+<td>All sizes up to 5mm wire diameter.</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Pin - Cotter - Straight' data-supplier='Any' data-category='Pins - Retaining' data-size1='' data-unit1='unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='0.05'>
+<td>71</td>
+<td>	Pin - Cotter - Straight</td>
+<td>Any</td>
+<td>Pins - Retaining</td>
+<td></td>
+<td>unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.05</td>
+<td>All sizes up to 5mm wire diameter.</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Pin - Plastic Push' data-supplier='Any' data-category='Pins - Retaining' data-size1='' data-unit1='unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='0.1'>
+<td>72</td>
+<td>Pin - Plastic Push</td>
+<td>Any</td>
+<td>Pins - Retaining</td>
+<td></td>
+<td>unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.1</td>
+<td>Any Size</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Pin - Quick Release' data-supplier='Any' data-category='Pins - Retaining' data-size1='Pin Length' data-unit1='mm' data-size2='Usable Length' data-unit2='mm' data-c1='0.001' data-c2='14' data-formula='([C1]*([Size1]^2)*[Size2])+[C2]' data-cost ='[Needs Calculation]'>
+<td>73</td>
+<td>Pin - Quick Release</td>
+<td>Any</td>
+<td>Pins - Retaining</td>
+<td>Pin Length</td>
+<td>mm</td>
+<td>Usable Length</td>
+<td>mm</td>
+<td>0.001</td>
+<td>14</td>
+<td>([C1]*([Size1]^2)*[Size2])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td>Any style pin (T-handle - Ring Grip - etc.).</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Pin - Safety - Coiled Wire' data-supplier='Any' data-category='Pins - Retaining' data-size1='Usable Length' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.009' data-c2='0.4' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>74</td>
+<td>Pin - Safety - Coiled Wire</td>
+<td>Any</td>
+<td>Pins - Retaining</td>
+<td>Usable Length</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.009</td>
+<td>0.4</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Pin - Safety - Square Retainer Snap' data-supplier='Any' data-category='Pins - Retaining' data-size1='Usable Length' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.001' data-c2='1' data-formula='([C1]*[Size1]*[Size2])+[C2])' data-cost ='[Needs Calculation]'>
+<td>75</td>
+<td>Pin - Safety - Square Retainer Snap</td>
+<td>Any</td>
+<td>Pins - Retaining</td>
+<td>Usable Length</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.001</td>
+<td>1</td>
+<td>([C1]*[Size1]*[Size2])+[C2])</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Retaining Ring - External' data-supplier='Any' data-category='Retaining Rings/Clips' data-size1='Shaft Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.0002' data-c2='0.013' data-formula='([C1]*[Size1]^2)+[C2]' data-cost ='[Needs Calculation]'>
+<td>76</td>
+<td>Retaining Ring - External</td>
+<td>Any</td>
+<td>Retaining Rings/Clips</td>
+<td>Shaft Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.0002</td>
+<td>0.013</td>
+<td>([C1]*[Size1]^2)+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Retaining Ring - Internal' data-supplier='Any' data-category='Retaining Rings/Clips' data-size1='Shaft Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.0002' data-c2='0.013' data-formula='([C1]*[Size1]^2)+[C2]' data-cost ='[Needs Calculation]'>
+<td>77</td>
+<td>Retaining Ring - Internal</td>
+<td>Any</td>
+<td>Retaining Rings/Clips</td>
+<td>Shaft Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.0002</td>
+<td>0.013</td>
+<td>([C1]*[Size1]^2)+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Retaining Ring - R-ring' data-supplier='Any' data-category='Retaining Rings/Clips' data-size1='Shaft Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.0002' data-c2='0.013' data-formula='([C1]*[Size1]^2)+[C2]' data-cost ='[Needs Calculation]'>
+<td>78</td>
+<td>Retaining Ring - R-ring</td>
+<td>Any</td>
+<td>Retaining Rings/Clips</td>
+<td>Shaft Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.0002</td>
+<td>0.013</td>
+<td>([C1]*[Size1]^2)+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Retaining Ring - Spiral' data-supplier='Any' data-category='Retaining Rings/Clips' data-size1='Shaft Diameter' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.0002' data-c2='0.025' data-formula='([C1]*[Size1]^2)+[C2]' data-cost ='[Needs Calculation]'>
+<td>79</td>
+<td>Retaining Ring - Spiral</td>
+<td>Any</td>
+<td>Retaining Rings/Clips</td>
+<td>Shaft Diameter</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.0002</td>
+<td>0.025</td>
+<td>([C1]*[Size1]^2)+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Rivet - Pop' data-supplier='Any' data-category='Rivets' data-size1='' data-unit1='unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='0.03'>
+<td>80</td>
+<td>Rivet - Pop</td>
+<td>Any</td>
+<td>Rivets</td>
+<td></td>
+<td>unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.03</td>
+<td>Any diameter and length</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Rivet - Cold' data-supplier='Any' data-category='Rivets' data-size1='' data-unit1='unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='0.02'>
+<td>81</td>
+<td>Rivet - Cold</td>
+<td>Any</td>
+<td>Rivets</td>
+<td></td>
+<td>unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.02</td>
+<td>Any diameter and length</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Rivet - Plastic Screw' data-supplier='Any' data-category='Rivets' data-size1='' data-unit1='unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='0.01'>
+<td>82</td>
+<td>Rivet - Plastic Screw</td>
+<td>Any</td>
+<td>Rivets</td>
+<td></td>
+<td>unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.01</td>
+<td>Any diameter and length</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Tie Wrap - Plastic' data-supplier='Any' data-category='Cable Ties' data-size1='' data-unit1='Unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='0.04'>
+<td>83</td>
+<td>	Tie Wrap - Plastic</td>
+<td>Any</td>
+<td>Cable Ties</td>
+<td></td>
+<td>Unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.04</td>
+<td>Includes all styles and sizes of plastic cable ties including Cable Clamp - Zip Tie - etc.</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Tie Wrap - Steel' data-supplier='Any' data-category='Cable Ties' data-size1='' data-unit1='Unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='0.1'>
+<td>84</td>
+<td>	Tie Wrap - Steel</td>
+<td>Any</td>
+<td>Cable Ties</td>
+<td></td>
+<td>Unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.1</td>
+<td>Includes all styles and sizes of steel cable ties.</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Standoff - Electrical and Circuit Board - Nylon' data-supplier='Any' data-category='Electrical Standoffs' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.003' data-c2='0.4' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>85</td>
+<td>Standoff - Electrical and Circuit Board - Nylon</td>
+<td>Any</td>
+<td>Electrical Standoffs</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.003</td>
+<td>0.4</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Male thread to Female thread standoff. Hex or Recessed drive Cylindrical profiles.  Any diameter and length</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Standoff - Electrical and Circuit Board - Brass' data-supplier='Any' data-category='Electrical Standoffs' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.006' data-c2='0.4' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>86</td>
+<td>Standoff - Electrical and Circuit Board - Brass</td>
+<td>Any</td>
+<td>Electrical Standoffs</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.006</td>
+<td>0.4</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Male thread to Female thread standoff. Hex or Recessed drive Cylindrical profiles.  Any diameter and length</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Standoff - Electrical and Circuit Board - Aluminium' data-supplier='Any' data-category='Electrical Standoffs' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.005' data-c2='0.4' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>87</td>
+<td>Standoff - Electrical and Circuit Board - Aluminium</td>
+<td>Any</td>
+<td>Electrical Standoffs</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.005</td>
+<td>0.4</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Male thread to Female thread standoff. Hex or Recessed drive Cylindrical profiles.  Any diameter and length</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Standoff - Electrical and Circuit Board - Steel - Plated' data-supplier='Any' data-category='Electrical Standoffs' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.008' data-c2='0.4' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>88</td>
+<td>Standoff - Electrical and Circuit Board - Steel - Plated</td>
+<td>Any</td>
+<td>Electrical Standoffs</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.008</td>
+<td>0.4</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Male thread to Female thread standoff. Hex or Recessed drive Cylindrical profiles.  Any diameter and length</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Standoff - Electrical and Circuit Board - Stainless Steel' data-supplier='Any' data-category='Electrical Standoffs' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.01' data-c2='0.4' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>89</td>
+<td>Standoff - Electrical and Circuit Board - Stainless Steel</td>
+<td>Any</td>
+<td>Electrical Standoffs</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.01</td>
+<td>0.4</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td>Male thread to Female thread standoff. Hex or Recessed drive Cylindrical profiles.  Any diameter and length</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Tapered Pin - Threaded (AN386)' data-supplier='Any' data-category='Miscellaneous' data-size1='' data-unit1='unit' data-size2='' data-unit2='' data-c1='' data-c2='' data-formula='' data-cost ='2.5'>
+<td>90</td>
+<td>	Tapered Pin - Threaded (AN386)</td>
+<td>Any</td>
+<td>Miscellaneous</td>
+<td></td>
+<td>unit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2.5</td>
+<td>AN386 up to 6.35mm</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Eyebolt - Threaded - Steel' data-supplier='Any' data-category='Miscellaneous' data-size1='Inner diameter of eye' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.87' data-c2='0.05' data-formula='[C1]*Math.exp([C2]*[Size1])' data-cost ='[Needs Calculation]'>
+<td>91</td>
+<td>	Eyebolt - Threaded - Steel</td>
+<td>Any</td>
+<td>Miscellaneous</td>
+<td>Inner diameter of eye</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.87</td>
+<td>0.05</td>
+<td>[C1]*Math.exp([C2]*[Size1])</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Buckle - side release - plastic' data-supplier='Any' data-category='Miscellaneous' data-size1='Width of strap into buckle' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.03' data-c2='0.3' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>92</td>
+<td>Buckle - side release - plastic</td>
+<td>Any</td>
+<td>Miscellaneous</td>
+<td>Width of strap into buckle</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.03</td>
+<td>0.3</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Buckle - side release - metal' data-supplier='Any' data-category='Miscellaneous' data-size1='Width of strap into buckle' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.05' data-c2='0.59' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>93</td>
+<td>Buckle - side release - metal</td>
+<td>Any</td>
+<td>Miscellaneous</td>
+<td>Width of strap into buckle</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.05</td>
+<td>0.59</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='	Metal fixed loop swivel snap' data-supplier='Any' data-category='Miscellaneous' data-size1='Width of strap into buckle' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.0053' data-c2='0.26' data-formula='([C1]*[Size1])+[C2]' data-cost ='[Needs Calculation]'>
+<td>94</td>
+<td>	Metal fixed loop swivel snap</td>
+<td>Any</td>
+<td>Miscellaneous</td>
+<td>Width of strap into buckle</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.0053</td>
+<td>0.26</td>
+<td>([C1]*[Size1])+[C2]</td>
+<td>[Needs Calculation]</td>
+<td></td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+<tr data-fastener='Clevis' data-supplier='Any' data-category='Miscellaneous' data-size1='Thread External Diameter (Male Thread reference)' data-unit1='mm' data-size2='' data-unit2='' data-c1='0.01' data-c2='0.61' data-formula='([C1]*([Size1]^2))+[C2]' data-cost ='[Needs Calculation]'>
+<td>95</td>
+<td>Clevis</td>
+<td>Any</td>
+<td>Miscellaneous</td>
+<td>Thread External Diameter (Male Thread reference)</td>
+<td>mm</td>
+<td></td>
+<td></td>
+<td>0.01</td>
+<td>0.61</td>
+<td>([C1]*([Size1]^2))+[C2]</td>
+<td>[Needs Calculation]</td>
+<td>Includes male/female and left/right threads.</td>
+<td><button onclick="addToSelectedFastenersTable(this)">Add to List</button></td>
+</tr>
+</tbody>
+</table>

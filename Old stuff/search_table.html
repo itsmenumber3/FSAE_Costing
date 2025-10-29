@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Category Searchable Table with Dropdown</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .search-container {
+            margin-bottom: 15px;
+        }
+        .search-container input,
+        .search-container select {
+            padding: 8px;
+            margin-right: 10px;
+            width: 200px;
+            font-size: 16px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+        tr.hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Searchable Parts Table</h2>
+
+    <div class="search-container">
+        <input type="text" id="searchName" placeholder="Search by part name...">
+        <input type="text" id="searchNumber" placeholder="Search by part number...">
+        <select id="searchMaterial">
+            <option value="">Select material...</option>
+            <option value="Steel">Steel</option>
+            <option value="Brass">Brass</option>
+            <option value="Aluminum">Aluminum</option>
+            <option value="Plastic">Plastic</option>
+        </select>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Part Name</th>
+                <th>Part Number</th>
+                <th>Material</th>
+            </tr>
+        </thead>
+        <tbody id="partsTable">
+            <tr data-name="Screw" data-number="001" data-material="Steel">
+                <td>Screw</td>
+                <td>001</td>
+                <td>Steel</td>
+            </tr>
+            <tr data-name="Nut" data-number="002" data-material="Brass">
+                <td>Nut</td>
+                <td>002</td>
+                <td>Brass</td>
+            </tr>
+            <tr data-name="Bolt" data-number="003" data-material="Steel">
+                <td>Bolt</td>
+                <td>003</td>
+                <td>Steel</td>
+            </tr>
+            <tr data-name="Washer" data-number="004" data-material="Aluminum">
+                <td>Washer</td>
+                <td>004</td>
+                <td>Aluminum</td>
+            </tr>
+            <tr data-name="Gear" data-number="005" data-material="Plastic">
+                <td>Gear</td>
+                <td>005</td>
+                <td>Plastic</td>
+            </tr>
+            <tr data-name="Bearing" data-number="006" data-material="Steel">
+                <td>Bearing</td>
+                <td>006</td>
+                <td>Steel</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script>
+        // Function to filter the table based on the three search criteria
+        function filterTable() {
+            let nameFilter = document.getElementById('searchName').value.toLowerCase();
+            let numberFilter = document.getElementById('searchNumber').value.toLowerCase();
+            let materialFilter = document.getElementById('searchMaterial').value.toLowerCase();
+            let rows = document.querySelectorAll('#partsTable tr');
+
+            rows.forEach(function(row) {
+                let name = row.getAttribute('data-name').toLowerCase();
+                let number = row.getAttribute('data-number').toLowerCase();
+                let material = row.getAttribute('data-material').toLowerCase();
+
+                if ((name.includes(nameFilter) || !nameFilter) &&
+                    (number.includes(numberFilter) || !numberFilter) &&
+                    (material.includes(materialFilter) || !materialFilter)) {
+                    row.classList.remove('hidden');
+                } else {
+                    row.classList.add('hidden');
+                }
+            });
+        }
+
+        // Attach event listeners to the search input fields and dropdown
+        document.getElementById('searchName').addEventListener('input', filterTable);
+        document.getElementById('searchNumber').addEventListener('input', filterTable);
+        document.getElementById('searchMaterial').addEventListener('change', filterTable);
+    </script>
+
+</body>
+</html>

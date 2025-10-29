@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSV to Styled PDF</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <input type="file" id="csvFileInput" accept=".csv" />
+    <button onclick="convertCSVtoPDF()">Convert CSV to PDF</button>
+
+    <script>
+        async function convertCSVtoPDF() {
+            const { jsPDF } = window.jspdf;
+            let input = document.getElementById('csvFileInput');
+            
+            if (!input.files.length) {
+                alert('Please select a CSV file.');
+                return;
+            }
+
+            let file = input.files[0];
+            let reader = new FileReader();
+            
+            reader.onload = function(event) {
+                let csvData = event.target.result;
+
+                Papa.parse(csvData, {
+                    complete: function(results) {
+                        let data = results.data;
+                        let pdf = new jsPDF('landscape', 'pt', 'a4');
+                        pdf.setFontSize(8);
+
+                        // Define starting points
+                        var cellHeight = 20;
+                        var cellWidth = [52, 250, 320, 68, 68, 68, 68, 40, 68, 40, 55, 55, 75];
+                        var currX = 20;
+                        var currY = 20;
+
+                        // Add table rows
+                        for (let i = 0; i < data.length; i++) {
+                            if (currY > 550) {
+                                pdf.addPage();
+                                currY = 20; 
+                            }
+                            for (let j = 0; j < data[i].length; j++) {
+                                if (i < 11 && i > 7) {
+                                    pdf.rect(currX, currY, cellWidth[0], cellHeight);
+                                    pdf.text(data[i][j], currX + 5, currY + 15);
+                                    currX = cellWidth[0];
+                                } else {
+                                    pdf.rect(currX, currY, cellWidth[j], cellHeight);
+                                    pdf.text(data[i][j], currX + 5, currY + 15);
+                                    currX += cellWidth[j];
+                                }
+                                // if (j == 0){
+                                //     pdf.setFillColor(192, 192, 192);  // Gray background
+                                // }
+                            }
+                            currY += cellHeight;
+                            currX = 20;
+                        }
+
+                        // Save the PDF
+                        pdf.save('output.pdf');
+                    }
+                });
+            };
+
+            reader.readAsText(file);
+        }
+    </script>
+</body>
+</html>

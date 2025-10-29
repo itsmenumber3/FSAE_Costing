@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSV to PDF</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .drop-zone {
+      border: 2px dashed #ccc;
+      border-radius: 10px;
+      padding: 40px;
+      text-align: center;
+      margin: 20px 0;
+      background-color: #f9f9f9;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .drop-zone.dragover {
+      border-color: #007cba;
+      background-color: #e6f3ff;
+    }
+    .drop-zone.has-file {
+      border-color: #28a745;
+      background-color: #d4edda;
+    }
+    .file-info {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #28a745;
+    }
+    .convert-btn {
+      background-color: #007cba;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 20px 0;
+    }
+    .convert-btn:hover {
+      background-color: #005a87;
+    }
+    .convert-btn:disabled {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
+    .image-preview {
+      max-width: 100px;
+      max-height: 100px;
+      margin: 10px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Convert CSV to PDF</h1>
+  
+  <div class="drop-zone" id="csvDropZone">
+    <p>📄 Drag and drop your CSV file here, or click to select</p>
+    <div class="file-info" id="csvFileInfo"></div>
+  </div>
+  
+  <div class="drop-zone" id="imageDropZone">
+    <p>🖼️ Drag and drop first image here (optional - top right corner), or click to select</p>
+    <div class="file-info" id="imageFileInfo"></div>
+    <img id="imagePreview" class="image-preview" style="display: none;" />
+  </div>
+  
+  <div class="drop-zone" id="imageDropZone2">
+    <p>🖼️ Drag and drop second image here (optional - left of first image), or click to select</p>
+    <div class="file-info" id="imageFileInfo2"></div>
+    <img id="imagePreview2" class="image-preview" style="display: none;" />
+  </div>
+  
+  <button class="convert-btn" id="convertBtn" onclick="convertCsvToPdf()" disabled>Convert to PDF</button>
+  
+  <!-- Hidden file inputs -->
+  <input type="file" id="csvFile" accept=".csv" style="display: none;" />
+  <input type="file" id="imageFile" accept="image/*" style="display: none;" />
+  <input type="file" id="imageFile2" accept="image/*" style="display: none;" />
+
+  <script>
+    // Drag and drop functionality
+    function setupDropZone(dropZoneId, fileInputId, fileInfoId, previewId = null, acceptTypes = null) {
+      const dropZone = document.getElementById(dropZoneId);
+      const fileInput = document.getElementById(fileInputId);
+      const fileInfo = document.getElementById(fileInfoId);
+      const preview = previewId ? document.getElementById(previewId) : null;
+      
+      // Click to select file
+      dropZone.addEventListener('click', () => {
+        fileInput.click();
+      });
+      
+      // File input change
+      fileInput.addEventListener('change', (e) => {
+        if (e.target.files.length > 0) {
+          handleFile(e.target.files[0], dropZone, fileInfo, preview, acceptTypes);
+        }
+      });
+      
+      // Drag events
+      dropZone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        dropZone.classList.add('dragover');
+      });
+      
+      dropZone.addEventListener('dragleave', (e) => {
+        e.preventDefault();
+        dropZone.classList.remove('dragover');
+      });
+      
+      dropZone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        dropZone.classList.remove('dragover');
+        
+        const files = e.dataTransfer.files;
+        if (files.length > 0) {
+          fileInput.files = files;
+          handleFile(files[0], dropZone, fileInfo, preview, acceptTypes);
+        }
+      });
+    }
+    
+    function handleFile(file, dropZone, fileInfo, preview, acceptTypes) {
+      // Validate file type if specified
+      if (acceptTypes && !acceptTypes.some(type => file.type.includes(type) || file.name.toLowerCase().endsWith(type))) {
+        alert(`Please select a valid file type: ${acceptTypes.join(', ')}`);
+        return;
+      }
+      
+      dropZone.classList.add('has-file');
+      fileInfo.textContent = `Selected: ${file.name} (${(file.size / 1024).toFixed(1)} KB)`;
+      
+      // Show image preview if it's an image
+      if (preview && file.type.startsWith('image/')) {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          preview.src = e.target.result;
+          preview.style.display = 'block';
+        };
+        reader.readAsDataURL(file);
+      }
+      
+      // Enable convert button if CSV is selected
+      updateConvertButton();
+    }
+    
+    function updateConvertButton() {
+      const csvFile = document.getElementById('csvFile').files[0];
+      const convertBtn = document.getElementById('convertBtn');
+      convertBtn.disabled = !csvFile;
+    }
+    
+    // Initialize drop zones when page loads
+    document.addEventListener('DOMContentLoaded', () => {
+      setupDropZone('csvDropZone', 'csvFile', 'csvFileInfo', null, ['.csv', 'csv']);
+      setupDropZone('imageDropZone', 'imageFile', 'imageFileInfo', 'imagePreview', ['image']);
+      setupDropZone('imageDropZone2', 'imageFile2', 'imageFileInfo2', 'imagePreview2', ['image']);
+    });
+
+    async function convertCsvToPdf() {
+      const fileInput = document.getElementById("csvFile");
+      const imageInput = document.getElementById("imageFile");
+      const imageInput2 = document.getElementById("imageFile2");
+      
+      if (!fileInput.files.length) {
+        alert("Please select a CSV file first.");
+        return;
+      }
+
+      const file = fileInput.files[0];
+      const text = await file.text();
+      
+      // Proper CSV parsing function that respects quotes
+      function parseCSVRow(row) {
+        const result = [];
+        let current = '';
+        let inQuotes = false;
+        
+        for (let i = 0; i < row.length; i++) {
+          const char = row[i];
+          
+          if (char === '"') {
+            if (inQuotes && row[i + 1] === '"') {
+              // Handle escaped quotes ("")
+              current += '"';
+              i++; // Skip next quote
+            } else {
+              // Toggle quote mode
+              inQuotes = !inQuotes;
+            }
+          } else if (char === ',' && !inQuotes) {
+            // Split on comma only if not in quotes
+            result.push(current);
+            current = '';
+          } else {
+            current += char;
+          }
+        }
+        
+        // Add the last field
+        result.push(current);
+        return result;
+      }
+      
+      const rows = text.trim().split('\n').map(row => parseCSVRow(row));
+      const data = rows.slice(0);
+
+      // Get header color based on first two letters of filename
+      const fileName = file.name;
+      const firstTwoLetters = fileName.substring(0, 2).toUpperCase();
+      const colorMap = {
+        'BR': '#b2b2ff',
+        'DT': '#b2ffb2',
+        'AD': '#d9d9d9',
+        'CH': '#ffecec',
+        'EL': '#ffb266',
+        'MS': '#ecb2c6',
+        'ST': '#ecd9c6',
+        'SU': '#fff28b',
+        'WT': '#b2b2b2'
+      };
+      const headerColor = colorMap[firstTwoLetters] || '#d9d9d9'; // Default to AD color if not found
+
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF('landscape');
+
+      // Handle optional images
+      let imageData = null;
+      let imageWidth = 0;
+      let imageHeight = 0;
+      let imageData2 = null;
+      let imageWidth2 = 0;
+      let imageHeight2 = 0;
+      
+      // Load first image
+      if (imageInput.files.length > 0) {
+        const imageFile = imageInput.files[0];
+        imageData = await new Promise((resolve) => {
+          const reader = new FileReader();
+          reader.onload = function(e) {
+            const img = new Image();
+            img.onload = function() {
+              const canvas = document.createElement('canvas');
+              const ctx = canvas.getContext('2d');
+              canvas.width = img.width;
+              canvas.height = img.height;
+              ctx.drawImage(img, 0, 0);
+              resolve({
+                data: canvas.toDataURL('image/jpeg', 0.8),
+                width: img.width,
+                height: img.height
+              });
+            };
+            img.src = e.target.result;
+          };
+          reader.readAsDataURL(imageFile);
+        });
+        
+        // Scale image to fit nicely beside table
+        const maxImageWidth = 120;
+        const maxImageHeight = 150;
+        const scale = Math.min(maxImageWidth / imageData.width, maxImageHeight / imageData.height);
+        imageWidth = imageData.width * scale;
+        imageHeight = imageData.height * scale;
+      }
+      
+      // Load second image
+      if (imageInput2.files.length > 0) {
+        const imageFile2 = imageInput2.files[0];
+        imageData2 = await new Promise((resolve) => {
+          const reader = new FileReader();
+          reader.onload = function(e) {
+            const img = new Image();
+            img.onload = function() {
+              const canvas = document.createElement('canvas');
+              const ctx = canvas.getContext('2d');
+              canvas.width = img.width;
+              canvas.height = img.height;
+              ctx.drawImage(img, 0, 0);
+              resolve({
+                data: canvas.toDataURL('image/jpeg', 0.8),
+                width: img.width,
+                height: img.height
+              });
+            };
+            img.src = e.target.result;
+          };
+          reader.readAsDataURL(imageFile2);
+        });
+        
+        // Scale second image to fit nicely beside table
+        const maxImageWidth2 = 120;
+        const maxImageHeight2 = 150;
+        const scale2 = Math.min(maxImageWidth2 / imageData2.width, maxImageHeight2 / imageData2.height);
+        imageWidth2 = imageData2.width * scale2;
+        imageHeight2 = imageData2.height * scale2;
+      }
+
+      // Split data into separate tables based on "item order"
+      const tables = [];
+      let currentTable = [];
+      
+      for (let i = 0; i < data.length; i++) {
+        const row = data[i];
+        // Check if any cell in the row contains "item order" (case insensitive)
+        const hasItemOrder = row.some(cell => 
+          cell && cell.toString().toLowerCase().includes('item order')
+        );
+        
+        if (hasItemOrder && currentTable.length > 0) {
+          // Start a new table when we encounter "item order"
+          tables.push(currentTable);
+          currentTable = [row];
+        } else {
+          currentTable.push(row);
+        }
+      }
+      
+      // Add the last table if it has data
+      if (currentTable.length > 0) {
+        tables.push(currentTable);
+      }
+
+      // Remove quotation marks from all cell values after table splitting
+      for (let tableIndex = 0; tableIndex < tables.length; tableIndex++) {
+        tables[tableIndex] = tables[tableIndex].map(row => 
+          row.map(cell => 
+            cell ? cell.replace(/^"|"$/g, '') : cell
+          )
+        );
+      }
+
+      // Create tables in the PDF
+      let startY = 10;
+      
+      tables.forEach((tableData, index) => {
+        // Remove empty rows from the end of the table
+        while (tableData.length > 0 && tableData[tableData.length - 1].every(cell => !cell || cell.trim() === '')) {
+          tableData.pop();
+        }
+        
+        // Skip if table is empty after filtering
+        if (tableData.length === 0) return;
+        
+        // Remove empty columns
+        if (tableData.length > 0) {
+          const columnsToKeep = [];
+          const numColumns = tableData[0].length;
+          
+          // Check which columns have at least one non-empty cell
+          for (let colIndex = 0; colIndex < numColumns; colIndex++) {
+            const hasContent = tableData.some(row => 
+              row[colIndex] && row[colIndex].toString().trim() !== ''
+            );
+            if (hasContent) {
+              columnsToKeep.push(colIndex);
+            }
+          }
+          
+          // Filter out empty columns from all rows
+          tableData = tableData.map(row => 
+            columnsToKeep.map(colIndex => row[colIndex] || '')
+          );
+        }
+        
+        // Check if we need a new page based on available space
+        const pageHeight = doc.internal.pageSize.height;
+        const estimatedTableHeight = (tableData.length + 1) * 8 + 10; // Rough estimate
+        
+        // Only add new page if there's not enough space for meaningful content
+        if (index > 0 && (startY + estimatedTableHeight > pageHeight - 5)) {
+          doc.addPage();
+          startY = 10;
+        }
+        
+        if (index === 0) {
+          // First table: use first row as header, but style first column differently
+          const tableHeaders = tableData[0];
+          let tableBody = tableData.slice(0);
+          
+          // Find and modify part number row in the first table
+          for (let rowIndex = 0; rowIndex < tableBody.length; rowIndex++) {
+            const row = tableBody[rowIndex];
+            // Check if the first column contains "part no." or "assembly no." (case insensitive)
+            const firstCell = row[0];
+            if (firstCell && (firstCell.toString().toLowerCase().includes('part no.') || 
+                             firstCell.toString().toLowerCase().includes('assembly no.'))) {
+              // The part number value is in the second column (index 1)
+              const originalPartNumber = row[1] || '';
+              
+              // Find revision row to get revision value
+              let revision = '';
+              for (let revRowIndex = 0; revRowIndex < tableBody.length; revRowIndex++) {
+                const revRow = tableBody[revRowIndex];
+                const revFirstCell = revRow[0];
+                if (revFirstCell && revFirstCell.toString().toLowerCase().includes('revision')) {
+                  revision = revRow[1] || '';
+                  break;
+                }
+              }
+              
+              // Format the part number
+              if (revision) {
+                const formattedPartNumber = `E13-25-${firstTwoLetters}-${originalPartNumber}-${revision}`;
+                tableBody[rowIndex][1] = formattedPartNumber;
+              } else {
+                const formattedPartNumber = `E13-25-${firstTwoLetters}-${originalPartNumber}`;
+                tableBody[rowIndex][1] = formattedPartNumber;
+              }
+              break; // Only modify the first part number row found
+            }
+          }
+          
+          // Calculate table height for image sizing
+          const estimatedRowHeight = 5; // Approximate row height with font size 8 and padding
+          const tableHeight = (tableData.length) * estimatedRowHeight;
+          
+          // Add images in top right corner if provided, sized to match table height
+          if (imageData || imageData2) {
+            const pageWidth = doc.internal.pageSize.width;
+            
+            // Handle first image (rightmost)
+            if (imageData) {
+              // Scale image to match table height while maintaining aspect ratio
+              const imageAspectRatio = imageData.width / imageData.height;
+              imageHeight = tableHeight;
+              imageWidth = imageHeight * imageAspectRatio;
+              
+              // Ensure image doesn't exceed reasonable width
+              const maxImageWidth = 150;
+              if (imageWidth > maxImageWidth) {
+                imageWidth = maxImageWidth;
+                imageHeight = imageWidth / imageAspectRatio;
+              }
+              
+              const imageX = pageWidth - imageWidth - 10; // 10 points from right edge
+              doc.addImage(imageData.data, 'JPEG', imageX, 10, imageWidth, imageHeight);
+            }
+            
+            // Handle second image (to the left of the first)
+            if (imageData2) {
+              // Scale second image to match table height while maintaining aspect ratio
+              const image2AspectRatio = imageData2.width / imageData2.height;
+              imageHeight2 = tableHeight;
+              imageWidth2 = imageHeight2 * image2AspectRatio;
+              
+              // Ensure image doesn't exceed reasonable width
+              const maxImageWidth2 = 150;
+              if (imageWidth2 > maxImageWidth2) {
+                imageWidth2 = maxImageWidth2;
+                imageHeight2 = imageWidth2 / image2AspectRatio;
+              }
+              
+              // Position second image to the left of the first image (or from right edge if no first image)
+              const image2X = imageData ? 
+                (pageWidth - imageWidth - imageWidth2 - 20) : // 20 points spacing between images + right margin
+                (pageWidth - imageWidth2 - 10); // 10 points from right edge if only second image
+              
+              doc.addImage(imageData2.data, 'JPEG', image2X, 10, imageWidth2, imageHeight2);
+            }
+          }
+          
+          doc.autoTable({
+            head: [tableHeaders],
+            body: tableBody,
+            startY: startY,
+            showHead: false,
+            styles: { 
+              fontSize: 8,
+              cellPadding: 1,
+              lineColor: [0, 0, 0],
+              lineWidth: 0.1
+            },
+            columnStyles: {
+              0: { fillColor: headerColor } // Dynamic header color based on filename
+            },
+            tableWidth: 'wrap',
+            margin: { left: 7 }, // Reduced left margin
+          });
+        } else {
+          // Other tables: use first row as header
+          const tableHeaders = tableData[0];
+          const tableBody = tableData.slice(1);
+          
+          // Check if first table contains "assembly no." to determine if we should apply length check to column 1
+          let hasAssemblyNo = false;
+          if (tables.length > 0) {
+            const firstTable = tables[0];
+            hasAssemblyNo = firstTable.some(row => 
+              row.some(cell => 
+                cell && cell.toString().toLowerCase().includes('assembly no.')
+              )
+            );
+          }
+          if (hasAssemblyNo && index === 1) {
+            // Analyze column content to determine which columns need width constraints
+            const columnStyles = {};
+            const numColumns = tableHeaders.length;
+          
+            // Set first column to default width of 10
+            columnStyles[0] = { cellWidth: 10 };
+
+            for (let colIndex = 1; colIndex < numColumns; colIndex++) {
+                // Only apply max length check for column 1 if first table has "assembly no."
+                let maxLength = 0;
+                
+                // Check header length
+                if (tableHeaders[colIndex]) {
+                    maxLength = Math.max(maxLength, tableHeaders[colIndex].toString().length);
+                }
+
+                // Check all body cell lengths in this column
+                tableBody.forEach(row => {
+                    if (row[colIndex]) {
+                    maxLength = Math.max(maxLength, row[colIndex].toString().length);
+                    }
+                });
+
+                // If any content in this column exceeds 20 characters, set cellWidth to 25
+                if (maxLength > 20) {
+                    columnStyles[colIndex] = { cellWidth: 25 };
+                } else {
+                    // Otherwise, set to wrap
+                    columnStyles[colIndex] = { cellWidth: 'wrap' };
+                }
+            }
+            doc.autoTable({
+                head: [tableHeaders],
+                body: tableBody,
+                startY: startY,
+                styles: { 
+                fontSize: 8,
+                cellPadding: 1,
+                lineColor: [0, 0, 0],
+                lineWidth: 0.1,
+                overflow: 'linebreak',
+                },
+                headStyles: {
+                fillColor: headerColor,
+                textColor: [0, 0, 0],
+                lineColor: [0, 0, 0],
+                lineWidth: 0.1
+                },
+                bodyStyles: {
+                lineColor: [0, 0, 0],
+                lineWidth: 0.1,
+                },
+                alternateRowStyles: {
+                fillColor: 'white',
+                },
+                tableLineColor: [0, 0, 0],
+                tableLineWidth: 0,
+                tableWidth: 'wrap',
+                columnStyles: columnStyles,
+                margin: { left: 7 }, // Reduced left margin
+                didParseCell: function(data) {
+                // Check if this is a body row and if any cell contains "subtotal"
+                if (data.section === 'body') {
+                    const rowData = tableBody[data.row.index];
+                    const subtotalColumnIndex = rowData.findIndex(cell => 
+                    cell && cell.toString().toLowerCase().includes('subtotal')
+                    );
+                    
+                    if (subtotalColumnIndex !== -1) {
+                    // This row has a subtotal
+                    if (data.column.index === subtotalColumnIndex) {
+                        // This is the subtotal cell - add borders
+                        data.cell.styles.lineWidth = {
+                        top: 0.1,
+                        right: 0.1,
+                        bottom: 0.1,
+                        left: 0.1
+                        };
+                        data.cell.styles.fillColor = headerColor; // header colour background for subtotal
+                    } else if (data.column.index === subtotalColumnIndex + 1) {
+                        // This is the cell to the right of subtotal - add borders
+                        data.cell.styles.lineWidth = {
+                        top: 0.1,
+                        right: 0.1,
+                        bottom: 0.1,
+                        left: 0.1
+                        };
+                    } else {
+                        // Other cells in subtotal row - remove all borders
+                        data.cell.styles.lineWidth = {
+                        top: 0.1,
+                        right: 0,
+                        bottom: 0,
+                        left: 0
+                        };
+                    }
+                    }
+                }
+                }
+            });
+          } else {
+            doc.autoTable({
+                head: [tableHeaders],
+                body: tableBody,
+                startY: startY,
+                styles: { 
+                fontSize: 8,
+                cellPadding: 1,
+                lineColor: [0, 0, 0],
+                lineWidth: 0.1,
+                overflow: 'linebreak',
+                },
+                headStyles: {
+                fillColor: headerColor,
+                textColor: [0, 0, 0],
+                lineColor: [0, 0, 0],
+                lineWidth: 0.1
+                },
+                bodyStyles: {
+                lineColor: [0, 0, 0],
+                lineWidth: 0.1,
+                },
+                alternateRowStyles: {
+                fillColor: 'white',
+                },
+                tableLineColor: [0, 0, 0],
+                tableLineWidth: 0,
+                tableWidth: 'wrap',
+                margin: { left: 7 }, // Reduced left margin
+                didParseCell: function(data) {
+                // Check if this is a body row and if any cell contains "subtotal"
+                if (data.section === 'body') {
+                    const rowData = tableBody[data.row.index];
+                    const subtotalColumnIndex = rowData.findIndex(cell => 
+                    cell && cell.toString().toLowerCase().includes('subtotal')
+                    );
+                    
+                    if (subtotalColumnIndex !== -1) {
+                    // This row has a subtotal
+                    if (data.column.index === subtotalColumnIndex) {
+                        // This is the subtotal cell - add borders
+                        data.cell.styles.lineWidth = {
+                        top: 0.1,
+                        right: 0.1,
+                        bottom: 0.1,
+                        left: 0.1
+                        };
+                        data.cell.styles.fillColor = headerColor; // header colour background for subtotal
+                    } else if (data.column.index === subtotalColumnIndex + 1) {
+                        // This is the cell to the right of subtotal - add borders
+                        data.cell.styles.lineWidth = {
+                        top: 0.1,
+                        right: 0.1,
+                        bottom: 0.1,
+                        left: 0.1
+                        };
+                    } else {
+                        // Other cells in subtotal row - remove all borders
+                        data.cell.styles.lineWidth = {
+                        top: 0.1,
+                        right: 0,
+                        bottom: 0,
+                        left: 0
+                        };
+                    }
+                    }
+                }
+                }
+            });
+            }
+        }
+        
+        // Update startY for next table
+        startY = doc.lastAutoTable.finalY + 5;
+      });
+
+      // Use the CSV filename for the PDF output
+      const csvFileName = fileInput.files[0].name;
+      const pdfFileName = csvFileName.replace(/\.[^/.]+$/, '') + '.pdf';
+      doc.save(pdfFileName);
+    }
+  </script>
+</body>
+</html>

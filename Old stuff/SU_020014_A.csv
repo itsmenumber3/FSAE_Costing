@@ -1,0 +1,29 @@
+University,University of Canterbury
+Entry No.,E13
+System,Suspension System
+Assembly,Rear Tie Rod
+Part,Rear Tie Rod Tube
+Part No.,020014
+Revision,A
+Details,Aluminium bar
+Part Cost,3.64
+Quantity,2
+Extended Cost,7.28
+
+"Item Order","Material","Use","Size 1","Unit 1","Size 2","Unit 2","Size 3","Unit 3","Unit Cost","Quantity","Line Total"
+"1","Aluminum - Normal (per kg)","Tie rod tube","0.03387","kg","","","","","0.14","1","0.14"
+,,,,,,,,,,"Subtotal","0.14"
+
+"Item Order","Process","Use","Unit Cost","Unit","Multiplier","Multiplier Value","Quantity","Sub Total"
+"1","Machining Setup - Install and remove","Bar stock in milturn","1.3","unit","Repeat 2","2","1","2.6"
+"2","Machining","Machining flats","0.04","cm^3","Material - Aluminum","1","0.05","0"
+"3","Drilled holes < 25.4 mm dia.","Rod end hole","0.35","hole","Material - Aluminum","1","2","0.7"
+"4","Threading - Internal (machining)","Rod enf thread","0.1","cm","Material - Aluminum","1","2","0.2"
+,,,,,,,"Subtotal","3.50"
+
+"Item Order","Fastener","Use","Size 1","Unit 1","Size 2","Unit 2","Unit Cost","Quantity","Sub Total"
+,,,,,,,,"Subtotal","0.00"
+
+"Item Order","Tooling","Use","Fraction Included","PVF","Size 1","Unit 1","Size 2","Unit 2","Unit Cost","Quantity","Sub Total"
+,,,,,,,,,,"Subtotal","0.00"
+

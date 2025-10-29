@@ -1,0 +1,72 @@
+
+\documentclass{article}
+\usepackage[table,xcdraw]{xcolor}
+\usepackage{booktabs}
+\usepackage[showframe=false]{geometry}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{a4paper, margin=1cm,landscape}
+
+\newsavebox{\mybox}
+\newenvironment{mytabularwrap}{\begin{lrbox}{\mybox}}
+  {\end{lrbox}%
+  \setbox0\hbox{\usebox\mybox}%
+  \ifdim\wd0<\textwidth
+      \usebox\mybox%
+  \else
+      \resizebox{\textwidth}{!}{\usebox\mybox}%
+  \fi
+  }
+
+\begin{document}
+\begin{figure}
+\begin{minipage}[b]{.3\linewidth}
+
+\begin{tabular}{| l | l |}
+\hline
+\cellcolor{gray!30} \textbf{University} & University of Canterbury \\
+\hline
+\cellcolor{gray!30} \textbf{Entry No.} & E13 \\
+\hline
+\cellcolor{gray!30} \textbf{System} & Suspension System \\
+\hline
+\cellcolor{gray!30} \textbf{Assembly} & Rear Tie Rod \\
+\hline
+\cellcolor{gray!30} \textbf{Part} & Rear Tie Rod Tube \\
+\hline
+\cellcolor{gray!30} \textbf{Part No.} & 020014 \\
+\hline
+\cellcolor{gray!30} \textbf{Revision} & A \\
+\hline
+\cellcolor{gray!30} \textbf{Details} & Aluminium bar \\
+\hline
+\cellcolor{gray!30} \textbf{Part Cost} & 3.64 \\
+\hline
+\cellcolor{gray!30} \textbf{Quantity} & 2 \\
+\hline
+\cellcolor{gray!30} \textbf{Extended Cost} & 7.28 \\
+\hline
+
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[b]{.3\linewidth}
+    \centering\includegraphics[width=0.5\linewidth]{SU_020014_A_image1.png}
+\end{minipage}
+\begin{minipage}[b]{.3\linewidth}
+    \centering\includegraphics[width=0.5\linewidth]{SU_020014_A_image1.png}
+\end{minipage}
+\end{figure}
+\begin{table}[ht]
+\begin{mytabularwrap}
+\begin{tabular}{|l | l | l | l | l | l | l | l | l | l | l | l |}
+\hline\rowcolor{gray!30} \textbf{Item Order}Material & Use & Size 1 & Unit 1 & Size 2 & Unit 2 & Size 3 & Unit 3 & Unit Cost & Quantity & Line Total \\
+\hline
+1 & Aluminum - Normal (per kg) & Tie rod tube & 0.03387 & kg &  &  &  &  & 0.14 & 1 & 0.14 \\
+\hline
+\multicolumn{1}{l}{} & \multicolumn{1}{l}{} & \multicolumn{1}{l}{} & \multicolumn{1}{l}{} & \multicolumn{1}{l}{} & \multicolumn{1}{l}{} & \multicolumn{1}{l}{} & \multicolumn{1}{l}{} &  & \cellcolor{gray!30} \textbf{Subtotal} & 0.14 \\
+\hline
+
+\end{tabular}
+\end{table}
+
+\end{document}

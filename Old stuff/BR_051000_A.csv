@@ -1,0 +1,95 @@
+University,University of Canterbury,,,,,,,,,,
+Entry No.,E13,,,,,,,,,,
+System,Brake System,,,,,,,,,,
+Assembly,Brake Pedal,,,,,,,,,,
+Assembly No.,051000,,,,,,,,,,
+Revision,A,,,,,,,,,,
+Details,Brake Pedal Sub assembly ,,,,,,,,,,
+Assembly Cost,489.5,,,,,,,,,,
+Quantity,1,,,,,,,,,,
+Extended Cost,489.5,,,,,,,,,,
+,,,,,,,,,,,
+Item Order,Part/Sub Assembly,Part/Sub Assembly Number,Description,Sub Assembly Parts Cost,Material Cost,Process Cost,Fastener Cost,Tooling Cost,Part/Sub Assembly Cost,Quantity,Sub Total
+1,Brake Base,051002,For Welding ,0,0.58,2.33,0,0,2.91,1,2.91
+2,Brake Tab,051003,For Welding ,0,0.57,0,0,0,0.57,2,1.14
+3,Brake Over Travel Tab,051005,For Welding ,0,0.03,1.43,0,0,1.46,1,1.46
+4,Brake Shaft,051004,Takes master cylinder force ,0,0.36,0.17,0,0,0.53,1,0.53
+5,Brake Arm,051001,Transfers driver load to balance bar ,0,3.21,3.34,0,0,6.55,1,6.55
+6,Brake Washer,051006,slots into brake arm for reduced friction surface ,0,0.12,0,0,0,0.12,2,0.24
+7,Balance Bar Shaft,051009,brake bias adjuster for front and rear ,0,3.77,0,0,0,3.77,1,3.77
+8,Brake Pedal Face,051008,Cups top of driver's foot ,0,2.83,5.01,0,0.09,7.93,1,7.93
+9,Reservoir Bracket,051011,Bracket to hold reservoirs ,0,0.08,3.11,0,0,3.19,1,3.19
+,,,,,,,,,,Subtotal,27.72
+,,,,,,,,,,,
+Item Order,Material,Use,Size 1,Unit 1,Size 2,Unit 2,Size 3,Unit 3,Unit Cost,Quantity,Line Total
+1,Balance Bar - Tilton - 72-260,Adjusts brake bias to front and rear ,,unit,,,,,30,1,30
+2,Master Cylinder - AP - CP7855,14mm and 15mm masters for brake pedal assembly ,,unit,,,,,174.5,2,349
+3,Switch - Toggle,Over Travel switch for brake ,,unit,,,,,1,1,1
+4,Hydraulic Fluid Reservoir - Remote (Plastic),Brembo fluid reservoirs ,,unit,,,,,5,2,10
+5,Banjo Fitting - Aluminum,Banjo for reservoir intake at master,12,mm,,,,,13.5,2,27
+6,Banjo Bolt - Aluminum,Banjo bolt for reservoir intake at master,11.13,mm,,,,,7.57,2,15.14
+7,Hose - Rubber (per m),Brake reservoir hose to master cylinder ,8,mm,,,,,1.44,2,2.88
+8,Crush Washer,for master cylinder,12,mm,,,,,0.44,4,1.76
+,,,,,,,,,,Subtotal,436.78
+,,,,,,,,,,,
+Item Order,Process,Use,Unit Cost,Unit,Multiplier,Multiplier Value,Quantity,Sub Total,,,
+1,Assemble - 1 kg - Line-on-Line,Pre construct base and tabs for welding ,0.13,unit,None,1,1,0.13,,,
+2,Weld,"Weld Base, Tabs and over travel tab ",0.15,cm,None,1,7,1.5,,,
+3,Assemble - 1 kg - Loose,Slot brake shaft through brake tabs ,0.06,unit,None,1,1,0.06,,,
+4,Assemble - 1 kg - Interference,Push brass washers into brake arm ,0.19,unit,None,,2,0.19,,,
+1,Assemble - 1 kg - Line-on-Line,Line Brake arm up with brake tabs ,0.13,unit,None,1,1,0.13,,,
+6,Hand - Start Only,Hand start Brake arm bolt ,0.12,unit,None,1,1,0.12,,,
+7,Ratchet <= 25.4 mm,Tighten brake arm bolt ,0.75,unit,None,1,1,0.75,,,
+8,Reaction Tool <= 25.4 mm,Tighten brake arm bolt ,0.25,unit,None,1,1,0.25,,,
+9,Assemble - 1 kg - Interference,slot balance bar shaft through brake arm ,0.19,unit,None,,1,0.19,,,
+10,Assemble - 1 kg - Interference,Slot balance bar through balance bar shaft,0.19,unit,None,1,1,0.19,,,
+11,Hand - Tight <= 6.35 mm,Fasten master cylinders onto balance bar ,0.5,unit,None,1,2,1,,,
+12,Assemble - 1 kg - Loose,Slide master cylinders over brake shaft ,0.06,unit,None,1,2,0.12,,,
+13,Hand - Start Only,Hand start M6 Nyloc nuts to brake shaft ,0.12,unit,None,1,2,0.24,,,
+14,Ratchet <= 6.35 mm,Tighten brake shaft nuts ,0.5,unit,None,1,2,1,,,
+15,Reaction Tool <= 6.35 mm,React tightening of brake shaft nuts ,0.25,unit,None,1,2,0.5,,,
+16,Assemble - 1 kg - Line-on-Line,Install overtravel switch into overtravel tab ,0.13,unit,None,1,1,0.13,,,
+17,Hand - Start Only,Tighten switch nut  ,0.12,unit,None,1,1,0.12,,,
+18,Ratchet <= 6.35 mm,Tighten overtravel switch ,0.5,unit,None,1,1,0.5,,,
+19,Reaction Tool <= 6.35 mm,Tighten overtravel switch ,0.25,unit,None,1,1,0.25,,,
+20,Assemble - 1 kg - Line-on-Line,Line up pedal face to arm ,0.13,unit,None,,1,0.13,,,
+21,Hand - Start Only,start pedal instalment ,0.12,unit,None,1,2,0.24,,,
+22,Ratchet <= 25.4 mm,Tighten pedal face to arm ,0.75,unit,None,1,2,1.5,,,
+23,Assemble - 1 kg - Line-on-Line,Line up reservoir bracket with brake arm ,0.13,unit,None,1,1,0.13,,,
+24,Hand - Start Only,Start tightening bolt through bracket and into arm ,0.12,unit,None,1,1,0.12,,,
+25,Ratchet <= 6.35 mm,Fully tighten ,0.5,unit,None,1,1,0.5,,,
+26,Assemble - 1 kg - Line-on-Line,place reservoir over bracket  ,0.13,unit,None,1,2,0.26,,,
+27,Assemble - 1 kg - Loose,put bolt through reservoir and bracket ,0.06,unit,None,1,2,0.12,,,
+28,Hand - Start Only,hand start reservoir bolt ,0.12,unit,None,1,2,0.24,,,
+29,Ratchet <= 6.35 mm,tighten reservoirs to bracket ,0.5,unit,None,1,2,1,,,
+30,Reaction Tool <= 6.35 mm,tighten reservoirs to bracket ,0.25,unit,None,1,2,0.5,,,
+31,Assemble - 1 kg - Loose,put hose clamps over reservoir hose ,0.06,unit,None,1,2,0.12,,,
+32,Assemble - 1 kg - Interference,push barbed banjo over hose one end and onto reservoir barb other end ,0.19,unit,None,1,4,0.76,,,
+33,Assemble - 1 kg - Line-on-Line,Clamp over barbes on each end ,0.13,unit,None,1,4,0.52,,,
+34,Hand - Start Only,start tightening banjo bolt ,0.12,unit,None,1,2,0.24,,,
+35,Ratchet <= 25.4 mm,fully tighten banjo bolt,0.75,unit,None,1,2,1.5,,,
+36,Assemble - 1 kg - Line-on-Line,line up Brake pedal with chassis holes ,0.13,unit,None,,1,0.13,,,
+37,Assemble - 1 kg - Loose,slot bolts through chassis ,0.06,unit,None,1,4,0.24,,,
+38,Hand - Start Only,start tightening bolts  ,0.12,unit,None,1,4,0.48,,,
+39,Ratchet <= 6.35 mm,fully tighten bolts ,0.5,unit,None,1,4,2,,,
+40,Reaction Tool <= 6.35 mm,fully tighten bolts ,0.25,unit,None,1,4,1,,,
+41,Hand - Start Only,instal over travel lock nut onto bolt ,0.12,unit,None,1,1,0.12,,,
+42,Hand - Start Only,install onto brake arm ,0.12,unit,None,1,1,0.12,,,
+43,Ratchet <= 6.35 mm,Fully tighten onto brake arm ,0.5,unit,None,1,1,0.5,,,
+,,,,,,,Subtotal,19.84,,,
+,,,,,,,,,,,
+Item Order,Fastener,Use,Size 1,Unit 1,Size 2,Unit 2,Unit Cost,Quantity,Sub Total,,
+1,Retaining Ring - External,Holds brake shaft in place ,15,mm,,,2.01,2,4.02,,
+2,Bolt - Grade 12.9,For brake arm ,8,mm,40,mm,0.09,1,0.09,,
+3,Nut - Grade 12.9,For brake shaft ends ,6,mm,10,,0.05,2,0.1,,
+4,Bolt - Grade 12.9,For reservoir bracket ,6,mm,10,mm,0.04,1,0.04,,
+5,Hose Clamp - Spring Steel,Retain reservoir hose ends to barbs ,8,mm,,,0.11,4,0.44,,
+6,Bolt - Grade 12.9,fastening to chassis,6,mm,25,mm,0.04,4,0.16,,
+7,Washer - Grade 12.9,For Chassis bolts ,6,mm,,,0.01,4,0.04,,
+8,Nut - Grade 12.9,For chassis bolts,6,mm,,,0.05,4,0.2,,
+9,Bolt - Grade 12.9,for over travel actuation ,5,mm,10,mm,0.03,1,0.03,,
+10,Nut - Grade 12.9,Over travel lock nut ,5,mm,,,0.04,1,0.04,,
+,,,,,,,,Subtotal,5.16,,
+,,,,,,,,,,,
+Item Order,Tooling,Use,Fraction Included,PVF,Size 1,Unit 1,Size 2,Unit 2,Unit Cost,Quantity,Sub Total
+,,,,,,,,,,Subtotal,0

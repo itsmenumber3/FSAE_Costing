@@ -1,0 +1,168 @@
+ID,Process,Category,Unit Cost ,Unit,Tooling Required,Near Net Shape,Process Multiplier,Comments
+1,Die Casting,Basic Forming,4,kg,Yes,Yes,Material Machining / Forming,
+2,Cold Forging - per Step,Basic Forming,2.5,kg,Yes,Yes,Material Machining / Forming,
+3,Hot Forging - per Step,Basic Forming,3,kg,Yes,Yes,Material Machining / Forming,
+4,Investment Casting,Basic Forming,8,kg,Yes,Yes,Material Machining / Forming,
+5,Liquid fill molding,Basic Forming,1,kg,Yes,Yes,,Molding process at atmospheric pressure with liquid resin poured into mold cavity
+6,Lost Foam Casting,Basic Forming,3.5,kg,yes,yes,Material Machining / Forming,
+7,Plastic injection molding,Basic Forming,2.75,kg,Yes,Yes,,
+8,Powder Metal Forming,Basic Forming,3,kg,Yes,Yes,,
+9,Profile Extrusion,Basic Forming,3,kg,yes,yes,Material Machining / Forming,Needs material multipliers. Difference between aluminium/steel/copper/etc. May only produce lengths up to 6m of stock.
+10,Rapid Prototype - Composite,Basic Forming,175,kg,No,Yes,,
+11,Rapid Prototype - Metal,Basic Forming,330,kg,No,Yes,Material Machining / Forming,
+12,Rapid Prototype - Plastic,Basic Forming,32,kg,No,Yes,,
+13,Sand Casting,Basic Forming,3,kg,Yes,No,Material Machining / Forming,
+14,Vacuum Form,Basic Forming,10,m^2,Yes,No,,
+15,Anodizing - Cosmetic,Coating,0,cm^2,No,No,,
+16,Anodizing - Hardened,Coating,0.01,cm^2,No,No,,
+17,Cosmetic Chrome Plating,Coating,40,m^2,No,No,,
+18,Exhaust System Ceramic Coating,Coating,25,m,No,No,,Linear distance of coating on exhaust header and tubing including all runners - etc.  Material included.
+19,Galvanize Coating,Coating,0,,,,,It is not necessary to include any cost for Galvanize coating.  Included for reference only.  Applies to any type of galvanize coating.  Does not need to be used on standard fasteners.
+20,Hard Chrome Plating,Coating,50,m^2,No,No,,
+21,Hardened Electroless Nickel Plating,Coating,20,,No,No,,
+22,Spray Insulation Application - UL94 Rated,Coating,20,m^2,No,No,,
+23,Hand/Machine Finish - Surface preparation for painting,Coating,10,m^2,No,No,,
+24,Nitriding/Case Hardening,Coating,10,m^2,No,No,,
+25,Paint Apply - Schultz Type Application,Coating,2,m^2,No,No,,Application with siphon type of spray gun. Does not include material cost of paint.  Cost per area
+26,Paint Apply - Pressurized Gun or Hand Application,Coating,5,m^2,No,No,,Closer detail application with hand brush or precision airbrush. Does not include material cost of paint.  Cost per area
+27,Cure - Autoclave,Composite,50,m^2,Yes,No,,Includes all consumable materials such as vacuum bagging - peel ply - breather cloth.  Includes labor for the consumable materials.  Also includes part removal from the mold.
+28,Cure - Oven,Composite,20,m^2,Yes,No,,Includes all consumable materials such as vacuum bagging - peel ply - breather cloth.  Includes labor for the consumable materials.  Also includes part removal from the mold.
+29,Cure - Room Temperature - Vacuum,Composite,10,m^2,Yes,No,,Cannot be used with prepreg composites.  Includes all consumable materials such as vacuum bagging - peel ply - breather cloth.  Includes labor for the consumable materials.  Also includes part removal from the mold.
+30,Cure - Room Temperature - Atmospheric,Composite,0,m^2,Yes,No,,Cannot be used with prepreg composites.  Includes all consumable materials such as vacuum bagging - peel ply - breather cloth.  Includes labor for the consumable materials.  Also includes part removal from the mold.
+31,Lamination - Filament Winding,Composite,25,kg,No,No,,Cost based on finished part mass of composite fibers and resin.
+32,Lamination - Forged Composite,Composite,25,kg,yes,No,,Cost based on finished part mass of composite chopped strand fibers and resin.
+33,Lamination - Manual,Composite,35,m^2,No,No,,Used to build the laminate one ply at a time.  A ply is a single layer of the laminate consisting of a single sheet of material - regardless of material or thickness. A ply may consist of woven carbon - unidirectional glass - adhesive film or honeycomb core - 
+34,Potting,Composite,0.5,cm,No,No,,Cost based on perimeter of insert.  Includes potting compound material cost
+35,Resin application - Infusion Molding,Composite,2.5,m^2,No,No,,
+36,Resin application - Manual,Composite,5,m^2,No,No,,If prepreg composites are used do not included the resin application step.
+37,Circuit Card Assembly Labor - Hand Soldering,Electrical - PCB Manufacturing,0.05,unit,No,No,,thru-hole OR SMD components by hand. Number of components.
+38,Circuit Card Assembly Labor - Pick and Place,Electrical - PCB Manufacturing,0.01,unit,No,No,,SMD components using a pick and place machine. requires two operations for double sided board with a Machining Setup - Change in between. per component
+39,Circuit Card Assembly Labor - Reflow Oven,Electrical - PCB Manufacturing,1,unit,,,,Solder reflow process per PCB side. requires two operations for double sided board with a Machining Setup - Change in between.
+40,Conformal Coat Apply,Electrical - PCB Manufacturing,5,unit,No,No,,Spray or brush on - per side of PCB
+41,Solder Paste Apply,Electrical - PCB Manufacturing,1,unit,Yes,,,per side of PCB with Stencil
+42,Cut wire,Electrical - Wire Prep,0.08,unit,No,No,,Cutting a section of wire to a desired length
+43,Strip Wire,Electrical - Wire Prep,0.08,unit,No,No,,Exposing the conductive end of a single wire without any additional shields - cores - or cable armor.
+44,Tin Wire,Electrical - Wire Prep,0.13,unit,No,No,,Preparing a single stripped wire for termination via solder joint
+45,Crimp Wire,Electrical - Wire Prep,0.17,unit,No,No,,Crimping a splice or a independent wire termination such as a spade or ring connector
+46,Strip Multi-Conductor,Electrical - Wire Prep,0.13,wire,No,No,,Includes cables. Removing outer sheathing and shields as well as stripping a multiconductor cable on a per conductor basis.
+47,Connector Assembly - Crimp,Electrical - Wire in Connector,0.36,contact,No,No,,Crimping a pin or socket to the end of a stripped wire and installing it into a connector housing
+48,Connector Assembly - Solder,Electrical - Wire in Connector,0.24,contact,No,No,,Soldering the end of a stripped wire directly to a connector housing
+49,Shrink Tube,Electrical - Bundle Processing,0.15,cm,No,No,,The process of using heat to activate heat shrink materials to seal a bundle
+50,Lay Wire,Electrical - Bundle Processing,0.02,m,No,No,,
+51,Taping Wire Bundle,Electrical - Bundle Processing,0.04,cm,No,No,,Applying tape to lain or bundled wire.
+52,Lace,Electrical - Bundle Processing,0.15,unit,No,No,,Wrapping a lain wires with a lace to turn them into a bundle without the need for a wrap - no additional material or fasteners required
+53,Insert Bundle Into Tube or Sleeve,Electrical - Bundle Processing,0.02,m,No,No,,The process of installing lain wire into a protective covering on its own or bundled with other lain wires
+54,Install Adhesive Cable Clamp,Electrical - Bundle Processing,0.19,unit,No,No,,Use with adhesive cable tie mount under 'Materials - Hardware'
+55,Wire Dressing (Install and route),Electrical - Bundle Install,1,m,No,No,,Installing and routing bundles or individual lain wires into the vehicle - does not include fastening wiring to vehicle nor electrical terminations or connections 
+56,Install Tie Wrap (Zip Tie - Cable Clamp),Electrical - Bundle Install,0.09,unit,No,No,,"Use with ""Tie Wrap"" fastener"
+57,Connector Install,Electrical - Attach Wires,0.11,unit,No,No,,Installing a connector with a quick disconnect feature - such as twist - bayonett - friction - or snap lock
+58,Connector Install - Individual Quick Connect,Electrical - Attach Wires,0.1,unit,No,No,,"Connecting an individual wire connector at the end of an installation process - for use with material ""Connector - Single Wire"". Eg Spade - Bullet - and Fork terminals"
+59,Connector Install - With Fasteners,Electrical - Attach Wires,0.5,unit,No,No,,Installing a connector which requires additional fasteners to secure it - such as a bulkhead connector.
+60,Attach Wire - Ring,Electrical - Attach Wires,0.48,unit,No,No,,"Connecting a ring connector to a lug or fastener at the end of an installation process - for use with material ""connector - Single Wire"""
+61,Attach Wire - Solder,Electrical - Attach Wires,0.43,wire,No,No,,"Terminating a stripped wire via solder joint - no crimping required - for use with process ""tin wire"""
+62,Attach Wire - to Fastener or Terminal Block,Electrical - Attach Wires,0.5,wire,No,No,,Terminating a single wire in a way that requires stripping but no crimping - such as a terminal block or wrapped bolt
+63,Hand - Start Only,Fasteners,0.12,unit,No,No,,
+64,Hand - Loose <= 25.4 mm,Fasteners,0.5,unit,No,No,,
+65,Hand - Loose <= 6.35 mm,Fasteners,0.25,unit,No,No,,
+66,Hand - Loose > 25.4 mm,Fasteners,0.75,unit,No,No,,
+67,Hand - Tight <= 6.35 mm,Fasteners,0.5,unit,No,No,,
+68,Power Tool <= 25.4 mm,Fasteners,0.25,unit,No,No,Fastener Installation,
+69,Power Tool <= 6.35 mm,Fasteners,0.25,unit,No,No,Fastener Installation,
+70,Power Tool > 25.4 mm,Fasteners,0.5,unit,No,No,Fastener Installation,
+71,Ratchet <= 25.4 mm,Fasteners,0.75,unit,No,No,Fastener Installation,
+72,Ratchet <= 6.35 mm,Fasteners,0.5,unit,No,No,Fastener Installation,
+73,Ratchet > 25.4 mm,Fasteners,1.5,unit,No,No,Fastener Installation,
+74,Reaction Tool <= 25.4 mm,Fasteners,0.25,unit,No,No,,
+75,Reaction Tool <= 6.35 mm,Fasteners,0.25,unit,No,No,,
+76,Reaction Tool > 25.4 mm,Fasteners,0.5,unit,No,No,,
+77,Screwdriver < 1 Turn,Fasteners,0.12,unit,No,No,Fastener Installation,
+78,Screwdriver > 1 Turn,Fasteners,0.5,unit,No,No,Fastener Installation,
+79,Tensioning Tool <=6.35 mm,Fasteners,0.25,unit,No,No,Fastener Installation,
+80,Tensioning Tool <=25.4 mm,Fasteners,0.25,unit,No,No,Fastener Installation,
+81,Tensioning Tool >25.4 mm,Fasteners,0.5,unit,No,No,Fastener Installation,
+82,Wrench <= 25.4 mm,Fasteners,1.5,unit,No,No,Fastener Installation,
+83,Wrench <= 6.35 mm,Fasteners,1,unit,No,No,Fastener Installation,
+84,Wrench > 25.4 mm,Fasteners,2,unit,No,No,Fastener Installation,
+85,Braze,Joining,0.15,cm,Yes,No,,
+86,Sewing,Joining,0.08,cm,No,No,,
+87,Weld,Joining,0.15,cm,Yes,No,,
+88,Aerosol Apply,Labor - Liquid Application,5.25,m^2,No,No,,For use with glue - adhesives - paint - etc.  Includes material cost of Adhesives(glues) and thread locker.  Cost per area
+89,Brush Apply,Labor - Liquid Application,0,cm^2,No,No,,For use with glue - adhesives - paint - resin - etc. Includes material cost of Adhesives(glues) and thread locker.  Cost per area
+90,Liquid Applicator Gun,Labor - Liquid Application,0.02,cm,No,No,,For use with glue - adhesives - resin - etc.  Includes material cost of Adhesives(glues) and thread locker.  Cost per linear distance.
+91,Liquid Apply - Spot,Labor - Liquid Application,0.1,unit,No,No,,For use with glue - adhesives - paint - resin - etc.
+92,Assemble - >20 kg - Interference,Labor - Assembly,5.63,unit,No,No,Assembly,
+93,Assemble - >20 kg - Line-on-Line,Labor - Assembly,3.75,unit,No,No,Assembly,
+94,Assemble - >20 kg - Loose,Labor - Assembly,1.88,unit,No,No,Assembly,
+95,Assemble - 1 kg - Interference,Labor - Assembly,0.19,unit,No,No,Assembly,
+96,Assemble - 1 kg - Line-on-Line,Labor - Assembly,0.13,unit,No,No,Assembly,
+97,Assemble - 1 kg - Loose,Labor - Assembly,0.06,unit,No,No,Assembly,
+98,Assemble - 10 kg - Interference,Labor - Assembly,1.88,unit,No,No,Assembly,
+99,Assemble - 10 kg - Line-on-Line,Labor - Assembly,1.25,unit,No,No,Assembly,
+100,Assemble - 10 kg - Loose,Labor - Assembly,0.63,unit,No,No,Assembly,
+101,Assemble - 15 kg - Interference,Labor - Assembly,2.81,unit,No,No,Assembly,
+102,Assemble - 15 kg - Line-on-Line,Labor - Assembly,1.88,unit,No,No,Assembly,
+103,Assemble - 15 kg - Loose,Labor - Assembly,0.94,unit,No,No,Assembly,
+104,Assemble - 20 kg - Interference,Labor - Assembly,3.75,unit,No,No,Assembly,
+105,Assemble - 20 kg - Line-on-Line,Labor - Assembly,2.5,unit,No,No,Assembly,
+106,Assemble - 20 kg - Loose,Labor - Assembly,1.25,unit,No,No,Assembly,
+107,Assemble - 3 kg - Interference,Labor - Assembly,0.56,unit,No,No,Assembly,
+108,Assemble - 3 kg - Line-on-Line,Labor - Assembly,0.38,unit,No,No,Assembly,
+109,Assemble - 3 kg - Loose,Labor - Assembly,0.19,unit,No,No,Assembly,
+110,Assemble - 5 kg - Interference,Labor - Assembly,0.94,unit,No,No,Assembly,
+111,Assemble - 5 kg - Line-on-Line,Labor - Assembly,0.63,unit,No,No,Assembly,
+112,Assemble - 5 kg - Loose,Labor - Assembly,0.31,unit,No,No,Assembly,
+113,Tubing/Pipe Dressing (Install and route) - Flexible Line,Labor - Assembly,1,m,No,No,,Use for installation of soft pneumatic - hydraulic - or vacuum tubing or pipes. Hard lines must use assembly processes. 
+114,Adjustment - Misc.,Labor - Adjustment and Tuning,5,unit,No,No,,Chain tension - etc.
+115,Brake Bleed - Per Bleeder Valve,Labor - Adjustment and Tuning,2.5,unit,No,No,,
+116,Engine first start - includes fuel,Labor - Adjustment and Tuning,50,unit,No,No,,
+117,Programming - Dataset Upload - End of Line,Labor - Adjustment and Tuning,5,Unit,No,No,,Use with any component contain 1 or more programmable chips.
+118,Programming - Calibration,Labor - Adjustment and Tuning,10,Unit,No,No,,Use for any component which receives sensory input which requires calibration before use 
+119,Suspension Setup - Solid Axle (per corner),Labor - Adjustment and Tuning,4.5,unit,No,No,,
+120,Suspension Setup-Independent Susp. (per corner),Labor - Adjustment and Tuning,8.75,unit,No,No,,
+121,Cut (scissors - knife),Labor,0.06,cm,No,No,,
+122,Heat Treatment,Labor,0,unit,No,No,,It is not necessary to include any cost for heat treatment.  Included for reference only. Used for annealing and aging processes - not for engineering surface treatments.
+123,Liquid Apply - Pour Expanding Foam,Labor,2,m^3,Yes,No,,"Cost based on volume of fully expanded final part before trimming.  Tooling is required if the Foam is not fully captured. See ""Pouring Fixture"" in tooling."
+124,Machining Setup - Change,Labor,0.65,unit,No,No,,The quantity for this process may be used to scale the cost to the number of parts yielded from each setup.  For example if 4 parts can be machined from a single plate then the quantity per part may be set to 0.25 to spread the cost out over each part.
+125,Machining Setup - Install and remove,Labor,1.3,unit,No,No,,The quantity for this process may be used to scale the cost to the number of parts yielded from each setup.  For example if 4 parts can be machined from a single plate then the quantity per part may be 0.25 to spread the cost out over each part.
+126,Riveting,Labor,0.25,unit,No,No,,
+127,Safety Wire - Install,Labor,0.6,unit,No,No,,Unit includes each item or hole included in safety wire path.  One item could include bolt - nut - hole in an axle - hub - etc.
+128,Tape,Labor,0.8,m,No,No,,Includes the material cost of general purpose tape. Modifiers exist in the material table for special tape types and configurations.
+129,Vinyl Wrap Application,Labor,10,m^2,,,,
+130,Broach - External,Material Removal,0.5,cm,No,No,Material Machining / Forming,Linear distance of broach
+131,Broach - Internal,Material Removal,0.5,cm,No,No,Material Machining / Forming,Linear distance of broach
+132,Drilled hole < 50.8 mm dia.,Material Removal,0.7,hole,No,No,Material Machining / Forming,Holes >= 50.8 mm must be machined
+133,Drilled holes < 25.4 mm dia.,Material Removal,0.35,hole,No,No,Material Machining / Forming,
+134,EDM - Plunge,Material Removal,0.3,cm^3,No,No,Material Machining / Forming,
+135,EDM - Wire - 2 Axis,Material Removal,0.2,cm,No,No,Material Machining / Forming,Used on materials where the shaping is completed via electical discharge only.
+136,EDM - Wire - Multiaxis,Material Removal,0,cm^2,No,No,Material Machining / Forming,Used on materials where the shaping is completed via electical discharge only.
+137,Gear Shaping (hobbing),Material Removal,0.5,cm,No,No,Material Machining / Forming,Linear travel of gear shaping.  A half-shaft end 5cm long would cost $2.50
+138,Grind - Cylindrical,Material Removal,0.15,cm^2,No,No,Material Machining / Forming,0.25mm machine stock
+139,Grind - Flat,Material Removal,0.15,cm^2,No,No,Material Machining / Forming,0.25mm machine stock
+140,Grind - Profile,Material Removal,0.15,cm^2,No,No,Material Machining / Forming,0.25mm machine stock
+141,Hand Finish - Material Removal,Material Removal,0.2,cm^3,No,No,Material Machining / Forming,Hand sanding - grinding - shaping.  Any manual material removal process.
+142,Hand Finish - Surface Preperation,Material Removal,0.2,cm^2,No,No,Material Machining / Forming,Hand sanding - cleaning or other operations used to prepare the surface - such as for bonding.
+143,Hot Wire Sculpting - 2 Axis,Material Removal,0.1,cm,No,No,Material Machining / Forming,For use on materials where hot wire melting can shape the part only. Must not be costed as used on metals.
+144,Hot Wire Sculpting - Multiaxis,Material Removal,0,cm^2,No,No,Material Machining / Forming,For use on materials where hot wire melting can shape the part only. Must not be costed as used on metals.
+145,Knurling,Material Removal,0.1,cm,No,No,Material Machining / Forming,Linear distance of knurl on part (length of knurl - not diameter)
+146,Laser Cut,Material Removal,0.01,cm,No,No,Material Machining / Forming,
+147,Machining,Material Removal,0.04,cm^3,No,No,Material Machining / Forming,Machining must include a minimum 1mm of machining stock to be removed from all surfaces with a machined surface. 
+148,Non-metallic cutting,Material Removal,0.14,cm,No,No,Material Machining / Forming,
+149,Plasma Cutting,Material Removal,0.1,cm,No,No,Material Machining / Forming,
+150,Reemed hole,Material Removal,0.35,hole,No,No,Material Machining / Forming,Reemed holes must first be drilled or machined. 0.1m machine stock.
+151,Tapping holes,Material Removal,0.35,hole,No,No,Material Machining / Forming,
+152,Threading - External (machining),Material Removal,0.1,cm,No,No,Material Machining / Forming,Linear distance of thread (length of bolt thread - not diameter)
+153,Threading - Internal (machining),Material Removal,0.1,cm,No,No,Material Machining / Forming,Linear distance of thread (length of bolt thread - not diameter)
+154,Waterjet Cut,Material Removal,0.01,cm,No,No,Material Machining / Forming,
+155,Waterjet Cut - >50mm thick,Material Removal,0.02,cm,No,No,Material Machining / Forming,
+156,Spinning - Metal,Shaping,0.02,cm^3,No,No,,Cost based on the total volume created between the metal starting position and final position.
+157,Threading - External (Rolling),Shaping,0.1,unit,No,No,Material Machining / Forming,
+158,Sheet metal bends,Sheet Materials,0.25,bend,No,No,Material Machining / Forming,Bending along a single linear bend line - per bend line
+159,Sheet metal punching,Sheet Materials,0.03,cm^2,No,No,Material Machining / Forming,
+160,Sheet Metal Saw Cut,Sheet Materials,0.2,cm,No,No,Material Machining / Forming,Includes linear saw cuts and hole saw cuts.  Linear cuts by linear distance and hole saw cuts by hole circumference.
+161,Sheet metal shearing,Sheet Materials,0.25,cut,No,No,Material Machining / Forming,Cuts are linear - no curves
+162,Sheet metal stamping,Sheet Materials,0.03,cm^2,Yes,No,Material Machining / Forming,
+163,Tube bends,Tubing,0.75,bend,No,No,Material Machining / Forming,
+164,Tube cut,Tubing,0.15,cm,No,No,Material Machining / Forming,Use diameter of tube
+165,Tube end preperation for welding,Tubing,0.75,end,No,No,Material Machining / Forming,Includes mitering - notching - sanding - wire wheeling and surface prep.  All steps necessary for welding of one tube end except cutting and welding.
+166,Tube Flare/Bead,Tubing,0.45,end,No,No,Material Machining / Forming,Form flare or bead for brake lines - cooling lines - etc. in hard lines
+167,Tubing Lasercut Profiling/end preparation,Tubing,0.04,cm,No,No,Material Machining / Forming,Use diameter of tube. To be used for fishmouthing of tubing to join to other tubes - and any other operation where the end of a tube is not cut in a planar profile.
